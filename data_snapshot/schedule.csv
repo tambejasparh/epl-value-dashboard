@@ -1,7 +1,4 @@
 Div,HomeTeam,AwayTeam,Kickoff
-E0,Leeds,Coventry,2026-11-28 15:00:00+00:00
-E0,Man Utd,Brentford,2026-11-28 15:00:00+00:00
-E0,Ipswich,Aston Villa,2026-11-28 17:30:00+00:00
 E0,Everton,Liverpool,2026-11-29 12:00:00+00:00
 E0,Brighton,Newcastle,2026-11-29 14:05:00+00:00
 E0,Crystal Palace,Hull,2026-11-29 14:05:00+00:00
@@ -268,16 +265,6 @@ E0,Ipswich,Everton,2027-05-30 15:00:00+00:00
 E0,Liverpool,Bournemouth,2027-05-30 15:00:00+00:00
 E0,Man Utd,Fulham,2027-05-30 15:00:00+00:00
 E0,Sunderland,Man City,2027-05-30 15:00:00+00:00
-E1,Blackburn Rovers,Charlton Athletic,2026-11-28 12:30:00+00:00
-E1,Lincoln City,Wolverhampton Wanderers,2026-11-28 12:30:00+00:00
-E1,Preston North End,Norwich City,2026-11-28 12:30:00+00:00
-E1,Birmingham City,Bolton Wanderers,2026-11-28 15:00:00+00:00
-E1,Derby County,Watford,2026-11-28 15:00:00+00:00
-E1,Millwall,Burnley,2026-11-28 15:00:00+00:00
-E1,Queens Park Rangers,Sheffield United,2026-11-28 15:00:00+00:00
-E1,West Bromwich Albion,Bristol City,2026-11-28 15:00:00+00:00
-E1,West Ham United,Stoke City,2026-11-28 15:00:00+00:00
-E1,Wrexham,Portsmouth,2026-11-28 15:00:00+00:00
 E1,Swansea City,Cardiff City,2026-11-29 12:00:00+00:00
 E1,Sheffield United,West Ham United,2026-12-04 20:00:00+00:00
 E1,Bolton Wanderers,Blackburn Rovers,2026-12-05 12:30:00+00:00
@@ -628,17 +615,6 @@ E2,Stevenage,Mansfield Town,2026-11-14 15:00:00+00:00
 E2,Wycombe Wanderers,Huddersfield Town,2026-11-14 15:00:00+00:00
 E2,Peterborough United,Oxford United,2026-12-05 15:00:00+00:00
 E2,Luton Town,Cambridge United,2027-02-02 19:45:00+00:00
-E2,MK Dons,Notts County,2026-11-28 12:30:00+00:00
-E2,Peterborough United,Cambridge United,2026-11-28 12:30:00+00:00
-E2,AFC Wimbledon,Barnsley,2026-11-28 15:00:00+00:00
-E2,Bromley,Burton Albion,2026-11-28 15:00:00+00:00
-E2,Leicester City,Mansfield Town,2026-11-28 15:00:00+00:00
-E2,Luton Town,Oxford United,2026-11-28 15:00:00+00:00
-E2,Sheffield Wednesday,Reading,2026-11-28 15:00:00+00:00
-E2,Stevenage,Blackpool,2026-11-28 15:00:00+00:00
-E2,Stockport County,Leyton Orient,2026-11-28 15:00:00+00:00
-E2,Wigan Athletic,Plymouth Argyle,2026-11-28 15:00:00+00:00
-E2,Wycombe Wanderers,Bradford City,2026-11-28 15:00:00+00:00
 E2,Leyton Orient,Peterborough United,2026-12-01 19:00:00+00:00
 E2,Barnsley,Wycombe Wanderers,2026-12-01 19:45:00+00:00
 E2,Blackpool,Luton Town,2026-12-01 19:45:00+00:00
@@ -989,20 +965,8 @@ E2,Wigan Athletic,Burton Albion,2027-05-08 11:30:00+00:00
 E2,Wycombe Wanderers,Barnsley,2027-05-08 11:30:00+00:00
 E3,Walsall,Crawley Town,2026-12-05 15:00:00+00:00
 E3,Colchester United,Port Vale,2026-12-15 19:45:00+00:00
-E3,Rotherham United,Crawley Town,2026-11-14 15:00:00+00:00
-E3,Walsall,Barnet,2026-11-14 15:00:00+00:00
-E3,Bristol Rovers,Tranmere Rovers,2026-11-28 12:30:00+00:00
-E3,Exeter City,Crawley Town,2026-11-28 12:30:00+00:00
-E3,Colchester United,York City,2026-11-28 15:00:00+00:00
-E3,Crewe Alexandra,Grimsby Town,2026-11-28 15:00:00+00:00
-E3,Fleetwood Town,Accrington Stanley,2026-11-28 15:00:00+00:00
-E3,Port Vale,Newport County,2026-11-28 15:00:00+00:00
-E3,Rochdale,Barnet,2026-11-28 15:00:00+00:00
-E3,Rotherham United,Oldham Athletic,2026-11-28 15:00:00+00:00
-E3,Salford City,Gillingham,2026-11-28 15:00:00+00:00
-E3,Shrewsbury Town,Cheltenham Town,2026-11-28 15:00:00+00:00
-E3,Swindon Town,Chesterfield,2026-11-28 15:00:00+00:00
-E3,Walsall,Northampton Town,2026-11-28 15:00:00+00:00
+E3,Rotherham United,Crawley Town,2027-02-02 19:45:00+00:00
+E3,Walsall,Barnet,2027-02-02 19:45:00+00:00
 E3,Accrington Stanley,Crewe Alexandra,2026-12-01 19:45:00+00:00
 E3,Barnet,Rotherham United,2026-12-01 19:45:00+00:00
 E3,Cheltenham Town,Rochdale,2026-12-01 19:45:00+00:00
@@ -1352,10 +1316,6 @@ E3,Shrewsbury Town,York City,2027-05-08 14:00:00+00:00
 E3,Swindon Town,Gillingham,2027-05-08 14:00:00+00:00
 E3,Walsall,Newport County,2027-05-08 14:00:00+00:00
 SP1,Rayo Vallecano,Athletic Club,2026-12-09 19:00:00+00:00
-SP1,Real Betis,Rayo Vallecano,2026-11-28 13:00:00+00:00
-SP1,Málaga CF,Athletic Club,2026-11-28 15:15:00+00:00
-SP1,Elche CF,Atlético de Madrid,2026-11-28 17:30:00+00:00
-SP1,Real Madrid,Deportivo Alavés,2026-11-28 20:00:00+00:00
 SP1,Valencia CF,CA Osasuna,2026-11-29 13:00:00+00:00
 SP1,RC Deportivo,FC Barcelona,2026-11-29 15:15:00+00:00
 SP1,Celta,Villarreal CF,2026-11-29 17:30:00+00:00
@@ -1371,16 +1331,16 @@ SP1,Athletic Club,Real Madrid,2026-12-06 15:15:00+00:00
 SP1,Getafe CF,Valencia CF,2026-12-06 17:30:00+00:00
 SP1,Atlético de Madrid,Real Betis,2026-12-06 20:00:00+00:00
 SP1,Sevilla FC,Málaga CF,2026-12-07 20:00:00+00:00
-SP1,Atlético de Madrid,Valencia CF,2026-12-13 00:00:00+00:00
-SP1,Real Betis,R. Racing Club,2026-12-13 00:00:00+00:00
-SP1,RC Deportivo,Athletic Club,2026-12-13 00:00:00+00:00
-SP1,Elche CF,Sevilla FC,2026-12-13 00:00:00+00:00
-SP1,RCD Espanyol de Barcelona,Celta,2026-12-13 00:00:00+00:00
-SP1,Levante UD,Deportivo Alavés,2026-12-13 00:00:00+00:00
-SP1,Málaga CF,FC Barcelona,2026-12-13 00:00:00+00:00
-SP1,Real Madrid,CA Osasuna,2026-12-13 00:00:00+00:00
-SP1,Real Sociedad,Getafe CF,2026-12-13 00:00:00+00:00
-SP1,Villarreal CF,Rayo Vallecano,2026-12-13 00:00:00+00:00
+SP1,Elche CF,Sevilla FC,2026-12-11 20:00:00+00:00
+SP1,Levante UD,Deportivo Alavés,2026-12-12 13:00:00+00:00
+SP1,Villarreal CF,Rayo Vallecano,2026-12-12 15:15:00+00:00
+SP1,Málaga CF,FC Barcelona,2026-12-12 17:30:00+00:00
+SP1,Real Betis,R. Racing Club,2026-12-12 20:00:00+00:00
+SP1,Atlético de Madrid,Valencia CF,2026-12-13 13:00:00+00:00
+SP1,RC Deportivo,Athletic Club,2026-12-13 15:15:00+00:00
+SP1,Real Sociedad,Getafe CF,2026-12-13 17:30:00+00:00
+SP1,Real Madrid,CA Osasuna,2026-12-13 20:00:00+00:00
+SP1,RCD Espanyol de Barcelona,Celta,2026-12-14 20:00:00+00:00
 SP1,Deportivo Alavés,Elche CF,2026-12-20 00:00:00+00:00
 SP1,Athletic Club,Real Betis,2026-12-20 00:00:00+00:00
 SP1,Celta,Atlético de Madrid,2026-12-20 00:00:00+00:00
@@ -1601,9 +1561,6 @@ SP1,Málaga CF,Sevilla FC,2027-05-30 00:00:00+00:00
 SP1,CA Osasuna,Valencia CF,2027-05-30 00:00:00+00:00
 SP1,Real Madrid,RC Deportivo,2027-05-30 00:00:00+00:00
 SP1,Real Sociedad,Villarreal CF,2027-05-30 00:00:00+00:00
-I1,Frosinone,Parma,2026-11-28 14:00:00+00:00
-I1,Torino,Lazio,2026-11-28 17:00:00+00:00
-I1,Internazionale,Genoa,2026-11-28 19:45:00+00:00
 I1,Udinese,Fiorentina,2026-11-29 11:30:00+00:00
 I1,Sassuolo,Napoli,2026-11-29 14:00:00+00:00
 I1,Roma,Monza,2026-11-29 17:00:00+00:00
@@ -1860,11 +1817,6 @@ I1,Milan,Udinese,2027-05-30 00:00:00+00:00
 I1,Monza,Torino,2027-05-30 00:00:00+00:00
 I1,Napoli,Atalanta,2027-05-30 00:00:00+00:00
 I1,Sassuolo,Internazionale,2027-05-30 00:00:00+00:00
-D1,SC Paderborn 07,FC Schalke 04,2026-11-28 14:30:00+00:00
-D1,1. FC Köln,SV Elversberg,2026-11-28 14:30:00+00:00
-D1,Hamburger SV,FC Bayern München,2026-11-28 14:30:00+00:00
-D1,1. FSV Mainz 05,1. FC Union Berlin,2026-11-28 14:30:00+00:00
-D1,VfB Stuttgart,Eintracht Frankfurt,2026-11-28 17:30:00+00:00
 D1,Sport-Club Freiburg,RB Leipzig,2026-11-29 14:30:00+00:00
 D1,TSG Hoffenheim,FC Augsburg,2026-11-29 16:30:00+00:00
 D1,Borussia Dortmund,Bayer 04 Leverkusen,2026-11-29 18:30:00+00:00
@@ -2075,11 +2027,6 @@ D1,FC Augsburg,Hamburger SV,2027-05-22 13:30:00+00:00
 D1,Sport-Club Freiburg,Borussia Dortmund,2027-05-22 13:30:00+00:00
 D1,RB Leipzig,TSG Hoffenheim,2027-05-22 13:30:00+00:00
 D1,FC Bayern München,Eintracht Frankfurt,2027-05-22 13:30:00+00:00
-F1,Angers SCO,RC Lens,2026-11-28 16:15:00+00:00
-F1,Havre Athletic Club,RC Strasbourg Alsace,2026-11-28 19:45:00+00:00
-F1,Le Mans FC,LOSC Lille,2026-11-28 19:45:00+00:00
-F1,OGC Nice,Estac Troyes,2026-11-28 19:45:00+00:00
-F1,Paris Saint-Germain,FC Lorient,2026-11-28 19:45:00+00:00
 F1,AJ Auxerre,Olympique de Marseille,2026-11-29 14:00:00+00:00
 F1,Toulouse FC,Stade Rennais FC,2026-11-29 16:15:00+00:00
 F1,Olympique Lyonnais,AS Monaco,2026-11-29 19:45:00+00:00
@@ -2471,9 +2418,6 @@ F2,Red Star FC,Clermont Foot 63,2027-05-21 22:00:00+00:00
 F2,Stade DE Reims,US Boulogne CO,2027-05-21 22:00:00+00:00
 F2,AS Saint-Étienne,Pau FC,2027-05-21 22:00:00+00:00
 N1,FC Utrecht,Go Ahead Eagles,2026-09-08 12:00:00+00:00
-N1,Excelsior Rotterdam,Telstar,2026-11-28 15:30:00+00:00
-N1,PSV,Go Ahead Eagles,2026-11-28 17:45:00+00:00
-N1,SC Cambuur,Sparta Rotterdam,2026-11-28 20:00:00+00:00
 N1,ADO Den Haag,FC Utrecht,2026-11-29 11:15:00+00:00
 N1,Fortuna Sittard,sc Heerenveen,2026-11-29 13:30:00+00:00
 N1,Feyenoord,Ajax,2026-11-29 13:30:00+00:00
@@ -2660,10 +2604,6 @@ N1,PEC Zwolle,FC Twente,2027-05-23 12:30:00+00:00
 N1,Feyenoord,FC Groningen,2027-05-23 12:30:00+00:00
 N1,ADO Den Haag,AZ,2027-05-23 12:30:00+00:00
 P1,Estoril Praia,Marítimo M.,2027-01-04 20:15:00+00:00
-P1,FC Arouca,Rio Ave FC,2026-11-28 15:30:00+00:00
-P1,Moreirense FC,Santa Clara,2026-11-28 15:30:00+00:00
-P1,Académico,FC Alverca,2026-11-28 18:00:00+00:00
-P1,Vitória SC,Estrela Amadora,2026-11-28 20:30:00+00:00
 P1,Gil Vicente FC,Estoril Praia,2026-11-29 18:00:00+00:00
 P1,FC Porto,Sporting CP,2026-11-29 20:30:00+00:00
 P1,Casa Pia AC,SC Braga,2026-11-30 20:15:00+00:00
@@ -2686,42 +2626,42 @@ P1,Moreirense FC,FC Famalicão,2026-12-13 15:30:00+00:00
 P1,Vitória SC,FC Alverca,2026-12-13 18:00:00+00:00
 P1,FC Porto,Estrela Amadora,2026-12-13 20:30:00+00:00
 P1,SL Benfica,SC Braga,2026-12-14 20:15:00+00:00
-P1,FC Alverca,Gil Vicente FC,2026-12-20 00:00:00+00:00
-P1,Estrela Amadora,Marítimo M.,2026-12-20 00:00:00+00:00
-P1,FC Arouca,Casa Pia AC,2026-12-20 00:00:00+00:00
-P1,SC Braga,Académico,2026-12-20 00:00:00+00:00
-P1,FC Famalicão,FC Porto,2026-12-20 00:00:00+00:00
-P1,CD Nacional,Moreirense FC,2026-12-20 00:00:00+00:00
-P1,Rio Ave FC,SL Benfica,2026-12-20 00:00:00+00:00
-P1,Santa Clara,Vitória SC,2026-12-20 00:00:00+00:00
-P1,Sporting CP,Estoril Praia,2026-12-20 00:00:00+00:00
-P1,Casa Pia AC,FC Famalicão,2026-12-27 00:00:00+00:00
-P1,Estoril Praia,FC Alverca,2026-12-27 00:00:00+00:00
-P1,Gil Vicente FC,FC Arouca,2026-12-27 00:00:00+00:00
-P1,Marítimo M.,SC Braga,2026-12-27 00:00:00+00:00
-P1,Moreirense FC,Académico,2026-12-27 00:00:00+00:00
-P1,FC Porto,CD Nacional,2026-12-27 00:00:00+00:00
-P1,Santa Clara,Estrela Amadora,2026-12-27 00:00:00+00:00
-P1,SL Benfica,Sporting CP,2026-12-27 00:00:00+00:00
-P1,Vitória SC,Rio Ave FC,2026-12-27 00:00:00+00:00
-P1,Académico,Casa Pia AC,2027-01-10 00:00:00+00:00
-P1,FC Alverca,Marítimo M.,2027-01-10 00:00:00+00:00
-P1,Estrela Amadora,Estoril Praia,2027-01-10 00:00:00+00:00
-P1,FC Arouca,SL Benfica,2027-01-10 00:00:00+00:00
-P1,SC Braga,FC Porto,2027-01-10 00:00:00+00:00
-P1,FC Famalicão,Vitória SC,2027-01-10 00:00:00+00:00
-P1,CD Nacional,Gil Vicente FC,2027-01-10 00:00:00+00:00
-P1,Rio Ave FC,Moreirense FC,2027-01-10 00:00:00+00:00
-P1,Sporting CP,Santa Clara,2027-01-10 00:00:00+00:00
-P1,Sporting CP,Estrela Amadora,2027-01-17 00:00:00+00:00
-P1,FC Famalicão,Estoril Praia,2027-01-17 00:00:00+00:00
-P1,Rio Ave FC,Gil Vicente FC,2027-01-17 00:00:00+00:00
-P1,Casa Pia AC,Marítimo M.,2027-01-17 00:00:00+00:00
-P1,SC Braga,Moreirense FC,2027-01-17 00:00:00+00:00
-P1,FC Alverca,FC Porto,2027-01-17 00:00:00+00:00
-P1,CD Nacional,Santa Clara,2027-01-17 00:00:00+00:00
-P1,Académico,SL Benfica,2027-01-17 00:00:00+00:00
-P1,FC Arouca,Vitória SC,2027-01-17 00:00:00+00:00
+P1,FC Alverca,Gil Vicente FC,2026-12-19 18:00:00+00:00
+P1,FC Arouca,Casa Pia AC,2026-12-19 20:30:00+00:00
+P1,CD Nacional,Moreirense FC,2026-12-20 15:30:00+00:00
+P1,Estrela Amadora,Marítimo M.,2026-12-20 18:00:00+00:00
+P1,Santa Clara,Vitória SC,2026-12-20 20:30:00+00:00
+P1,Rio Ave FC,SL Benfica,2026-12-21 18:45:00+00:00
+P1,FC Famalicão,FC Porto,2026-12-21 20:45:00+00:00
+P1,SC Braga,Académico,2026-12-22 18:45:00+00:00
+P1,Sporting CP,Estoril Praia,2026-12-22 20:45:00+00:00
+P1,Santa Clara,Estrela Amadora,2026-12-27 15:30:00+00:00
+P1,Marítimo M.,SC Braga,2026-12-28 18:00:00+00:00
+P1,Gil Vicente FC,FC Arouca,2026-12-28 18:45:00+00:00
+P1,FC Porto,CD Nacional,2026-12-28 20:45:00+00:00
+P1,Casa Pia AC,FC Famalicão,2026-12-29 18:45:00+00:00
+P1,SL Benfica,Sporting CP,2026-12-29 20:45:00+00:00
+P1,Estoril Praia,FC Alverca,2026-12-30 20:15:00+00:00
+P1,Moreirense FC,Académico,2027-01-03 15:30:00+00:00
+P1,Vitória SC,Rio Ave FC,2027-01-03 20:30:00+00:00
+P1,Sporting CP,Santa Clara,2027-01-02 20:30:00+00:00
+P1,FC Alverca,Marítimo M.,2027-01-10 15:30:00+00:00
+P1,CD Nacional,Gil Vicente FC,2027-01-10 15:30:00+00:00
+P1,Académico,Casa Pia AC,2027-01-10 18:00:00+00:00
+P1,FC Arouca,SL Benfica,2027-01-10 18:00:00+00:00
+P1,Rio Ave FC,Moreirense FC,2027-01-10 18:00:00+00:00
+P1,SC Braga,FC Porto,2027-01-10 20:30:00+00:00
+P1,FC Famalicão,Vitória SC,2027-01-11 18:45:00+00:00
+P1,Estrela Amadora,Estoril Praia,2027-01-11 20:15:00+00:00
+P1,FC Alverca,FC Porto,2027-01-15 20:15:00+00:00
+P1,CD Nacional,Santa Clara,2027-01-16 15:30:00+00:00
+P1,SC Braga,Moreirense FC,2027-01-16 18:00:00+00:00
+P1,Sporting CP,Estrela Amadora,2027-01-16 20:30:00+00:00
+P1,Casa Pia AC,Marítimo M.,2027-01-17 15:30:00+00:00
+P1,Académico,SL Benfica,2027-01-17 18:00:00+00:00
+P1,Rio Ave FC,Gil Vicente FC,2027-01-17 20:30:00+00:00
+P1,FC Famalicão,Estoril Praia,2027-01-18 18:45:00+00:00
+P1,FC Arouca,Vitória SC,2027-01-18 20:45:00+00:00
 P1,Santa Clara,Académico,2027-01-24 00:00:00+00:00
 P1,Estrela Amadora,FC Alverca,2027-01-24 00:00:00+00:00
 P1,Moreirense FC,FC Arouca,2027-01-24 00:00:00+00:00
@@ -2866,8 +2806,6 @@ P1,Vitória SC,FC Famalicão,2027-05-15 23:00:00+00:00
 P1,Gil Vicente FC,CD Nacional,2027-05-15 23:00:00+00:00
 P1,Moreirense FC,Rio Ave FC,2027-05-15 23:00:00+00:00
 P1,Santa Clara,Sporting CP,2027-05-15 23:00:00+00:00
-T1,Samsunspor,Gençlerbirligi,2026-11-28 13:00:00+00:00
-T1,Gaziantep,Amedspor,2026-11-28 16:00:00+00:00
 T1,Çorum,Kocaelispor,2026-11-29 10:30:00+00:00
 T1,Eyüpspor,Istanbul Basaksehir,2026-11-29 13:00:00+00:00
 T1,Fenerbahçe,Erzurumspor,2026-11-29 16:00:00+00:00
@@ -3063,11 +3001,6 @@ T1,Amedspor,Fenerbahçe,2027-05-22 21:00:00+00:00
 T1,Kasimpasa,Kocaelispor,2027-05-22 21:00:00+00:00
 T1,Trabzonspor,Erzurumspor,2027-05-22 21:00:00+00:00
 SC0,Dundee United,Heart of Midlothian,2027-01-12 19:45:00+00:00
-SC0,Aberdeen,Dundee,2026-11-28 15:00:00+00:00
-SC0,Dundee United,St. Johnstone,2026-11-28 15:00:00+00:00
-SC0,Rangers,Falkirk,2026-11-28 15:00:00+00:00
-SC0,St. Mirren,Kilmarnock,2026-11-28 15:00:00+00:00
-SC0,Motherwell,Hibernian,2026-11-28 17:45:00+00:00
 SC0,Heart of Midlothian,Celtic,2026-11-29 15:00:00+00:00
 SC0,Dundee,Celtic,2026-12-02 19:45:00+00:00
 SC0,Falkirk,Motherwell,2026-12-02 19:45:00+00:00
@@ -3118,23 +3051,23 @@ SC0,Kilmarnock,St. Mirren,2027-01-09 15:00:00+00:00
 SC0,St. Johnstone,Falkirk,2027-01-09 15:00:00+00:00
 SC0,Dundee United,Rangers,2027-01-09 17:30:00+00:00
 SC0,Dundee,Aberdeen,2027-01-23 15:00:00+00:00
-SC0,Falkirk,Heart of Midlothian,2027-01-23 15:00:00+00:00
 SC0,Hibernian,Kilmarnock,2027-01-23 15:00:00+00:00
 SC0,Motherwell,Dundee United,2027-01-23 15:00:00+00:00
 SC0,Rangers,St. Johnstone,2027-01-23 15:00:00+00:00
+SC0,Falkirk,Heart of Midlothian,2027-01-23 17:45:00+00:00
 SC0,St. Mirren,Celtic,2027-01-24 15:00:00+00:00
-SC0,Aberdeen,Rangers,2027-01-30 15:00:00+00:00
+SC0,Aberdeen,Rangers,2027-01-29 20:00:00+00:00
 SC0,Dundee,Hibernian,2027-01-30 15:00:00+00:00
-SC0,Heart of Midlothian,St. Mirren,2027-01-30 15:00:00+00:00
 SC0,Kilmarnock,Motherwell,2027-01-30 15:00:00+00:00
 SC0,St. Johnstone,Dundee United,2027-01-30 15:00:00+00:00
+SC0,Heart of Midlothian,St. Mirren,2027-01-30 17:45:00+00:00
 SC0,Celtic,Falkirk,2027-01-31 15:00:00+00:00
 SC0,Aberdeen,Falkirk,2027-02-03 19:45:00+00:00
 SC0,Dundee United,Hibernian,2027-02-03 19:45:00+00:00
 SC0,Heart of Midlothian,Dundee,2027-02-03 19:45:00+00:00
-SC0,Motherwell,Celtic,2027-02-03 19:45:00+00:00
 SC0,Rangers,Kilmarnock,2027-02-03 19:45:00+00:00
 SC0,St. Mirren,St. Johnstone,2027-02-03 19:45:00+00:00
+SC0,Motherwell,Celtic,2027-02-03 20:00:00+00:00
 SC0,Celtic,Heart of Midlothian,2027-02-13 15:00:00+00:00
 SC0,Dundee,St. Johnstone,2027-02-13 15:00:00+00:00
 SC0,Falkirk,Rangers,2027-02-13 15:00:00+00:00
