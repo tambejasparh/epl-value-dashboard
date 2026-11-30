@@ -1,22 +1,9 @@
 # Football predictions — day by day
-_Updated Mon 30 Nov 2026 17:44 (Africa/Douala time). Bankroll for stakes: 100.00_
+_Updated Mon 30 Nov 2026 22:49 (Africa/Douala time). Bankroll for stakes: 100.00_
 
 ## 🟢 Safe goals picks — Under 4.5 / 5.5 / 6.5 85%+, Over 0.5 / 1.5 98%+, BTTS 96%+
 
 _Safest first. 💚 = 1xBet pays at least the fair minimum._
-
-### Monday 30 November (8 matches)
-
-1. 21:00 · **Espanol v Getafe** (Spain - La Liga) — Over/Under → Under 4.5 · 94%
-2. 18:30 · **Lecce v Atalanta** (Italy - Serie A) — Over/Under → Under 5.5 · 93%
-3. 20:30 · **Oviedo v Celta B** (Spain - Segunda Division) — Over/Under → Under 5.5 · 92%
-4. 21:15 · **Benfica v Famalicao** (Portugal - Primeira Liga) — Over/Under → Under 5.5 · 90%
-5. 19:00 · **Besiktas v Galatasaray** (Turkey - Super Lig) — Over/Under → Under 5.5 · 89%
-6. 21:15 · **Casa Pia v Sp Braga** (Portugal - Primeira Liga) — Over/Under → Under 4.5 · 89%
-7. 20:45 · **Cagliari v Milan** (Italy - Serie A) — Over/Under → Under 4.5 · 88%
-8. 20:30 · **Catanzaro v Avellino** (Italy - Serie B) — Over/Under → Under 4.5 · 86%
-
-🎟️ One ticket with the top matches — top 2: 88% · top 3: 81% · top 5: 65% · top 8: 44%
 
 ### Tuesday 01 December (24 matches)
 
@@ -187,24 +174,21 @@ _Safest first. 💚 = 1xBet pays at least the fair minimum._
 
 🎟️ One ticket with the top matches — top 2: 93% · top 3: 87% · top 5: 75% · top 8: 59% · top 10: 49%
 
+### Monday 07 December (7 matches)
+
+1. 20:45 · **Rodez v Reims** (France - Ligue 2) — Over/Under → Under 5.5 · 92%
+2. 21:00 · **Hibernian v Rangers** (Scotland - Premiership) — Over/Under → Under 5.5 · 92%
+3. 21:15 · **Alverca v Moreirense** (Portugal - Primeira Liga) — Over/Under → Under 4.5 · 89%
+4. 20:45 · **Fiorentina v Cagliari** (Italy - Serie A) — Over/Under → Under 4.5 · 89%
+5. 18:00 · **Kasimpasa v Goztep** (Turkey - Super Lig) — Over/Under → Under 4.5 · 87%
+6. 18:30 · **Venezia v Sassuolo** (Italy - Serie A) — Over/Under → Under 4.5 · 86%
+7. 21:00 · **Sevilla v Malaga** (Spain - La Liga) — Over/Under → Under 4.5 · 85%
+
+🎟️ One ticket with the top matches — top 2: 85% · top 3: 76% · top 5: 59%
+
 ## ✅ Your bets for each day (already checked - just place them)
 
 _Only 85%+ picks, backed by bookmaker odds (or 88%+ without), with no key player missing for the team you back. Skip a bet if your odds are lower than the number shown._
-
-### Monday 30 November
-
-1. 21:15 · **Benfica v Famalicao** (Portugal - Primeira Liga)  
-   ✅ **BET: Benfica total goals → Over 0.5** — only if odds are **1.14+** (90% chance)
-2. 21:15 · **Casa Pia v Sp Braga** (Portugal - Primeira Liga)  
-   ✅ **BET: Over/Under (total goals) → Under 4.5** — only if odds are **1.16+** (89% chance)
-3. 20:45 · **Cagliari v Milan** (Italy - Serie A)  
-   ✅ **BET: Over/Under (total goals) → Under 4.5** — only if odds are **1.17+** (88% chance)
-4. 20:30 · **Oviedo v Celta B** (Spain - Segunda Division)  
-   ✅ **BET: Oviedo total goals → Over 0.5** — only if odds are **1.20+** (86% chance)
-5. 20:30 · **Catanzaro v Avellino** (Italy - Serie B)  
-   ✅ **BET: Over/Under (total goals) → Under 4.5** — only if odds are **1.20+** (86% chance)
-
-🎟️ All 5 on one ticket: all 5 win about **52%** of the time (lose about 48%). Take it only if the ticket's total odds are at least **2.24**. A 2-pick ticket (#1 + #2) wins about 80%. In testing on 472 past match days, the top-5 ticket won on 67% of days - it still lost about 1 day in 3.
 
 ### Tuesday 01 December
 
@@ -288,20 +272,18 @@ _Only 85%+ picks, backed by bookmaker odds (or 88%+ without), with no key player
 
 🎟️ All 5 on one ticket: all 5 win about **61%** of the time (lose about 39%). Take it only if the ticket's total odds are at least **1.89**. A 2-pick ticket (#1 + #2) wins about 83%. In testing on 472 past match days, the top-5 ticket won on 67% of days - it still lost about 1 day in 3.
 
+### Monday 07 December
+
+1. 21:15 · **Alverca v Moreirense** (Portugal - Primeira Liga)  
+   ✅ **BET: Over/Under (total goals) → Under 4.5** — only if odds are **1.16+** (89% chance)
+2. 20:45 · **Fiorentina v Cagliari** (Italy - Serie A)  
+   ✅ **BET: Over/Under (total goals) → Under 4.5** — only if odds are **1.16+** (89% chance)
+
+🎟️ All 2 on one ticket: all 2 win about **80%** of the time (lose about 20%). Take it only if the ticket's total odds are at least **1.33**. In testing on 472 past match days, the top-2 ticket won on 83% of days - it still lost about 1 day in 6.
+
 ## 📋 Every match: what to bet (whatever the odds)
 
 _✅ = passes all checks (same as 'Your bets'); ⚠️ = riskier._
-
-### Monday 30 November (8 matches)
-
-- ✅ 21:15 · **Benfica v Famalicao** (Portugal - Primeira Liga) — BET: Benfica total goals → Over 0.5 · 90%
-- ✅ 21:15 · **Casa Pia v Sp Braga** (Portugal - Primeira Liga) — BET: Over/Under (total goals) → Under 4.5 · 89%
-- ✅ 20:45 · **Cagliari v Milan** (Italy - Serie A) — BET: Over/Under (total goals) → Under 4.5 · 88%
-- ✅ 20:30 · **Oviedo v Celta B** (Spain - Segunda Division) — BET: Oviedo total goals → Over 0.5 · 86%
-- ✅ 20:30 · **Catanzaro v Avellino** (Italy - Serie B) — BET: Over/Under (total goals) → Under 4.5 · 86%
-- ⚠️ 21:00 · **Espanol v Getafe** (Spain - La Liga) — BET: Over/Under (total goals) → Under 3.5 · 85%
-- ⚠️ 18:30 · **Lecce v Atalanta** (Italy - Serie A) — BET: Over/Under (total goals) → Under 4.5 · 84%
-- ⚠️ 19:00 · **Besiktas v Galatasaray** (Turkey - Super Lig) — BET: Over/Under (total goals) → Over 1.5 · 84%
 
 ### Tuesday 01 December (24 matches)
 
@@ -460,12 +442,30 @@ _✅ = passes all checks (same as 'Your bets'); ⚠️ = riskier._
 - ⚠️ 15:00 · **Lazio v Atalanta** (Italy - Serie A) — BET: Over/Under (total goals) → Under 4.5 · 84%
 - ⚠️ 16:45 · **Den Haag v Excelsior** (Netherlands - Eredivisie) — BET: Over/Under (total goals) → Over 1.5 · 81%
 
+### Monday 07 December (7 matches)
+
+- ✅ 21:15 · **Alverca v Moreirense** (Portugal - Primeira Liga) — BET: Over/Under (total goals) → Under 4.5 · 89%
+- ✅ 20:45 · **Fiorentina v Cagliari** (Italy - Serie A) — BET: Over/Under (total goals) → Under 4.5 · 89%
+- ⚠️ 18:00 · **Kasimpasa v Goztep** (Turkey - Super Lig) — BET: Over/Under (total goals) → Under 4.5 · 87%
+- ⚠️ 18:30 · **Venezia v Sassuolo** (Italy - Serie A) — BET: Over/Under (total goals) → Under 4.5 · 86%
+- ⚠️ 21:00 · **Sevilla v Malaga** (Spain - La Liga) — BET: Over/Under (total goals) → Under 4.5 · 85%
+- ⚠️ 20:45 · **Rodez v Reims** (France - Ligue 2) — BET: Over/Under (total goals) → Under 4.5 · 83%
+- ⚠️ 21:00 · **Hibernian v Rangers** (Scotland - Premiership) — BET: Over/Under (total goals) → Under 4.5 · 82%
+
 ## 🧾 Results of the last days (bets given before kick-off)
 
 ### Monday 30 November
 
 ⏳ No finished results for this day yet.
 
+- ✅ 21:15 · **Benfica v Famalicao** — Benfica total goals → Over 0.5 (90%) → ⏳ playing / waiting for result
+- ✅ 21:15 · **Casa Pia v Sp Braga** — Over/Under (total goals) → Under 4.5 (89%) → ⏳ playing / waiting for result
+- ✅ 20:45 · **Cagliari v Milan** — Over/Under (total goals) → Under 4.5 (88%) → ⏳ playing / waiting for result
+- ✅ 20:30 · **Catanzaro v Avellino** — Over/Under (total goals) → Under 4.5 (86%) → ⏳ playing / waiting for result
+- ✅ 20:30 · **Oviedo v Celta B** — Oviedo total goals → Over 0.5 (86%) → ⏳ playing / waiting for result
+- ⚠️ 21:00 · **Espanol v Getafe** — Over/Under (total goals) → Under 3.5 (85%) → ⏳ playing / waiting for result
+- ⚠️ 18:30 · **Lecce v Atalanta** — Over/Under (total goals) → Under 4.5 (84%) → ⏳ playing / waiting for result
+- ⚠️ 19:00 · **Besiktas v Galatasaray** — Over/Under (total goals) → Over 1.5 (84%) → ⏳ playing / waiting for result
 - ⚠️ 17:00 · **Goztep v Trabzonspor** — Over/Under (total goals) → Under 4.5 (82%) → ⏳ playing / waiting for result
 
 ### Sunday 29 November
@@ -638,29 +638,9 @@ Results: **81 of 98 bets won** (83%) · ✅ checked bets: **42 of 52 won** · 6 
 - ⚠️ 13:30 · **Peterboro v Cambridge** — Over/Under (total goals) → Under 4.5 (81%) → ✅ WON 1-2
 - ⚠️ 18:30 · **Eibar v Burgos** — Over/Under (total goals) → Under 3.5 (81%) → ✅ WON 3-0
 
-### Friday 27 November
-
-Results: **13 of 15 bets won** (87%) · ✅ checked bets: **4 of 5 won**
-
-- ⚠️ 20:00 · **Groningen v Willem II** — Groningen total goals → Over 0.5 (91%) → ✅ WON 1-1
-- ✅ 18:00 · **Alanyaspor v Konyaspor** — Over/Under (total goals) → Under 4.5 (90%) → ✅ WON 1-2
-- ✅ 21:15 · **Maritimo v Nacional** — Over/Under (total goals) → Under 4.5 (89%) → ✅ WON 1-2
-- ⚠️ 20:45 · **Venezia v Bologna** — Over/Under (total goals) → Under 4.5 (89%) → ✅ WON 0-0
-- ✅ 21:00 · **Levante v Santander** — Over/Under (total goals) → Over 1.5 (89%) → ✅ WON 1-3
-- ⚠️ 20:45 · **Oud-Heverlee Leuven v Kortrijk** — Over/Under (total goals) → Under 4.5 (87%) → ✅ WON 2-2
-- ⚠️ 20:45 · **Brest v Paris FC** — Over/Under (total goals) → Under 4.5 (86%) → ✅ WON 1-0
-- ⚠️ 20:30 · **Werder Bremen v M'gladbach** — Werder Bremen total goals → Over 0.5 (86%) → ✅ WON 3-3
-- ✅ 21:00 · **Nott'm Forest v Chelsea** — Over/Under (total goals) → Under 4.5 (86%) → ❌ LOST 3-2
-- ✅ 18:30 · **Heidenheim v Nurnberg** — Over/Under (total goals) → Over 1.5 (86%) → ✅ WON 3-1
-- ⚠️ 18:00 · **Rizespor v Kasimpasa** — Over/Under (total goals) → Under 4.5 (85%) → ❌ LOST 3-2
-- ⚠️ 18:30 · **Bochum v Darmstadt** — Over/Under (total goals) → Under 4.5 (84%) → ✅ WON 2-0
-- ⚠️ 20:45 · **Scunthorpe v Wealdstone** — Scunthorpe total goals → Over 0.5 (84%) → ✅ WON 4-1
-- ⚠️ 20:30 · **Leganes v Sabadell** — Over/Under (total goals) → Under 3.5 (82%) → ✅ WON 0-0
-- ⚠️ 21:00 · **Southampton v Middlesbrough** — Over/Under (total goals) → Over 1.5 (81%) → ✅ WON 2-0
-
 ## 📈 Live track record of best picks
 
-**1376 of 1606 best picks won (86%)** · ✅ 'Your bets' (passed all checks): 272/316 (86%) · 🔒+⭐⭐⭐ picks: 443/501 (88%) · 182 waiting for results
+**1376 of 1606 best picks won (86%)** · ✅ 'Your bets' (passed all checks): 272/316 (86%) · 🔒+⭐⭐⭐ picks: 443/501 (88%) · 189 waiting for results
 Banker 190/213 (89%) · Strong 253/288 (88%) · Good 460/528 (87%) · Fair 473/577 (82%)
 
 **🛡️ Rules for low-odds betting (read every time)**
@@ -676,12 +656,6 @@ Banker 190/213 (89%) · Strong 253/288 (88%) · Good 460/528 (87%) · Fair 473/5
 No bets this week - the prices are fair. That is normal.
 
 ## 🎯 Strongest best picks (🔒 Banker + ⭐⭐⭐ Strong, same safety checks as 'Your bets'; won ~91% in testing)
-
-**Monday 30 November**
-- 21:15 · **Benfica v Famalicao** (Portugal - Primeira Liga) — 🔒 Benfica to score · 90% · bet at 1.14+  
-  📝 Open the 'Benfica total goals' (team goals) market and choose 'Over 0.5' (some bookmakers call it 'Benfica to score: Yes'). You WIN if Benfica scores at least 1 goal - the final result does not matter. You LOSE only if Benfica scores 0. Only place it if your bookmaker's odds for this choice are 1.14 or higher.
-- 21:15 · **Casa Pia v Sp Braga** (Portugal - Primeira Liga) — ⭐⭐⭐ Under 4.5 goals · 89% · bet at 1.16+  
-  📝 Open the 'Total goals' (Over/Under) market and choose 'Under 4.5'. You WIN if the match has 0, 1, 2, 3 or 4 goals in total (both teams added together). You LOSE if it has 5 or more goals. Only place it if your bookmaker's odds for this choice are 1.16 or higher.
 
 **Tuesday 01 December**
 - 20:45 · **Burton v Wigan** (England - League One) — 🔒 Under 4.5 goals · 92% · bet at 1.12+  
@@ -761,20 +735,13 @@ No bets this week - the prices are fair. That is normal.
 - 17:00 · **Trabzonspor v Corum** (Turkey - Super Lig) — ⭐⭐⭐ Trabzonspor to score · 90% · bet at 1.15+  
   📝 Open the 'Trabzonspor total goals' (team goals) market and choose 'Over 0.5' (some bookmakers call it 'Trabzonspor to score: Yes'). You WIN if Trabzonspor scores at least 1 goal - the final result does not matter. You LOSE only if Trabzonspor scores 0. Only place it if your bookmaker's odds for this choice are 1.15 or higher.
 
+**Monday 07 December**
+- 21:15 · **Alverca v Moreirense** (Portugal - Primeira Liga) — ⭐⭐⭐ Under 4.5 goals · 89% · bet at 1.16+  
+  📝 Open the 'Total goals' (Over/Under) market and choose 'Under 4.5'. You WIN if the match has 0, 1, 2, 3 or 4 goals in total (both teams added together). You LOSE if it has 5 or more goals. Only place it if your bookmaker's odds for this choice are 1.16 or higher.
+- 20:45 · **Fiorentina v Cagliari** (Italy - Serie A) — ⭐⭐⭐ Under 4.5 goals · 89% · bet at 1.16+  
+  📝 Open the 'Total goals' (Over/Under) market and choose 'Under 4.5'. You WIN if the match has 0, 1, 2, 3 or 4 goals in total (both teams added together). You LOSE if it has 5 or more goals. Only place it if your bookmaker's odds for this choice are 1.16 or higher.
+
 ## 📅 Every match, day by day
-
-### Monday 30 November (8 matches)
-
-| Time | Competition | Match | Advice | Stake | 🎯 Best pick | Predicted | H / D / A % | Over 0.5 / 1.5 / 2.5 / 3.5 / 4.5 / 5.5 / 6.5 % | Under 0.5 / 1.5 / 2.5 / 3.5 / 4.5 / 5.5 / 6.5 % |
-|---|---|---|---|---|---|---|---|---|---|
-| 18:30 | Italy - Serie A | Lecce v Atalanta | NO BET (model not profitable in this league) | - | ⭐ Under 4.5 goals · 84% · bet at 1.22+ | 0-1 | 23 / 25 / 52 | 93 / 73 / 48 / 26 / 12 / 5 / 2 | 7 / 27 / 52 / 74 / 88 / 95 / 98 |
-| 19:00 | Turkey - Super Lig | Besiktas v Galatasaray | NO BET (model not profitable in this league) | - | ⭐ Over 1.5 goals · 84% · bet at 1.23+ | 2-1 | 38 / 25 / 37 | 95 / 83 / 60 / 38 / 21 / 10 / 4 | 5 / 17 / 40 / 62 / 79 / 90 / 96 |
-| 20:30 | Italy - Serie B | Catanzaro v Avellino | NO BET (model not profitable in this league) | - | ⭐⭐ Under 4.5 goals · 86% · bet at 1.20+ | 1-0 | 45 / 27 / 28 | 92 / 76 / 50 / 28 / 13 / 5 / 2 | 8 / 24 / 50 / 72 / 87 / 95 / 98 |
-| 20:30 | Spain - Segunda Division | Oviedo v Celta B | NO BET (model not profitable in this league) | - | ⭐⭐ Oviedo to score · 86% · bet at 1.20+ | 2-1 | 55 / 23 / 22 | 95 / 79 / 56 / 34 / 18 / 8 / 3 | 5 / 21 / 44 / 66 / 82 / 92 / 97 |
-| 20:45 | Italy - Serie A | Cagliari v Milan | NO BET (model not profitable in this league) | - | ⭐⭐ Under 4.5 goals · 88% · bet at 1.17+ | 0-1 | 24 / 26 / 50 | 92 / 72 / 46 / 25 / 11 / 4 / 1 | 8 / 28 / 54 / 75 / 89 / 96 / 99 |
-| 21:00 | Spain - La Liga | Espanol v Getafe | NO BET (model not profitable in this league) | - | ⭐ Under 3.5 goals · 85% · bet at 1.22+ | 1-0 | 43 / 32 / 25 | 85 / 57 / 29 / 12 / 4 / 1 / 0 | 15 / 43 / 71 / 88 / 96 / 99 / 100 |
-| 21:15 | Portugal - Primeira Liga | Casa Pia v Sp Braga | NO BET (model not profitable in this league) | - | ⭐⭐⭐ Under 4.5 goals · 89% · bet at 1.16+ | 0-1 | 19 / 23 / 58 | 92 / 69 / 44 / 23 / 10 / 4 / 1 | 8 / 31 / 56 / 77 / 90 / 96 / 99 |
-| 21:15 | Portugal - Primeira Liga | Benfica v Famalicao | NO BET (model not profitable in this league) | - | 🔒 Benfica to score · 90% · bet at 1.14+ | 1-0 | 65 / 19 / 16 | 95 / 78 / 55 / 33 / 17 / 7 / 3 | 5 / 22 / 45 / 67 / 83 / 93 / 97 |
 
 ### Tuesday 01 December (24 matches)
 
@@ -944,6 +911,18 @@ No bets this week - the prices are fair. That is normal.
 | 20:45 | Italy - Serie A | Milan v Parma | NO BET (model not profitable in this league) | - | ⭐⭐⭐ Under 4.5 goals · 88% · bet at 1.17+ | 1-0 | 62 / 23 / 15 | 92 / 73 / 47 / 26 / 12 / 5 / 2 | 8 / 27 / 53 / 74 / 88 / 95 / 98 |
 | 21:00 | Spain - La Liga | Ath Madrid v Betis | NO BET (model not profitable in this league) | - | ⭐⭐ Ath Madrid to score · 85% · bet at 1.21+ | 2-1 | 57 / 23 / 20 | 95 / 80 / 57 / 35 / 18 / 8 / 3 | 5 / 20 / 43 / 65 / 82 / 92 / 97 |
 | 21:30 | Portugal - Primeira Liga | Famalicao v Academico Viseu | NO BET (model not profitable in this league) | - | ⭐⭐⭐ Under 4.5 goals · 90% · bet at 1.15+ | 1-0 | 45 / 26 / 29 | 92 / 69 / 44 / 23 / 10 / 4 / 1 | 8 / 31 / 56 / 77 / 90 / 96 / 99 |
+
+### Monday 07 December (7 matches)
+
+| Time | Competition | Match | Advice | Stake | 🎯 Best pick | Predicted | H / D / A % | Over 0.5 / 1.5 / 2.5 / 3.5 / 4.5 / 5.5 / 6.5 % | Under 0.5 / 1.5 / 2.5 / 3.5 / 4.5 / 5.5 / 6.5 % |
+|---|---|---|---|---|---|---|---|---|---|
+| 18:00 | Turkey - Super Lig | Kasimpasa v Goztep | NO BET (model not profitable in this league) | - | ⭐⭐ Under 4.5 goals · 87% · bet at 1.18+ | 0-1 | 36 / 28 / 36 | 92 / 75 / 49 / 27 / 13 / 5 / 2 | 8 / 25 / 51 / 73 / 87 / 95 / 98 |
+| 18:30 | Italy - Serie A | Venezia v Sassuolo | NO BET (model not profitable in this league) | - | ⭐⭐ Under 4.5 goals · 86% · bet at 1.20+ | 1-0 | 37 / 26 / 37 | 94 / 76 / 52 / 30 / 14 / 6 / 2 | 6 / 24 / 48 / 70 / 86 / 94 / 98 |
+| 20:45 | France - Ligue 2 | Rodez v Reims | NO BET (model not profitable in this league) | - | ⭐ Under 4.5 goals · 83% · bet at 1.24+ | 1-2 | 33 / 24 / 43 | 95 / 79 / 56 / 33 / 17 / 8 / 3 | 5 / 21 / 44 / 67 / 83 / 92 / 97 |
+| 20:45 | Italy - Serie A | Fiorentina v Cagliari | NO BET (model not profitable in this league) | - | ⭐⭐⭐ Under 4.5 goals · 89% · bet at 1.16+ | 1-0 | 46 / 26 / 28 | 92 / 71 / 46 / 24 / 11 / 4 / 1 | 8 / 29 / 54 / 76 / 89 / 96 / 99 |
+| 21:00 | Scotland - Premiership | Hibernian v Rangers | NO BET (model not profitable in this league) | - | ⭐ Under 4.5 goals · 82% · bet at 1.25+ | 1-2 | 28 / 23 / 49 | 95 / 79 / 57 / 34 / 18 / 8 / 3 | 5 / 21 / 43 / 66 / 82 / 92 / 97 |
+| 21:00 | Spain - La Liga | Sevilla v Malaga | NO BET (model not profitable in this league) | - | ⭐⭐ Under 4.5 goals · 85% · bet at 1.21+ | 1-0 | 61 / 22 / 17 | 94 / 77 / 53 / 30 / 15 / 6 / 2 | 6 / 23 / 47 / 70 / 85 / 94 / 98 |
+| 21:15 | Portugal - Primeira Liga | Alverca v Moreirense | NO BET (model not profitable in this league) | - | ⭐⭐⭐ Under 4.5 goals · 89% · bet at 1.16+ | 1-0 | 45 / 25 / 30 | 92 / 71 / 46 / 24 / 11 / 4 / 1 | 8 / 29 / 54 / 76 / 89 / 96 / 99 |
 
 ## ☑️ Before you place any bet
 1. Your bookmaker's odds must be **at least** the price shown (for 🏆 games: at least the 'back only at' price). Lower odds = skip the bet.
