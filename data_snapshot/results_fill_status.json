@@ -1,5 +1,5 @@
 {
- "time": "2026-11-29 23:03 UTC",
+ "time": "2026-11-30 16:44 UTC",
  "leagues": {
   "SC2": {
    "season": 2026,
@@ -55,7 +55,7 @@
    },
    "teams": []
   },
-  "E3": {
+  "E1": {
    "season": 2026,
    "finished": 0,
    "latest": null,
@@ -64,7 +64,7 @@
    },
    "teams": []
   },
-  "E1": {
+  "E3": {
    "season": 2026,
    "finished": 0,
    "latest": null,
@@ -105,6 +105,15 @@
    "finished": 0,
    "latest": null,
    "errors": {
+    "plan": "Free plans do not have access to this season, try from 2022 to 2024."
+   },
+   "teams": []
+  },
+  "I1": {
+   "season": 2026,
+   "finished": 0,
+   "latest": null,
+   "errors": {
     "http": 429
    },
    "teams": []
@@ -118,7 +127,7 @@
    },
    "teams": []
   },
-  "I1": {
+  "F1": {
    "season": 2026,
    "finished": 0,
    "latest": null,
@@ -128,15 +137,6 @@
    "teams": []
   },
   "SP1": {
-   "season": 2026,
-   "finished": 0,
-   "latest": null,
-   "errors": {
-    "http": 429
-   },
-   "teams": []
-  },
-  "F1": {
    "season": 2026,
    "finished": 0,
    "latest": null,
@@ -172,7 +172,7 @@
    },
    "teams": []
   },
-  "F2": {
+  "B1": {
    "season": 2026,
    "finished": 0,
    "latest": null,
@@ -181,7 +181,7 @@
    },
    "teams": []
   },
-  "B1": {
+  "F2": {
    "season": 2026,
    "finished": 0,
    "latest": null,
@@ -195,7 +195,7 @@
    "finished": 0,
    "latest": null,
    "errors": {
-    "http": 429
+    "plan": "Free plans do not have access to this season, try from 2022 to 2024."
    },
    "teams": []
   },
@@ -208,7 +208,7 @@
    },
    "teams": []
   },
-  "T1": {
+  "P1": {
    "season": 2026,
    "finished": 0,
    "latest": null,
@@ -217,7 +217,7 @@
    },
    "teams": []
   },
-  "P1": {
+  "T1": {
    "season": 2026,
    "finished": 0,
    "latest": null,
