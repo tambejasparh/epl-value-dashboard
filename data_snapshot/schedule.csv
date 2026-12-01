@@ -1309,7 +1309,6 @@ E3,Shrewsbury Town,York City,2027-05-08 14:00:00+00:00
 E3,Swindon Town,Gillingham,2027-05-08 14:00:00+00:00
 E3,Walsall,Newport County,2027-05-08 14:00:00+00:00
 SP1,Rayo Vallecano,Athletic Club,2026-12-09 19:00:00+00:00
-SP1,RCD Espanyol de Barcelona,Getafe CF,2026-11-30 20:00:00+00:00
 SP1,Deportivo Alavés,RCD Espanyol de Barcelona,2026-12-04 20:00:00+00:00
 SP1,R. Racing Club,RC Deportivo,2026-12-05 13:00:00+00:00
 SP1,Rayo Vallecano,Levante UD,2026-12-05 15:15:00+00:00
@@ -1330,16 +1329,16 @@ SP1,RC Deportivo,Athletic Club,2026-12-13 15:15:00+00:00
 SP1,Real Sociedad,Getafe CF,2026-12-13 17:30:00+00:00
 SP1,Real Madrid,CA Osasuna,2026-12-13 20:00:00+00:00
 SP1,RCD Espanyol de Barcelona,Celta,2026-12-14 20:00:00+00:00
-SP1,Deportivo Alavés,Elche CF,2026-12-20 00:00:00+00:00
-SP1,Athletic Club,Real Betis,2026-12-20 00:00:00+00:00
-SP1,Celta,Atlético de Madrid,2026-12-20 00:00:00+00:00
-SP1,RC Deportivo,Real Madrid,2026-12-20 00:00:00+00:00
-SP1,FC Barcelona,Real Sociedad,2026-12-20 00:00:00+00:00
+SP1,Sevilla FC,R. Racing Club,2026-12-19 13:00:00+00:00
+SP1,Valencia CF,RCD Espanyol de Barcelona,2026-12-19 15:15:00+00:00
+SP1,CA Osasuna,Villarreal CF,2026-12-19 17:30:00+00:00
+SP1,FC Barcelona,Real Sociedad,2026-12-19 20:00:00+00:00
 SP1,Getafe CF,Levante UD,2026-12-20 00:00:00+00:00
-SP1,CA Osasuna,Villarreal CF,2026-12-20 00:00:00+00:00
-SP1,Rayo Vallecano,Málaga CF,2026-12-20 00:00:00+00:00
-SP1,Sevilla FC,R. Racing Club,2026-12-20 00:00:00+00:00
-SP1,Valencia CF,RCD Espanyol de Barcelona,2026-12-20 00:00:00+00:00
+SP1,Rayo Vallecano,Málaga CF,2026-12-20 13:00:00+00:00
+SP1,Celta,Atlético de Madrid,2026-12-20 15:15:00+00:00
+SP1,Deportivo Alavés,Elche CF,2026-12-20 17:30:00+00:00
+SP1,RC Deportivo,Real Madrid,2026-12-20 20:00:00+00:00
+SP1,Athletic Club,Real Betis,2026-12-21 20:00:00+00:00
 SP1,Real Betis,Deportivo Alavés,2027-01-03 00:00:00+00:00
 SP1,Celta,RC Deportivo,2027-01-03 00:00:00+00:00
 SP1,RCD Espanyol de Barcelona,FC Barcelona,2027-01-03 00:00:00+00:00
@@ -1550,8 +1549,6 @@ SP1,Málaga CF,Sevilla FC,2027-05-30 00:00:00+00:00
 SP1,CA Osasuna,Valencia CF,2027-05-30 00:00:00+00:00
 SP1,Real Madrid,RC Deportivo,2027-05-30 00:00:00+00:00
 SP1,Real Sociedad,Villarreal CF,2027-05-30 00:00:00+00:00
-I1,Lecce,Atalanta,2026-11-30 17:30:00+00:00
-I1,Cagliari,Milan,2026-11-30 19:45:00+00:00
 I1,Bologna,Roma,2026-12-04 19:45:00+00:00
 I1,Monza,Como,2026-12-05 14:00:00+00:00
 I1,Frosinone,Internazionale,2026-12-05 17:00:00+00:00
@@ -2212,8 +2209,8 @@ F2,US Boulogne CO,Pau FC,2026-12-04 19:00:00+00:00
 F2,Clermont Foot 63,FC Metz,2026-12-04 19:00:00+00:00
 F2,Dijon FCO,FC Sochaux-Montbéliard,2026-12-04 19:00:00+00:00
 F2,Grenoble Foot 38,EN Avant Guingamp,2026-12-04 19:00:00+00:00
+F2,Montpellier Hérault SC,FC Nantes,2026-12-04 19:00:00+00:00
 F2,USL Dunkerque,Red Star FC,2026-12-05 13:00:00+00:00
-F2,Montpellier Hérault SC,FC Nantes,2026-12-05 13:00:00+00:00
 F2,AS Saint-Étienne,AS Nancy Lorraine,2026-12-05 19:45:00+00:00
 F2,Rodez Aveyron Football,Stade DE Reims,2026-12-07 19:45:00+00:00
 F2,US Boulogne CO,Rodez Aveyron Football,2026-12-11 19:00:00+00:00
@@ -2578,8 +2575,6 @@ N1,PEC Zwolle,FC Twente,2027-05-23 12:30:00+00:00
 N1,Feyenoord,FC Groningen,2027-05-23 12:30:00+00:00
 N1,ADO Den Haag,AZ,2027-05-23 12:30:00+00:00
 P1,Estoril Praia,Marítimo M.,2027-01-04 20:15:00+00:00
-P1,Casa Pia AC,SC Braga,2026-11-30 20:15:00+00:00
-P1,SL Benfica,FC Famalicão,2026-11-30 20:15:00+00:00
 P1,Sporting CP,Marítimo M.,2026-12-04 20:15:00+00:00
 P1,CD Nacional,SL Benfica,2026-12-05 15:30:00+00:00
 P1,Santa Clara,FC Porto,2026-12-05 18:00:00+00:00
@@ -2778,8 +2773,6 @@ P1,Vitória SC,FC Famalicão,2027-05-15 23:00:00+00:00
 P1,Gil Vicente FC,CD Nacional,2027-05-15 23:00:00+00:00
 P1,Moreirense FC,Rio Ave FC,2027-05-15 23:00:00+00:00
 P1,Santa Clara,Sporting CP,2027-05-15 23:00:00+00:00
-T1,Göztepe,Trabzonspor,2026-11-30 16:00:00+00:00
-T1,Besiktas,Galatasaray,2026-11-30 18:00:00+00:00
 T1,Galatasaray,Çaykur Rizespor,2026-12-04 17:00:00+00:00
 T1,Konyaspor,Gaziantep,2026-12-05 10:30:00+00:00
 T1,Amedspor,Alanyaspor,2026-12-05 13:00:00+00:00
