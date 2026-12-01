@@ -1,5 +1,5 @@
 # Football predictions — day by day
-_Updated Tue 01 Dec 2026 04:36 (Africa/Douala time). Bankroll for stakes: 100.00_
+_Updated Tue 01 Dec 2026 08:36 (Africa/Douala time). Bankroll for stakes: 100.00_
 
 ## 🟢 Safe goals picks — Under 4.5 / 5.5 / 6.5 85%+, Over 0.5 / 1.5 98%+, BTTS 96%+
 
@@ -531,7 +531,7 @@ Results: **43 of 51 bets won** (84%) · ✅ checked bets: **29 of 34 won** · 5 
 
 ### Saturday 28 November
 
-Results: **81 of 98 bets won** (83%) · ✅ checked bets: **42 of 52 won** · 6 still waiting
+Results: **81 of 98 bets won** (83%) · ✅ checked bets: **42 of 52 won** · 1 still waiting
 
 - ✅ 21:00 · **Real Madrid v Alaves** — Double Chance → 1X (Real Madrid or draw) (92%) → ❌ LOST 1-2
 - ✅ 16:00 · **Rangers v Falkirk** — Rangers total goals → Over 0.5 (92%) → ✅ WON 2-1
@@ -551,7 +551,6 @@ Results: **81 of 98 bets won** (83%) · ✅ checked bets: **42 of 52 won** · 6 
 - ✅ 13:00 · **Hertha v Karlsruhe** — Hertha total goals → Over 0.5 (90%) → ✅ WON 4-0
 - ✅ 15:30 · **Paderborn v Schalke 04** — Over/Under (total goals) → Under 4.5 (90%) → ❌ LOST 8-1
 - ✅ 16:00 · **Iraklis v Panetolikos** — Over/Under (total goals) → Under 4.5 (90%) → ✅ WON 3-0
-- ✅ 06:00 · **Shimizu S-Pulse v Urawa Reds** — Over/Under (total goals) → Under 4.5 (89%) → ⏳ playing / waiting for result
 - ✅ 16:15 · **Eldense v Girona** — Over/Under (total goals) → Under 4.5 (89%) → ❌ LOST 3-2
 - ✅ 15:00 · **Ascoli v Virtus Entella** — Over/Under (total goals) → Under 4.5 (89%) → ✅ WON 2-0
 - ✅ 15:00 · **Frosinone v Parma** — Frosinone total goals → Over 0.5 (89%) → ✅ WON 3-0
@@ -570,14 +569,11 @@ Results: **81 of 98 bets won** (83%) · ✅ checked bets: **42 of 52 won** · 6 
 - ✅ 16:00 · **Carlisle v Sutton** — Carlisle total goals → Over 0.5 (88%) → ✅ WON 3-0
 - ✅ 16:00 · **Harrogate v Yeovil** — Harrogate total goals → Over 0.5 (88%) → ⏳ playing / waiting for result
 - ✅ 20:45 · **Charleroi v Beveren** — Charleroi total goals → Over 0.5 (88%) → ❌ LOST 0-0
-- ⚠️ 07:00 · **Vissel Kobe v Chiba** — Over/Under (total goals) → Under 4.5 (88%) → ⏳ playing / waiting for result
 - ✅ 21:00 · **Cambuur v Sparta Rotterdam** — Over/Under (total goals) → Over 1.5 (88%) → ✅ WON 2-2
 - ✅ 18:00 · **Torino v Lazio** — Over/Under (total goals) → Under 4.5 (87%) → ✅ WON 1-2
-- ⚠️ 07:00 · **Kashima Antlers v Okayama** — Over/Under (total goals) → Under 4.5 (87%) → ⏳ playing / waiting for result
 - ✅ 16:00 · **Stockport v Leyton Orient** — Stockport total goals → Over 0.5 (87%) → ✅ WON 1-2
 - ✅ 16:00 · **Shrewsbury v Cheltenham** — Over/Under (total goals) → Under 4.5 (87%) → ✅ WON 1-3
 - ✅ 20:45 · **Le Mans v Lille** — Over/Under (total goals) → Under 4.5 (87%) → ✅ WON 2-1
-- ⚠️ 08:00 · **Kashiwa Reysol v Sanfrecce Hiroshima** — Over/Under (total goals) → Under 4.5 (87%) → ⏳ playing / waiting for result
 - ✅ 21:30 · **Guimaraes v Estrela** — Over/Under (total goals) → Under 4.5 (87%) → ✅ WON 1-1
 - ✅ 13:30 · **Bristol Rvs v Tranmere** — Over/Under (total goals) → Under 4.5 (87%) → ✅ WON 1-3
 - ✅ 16:00 · **Rotherham v Oldham** — Over/Under (total goals) → Under 4.5 (87%) → ❌ LOST 5-0
@@ -599,7 +595,6 @@ Results: **81 of 98 bets won** (83%) · ✅ checked bets: **42 of 52 won** · 6 
 - ✅ 16:00 · **Crewe v Grimsby** — Over/Under (total goals) → Under 4.5 (85%) → ❌ LOST 2-3
 - ✅ 16:00 · **Leicester v Mansfield** — Leicester total goals → Over 0.5 (85%) → ✅ WON 1-0
 - ⚠️ 16:00 · **Salford v Gillingham** — Over/Under (total goals) → Under 4.5 (85%) → ✅ WON 1-2
-- ⚠️ 06:00 · **Kyoto v Cerezo Osaka** — Kyoto total goals → Over 0.5 (85%) → ⏳ playing / waiting for result
 - ⚠️ 13:30 · **Lincoln v Wolves** — Wolves total goals → Over 0.5 (85%) → ❌ LOST 0-0
 - ⚠️ 13:30 · **Milton Keynes Dons v Notts County** — Over/Under (total goals) → Under 4.5 (85%) → ✅ WON 0-0
 - ⚠️ 16:00 · **Leeds v Coventry** — Leeds total goals → Over 0.5 (85%) → ✅ WON 3-0
