@@ -1,5 +1,4 @@
 Div,HomeTeam,AwayTeam,Kickoff
-E0,Coventry,Ipswich,2026-12-01 20:00:00+00:00
 E0,Chelsea,Crystal Palace,2026-12-02 19:30:00+00:00
 E0,Hull,Nott'm Forest,2026-12-02 19:30:00+00:00
 E0,Liverpool,Sunderland,2026-12-02 19:30:00+00:00
@@ -608,18 +607,6 @@ E2,Stevenage,Mansfield Town,2026-11-14 15:00:00+00:00
 E2,Wycombe Wanderers,Huddersfield Town,2026-11-14 15:00:00+00:00
 E2,Peterborough United,Oxford United,2026-12-05 15:00:00+00:00
 E2,Luton Town,Cambridge United,2027-02-02 19:45:00+00:00
-E2,Leyton Orient,Peterborough United,2026-12-01 19:00:00+00:00
-E2,Barnsley,Wycombe Wanderers,2026-12-01 19:45:00+00:00
-E2,Blackpool,Luton Town,2026-12-01 19:45:00+00:00
-E2,Bradford City,MK Dons,2026-12-01 19:45:00+00:00
-E2,Burton Albion,Wigan Athletic,2026-12-01 19:45:00+00:00
-E2,Cambridge United,Leicester City,2026-12-01 19:45:00+00:00
-E2,Huddersfield Town,Stevenage,2026-12-01 19:45:00+00:00
-E2,Mansfield Town,Stockport County,2026-12-01 19:45:00+00:00
-E2,Notts County,AFC Wimbledon,2026-12-01 19:45:00+00:00
-E2,Oxford United,Sheffield Wednesday,2026-12-01 19:45:00+00:00
-E2,Plymouth Argyle,Bromley,2026-12-01 19:45:00+00:00
-E2,Reading,Doncaster Rovers,2026-12-01 20:00:00+00:00
 E2,Leicester City,Sheffield Wednesday,2026-12-10 20:00:00+00:00
 E2,Burton Albion,Reading,2026-12-12 12:30:00+00:00
 E2,Stevenage,Stockport County,2026-12-12 12:30:00+00:00
@@ -960,17 +947,6 @@ E3,Walsall,Crawley Town,2026-12-05 15:00:00+00:00
 E3,Colchester United,Port Vale,2026-12-15 19:45:00+00:00
 E3,Rotherham United,Crawley Town,2027-02-02 19:45:00+00:00
 E3,Walsall,Barnet,2027-02-02 19:45:00+00:00
-E3,Accrington Stanley,Crewe Alexandra,2026-12-01 19:45:00+00:00
-E3,Barnet,Rotherham United,2026-12-01 19:45:00+00:00
-E3,Cheltenham Town,Rochdale,2026-12-01 19:45:00+00:00
-E3,Chesterfield,Exeter City,2026-12-01 19:45:00+00:00
-E3,Crawley Town,Port Vale,2026-12-01 19:45:00+00:00
-E3,Gillingham,Swindon Town,2026-12-01 19:45:00+00:00
-E3,Grimsby Town,Colchester United,2026-12-01 19:45:00+00:00
-E3,Newport County,Walsall,2026-12-01 19:45:00+00:00
-E3,Northampton Town,Fleetwood Town,2026-12-01 19:45:00+00:00
-E3,Oldham Athletic,Bristol Rovers,2026-12-01 19:45:00+00:00
-E3,York City,Shrewsbury Town,2026-12-01 19:45:00+00:00
 E3,Tranmere Rovers,Salford City,2026-12-05 15:00:00+00:00
 E3,Chesterfield,Grimsby Town,2026-12-12 12:30:00+00:00
 E3,Tranmere Rovers,York City,2026-12-12 12:30:00+00:00
