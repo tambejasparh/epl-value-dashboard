@@ -1,5 +1,5 @@
 # Football predictions — day by day
-_Updated Wed 02 Dec 2026 00:40 (Africa/Douala time). Bankroll for stakes: 100.00_
+_Updated Wed 02 Dec 2026 07:22 (Africa/Douala time). Bankroll for stakes: 100.00_
 
 ## 🟢 Safe goals picks — Under 4.5 / 5.5 / 6.5 85%+, Over 0.5 / 1.5 98%+, BTTS 96%+
 
@@ -481,7 +481,7 @@ Results: **9 of 9 bets won** (100%) · ✅ checked bets: **5 of 5 won**
 
 ### Sunday 29 November
 
-Results: **48 of 56 bets won** (86%) · ✅ checked bets: **30 of 35 won**
+Results: **44 of 52 bets won** (85%) · ✅ checked bets: **29 of 34 won**
 
 - ✅ 17:00 · **Fenerbahce v Erzurumspor** — Double Chance → 1X (Fenerbahce or draw) (92%) → ✅ WON 3-0
 - ✅ 17:15 · **Sampdoria v Cremonese** — Over/Under (total goals) → Under 4.5 (91%) → ✅ WON 1-2
@@ -489,13 +489,11 @@ Results: **48 of 56 bets won** (86%) · ✅ checked bets: **30 of 35 won**
 - ✅ 13:30 · **Magdeburg v Cottbus** — Magdeburg total goals → Over 0.5 (90%) → ✅ WON 2-1
 - ✅ 18:00 · **Aris v Olympiakos** — Over/Under (total goals) → Under 4.5 (90%) → ✅ WON 0-2
 - ✅ 18:00 · **Roma v Monza** — Double Chance → 1X (Roma or draw) (90%) → ✅ WON 4-0
-- ✅ 06:00 · **Mito v V-Varen Nagasaki** — Over/Under (total goals) → Under 4.5 (89%) → ✅ WON 1-0
 - ✅ 15:05 · **Sunderland v Tottenham** — Over/Under (total goals) → Under 4.5 (89%) → ✅ WON 0-2
 - ✅ 11:30 · **Corum v Kocaelispor** — Over/Under (total goals) → Under 4.5 (89%) → ✅ WON 0-1
 - ✅ 17:30 · **Hoffenheim v Augsburg** — Hoffenheim total goals → Over 0.5 (89%) → ❌ LOST 0-4
 - ✅ 16:15 · **La Coruna v Barcelona** — Double Chance → X2 (Barcelona or draw) (88%) → ✅ WON 1-5
 - ✅ 20:45 · **Como v Juventus** — Over/Under (total goals) → Under 4.5 (88%) → ✅ WON 3-0
-- ⚠️ 07:00 · **Kawasaki Frontale v Gamba Osaka** — Kawasaki Frontale total goals → Over 0.5 (88%) → ✅ WON 1-2
 - ⚠️ 08:00 · **Machida v Verdy** — Double Chance → 1X (Machida or draw) (88%) → ✅ WON 4-1
 - ✅ 16:15 · **Mallorca v Castellon** — Over/Under (total goals) → Under 4.5 (88%) → ✅ WON 0-0
 - ✅ 19:00 · **Gil Vicente v Estoril** — Over/Under (total goals) → Under 4.5 (88%) → ❌ LOST 4-1
@@ -510,7 +508,6 @@ Results: **48 of 56 bets won** (86%) · ✅ checked bets: **30 of 35 won**
 - ✅ 19:30 · **Arezzo v Pisa** — Over/Under (total goals) → Under 4.5 (87%) → ✅ WON 1-0
 - ✅ 19:15 · **St. Gilloise v Gent** — Double Chance → 1X (St. Gilloise or draw) (87%) → ✅ WON 3-1
 - ✅ 15:05 · **Brighton v Newcastle** — Brighton total goals → Over 0.5 (86%) → ❌ LOST 0-1
-- ⚠️ 06:00 · **Yokohama F. Marinos v FC Tokyo** — Over/Under (total goals) → Under 4.5 (86%) → ✅ WON 1-1
 - ✅ 15:00 · **Modena v Padova** — Over/Under (total goals) → Under 4.5 (86%) → ✅ WON 3-0
 - ✅ 15:05 · **Fulham v Bournemouth** — Over/Under (total goals) → Under 4.5 (86%) → ✅ WON 1-2
 - ✅ 20:00 · **AEK v PAOK** — Over/Under (total goals) → Under 4.5 (86%) → ❌ LOST 3-2
@@ -526,7 +523,6 @@ Results: **48 of 56 bets won** (86%) · ✅ checked bets: **30 of 35 won**
 - ⚠️ 12:30 · **Udinese v Fiorentina** — Over/Under (total goals) → Under 4.5 (85%) → ✅ WON 1-0
 - ⚠️ 15:00 · **Sassuolo v Napoli** — Napoli total goals → Over 0.5 (85%) → ❌ LOST 0-0
 - ⚠️ 13:00 · **Swansea v Cardiff** — Swansea total goals → Over 0.5 (84%) → ✅ WON 3-0
-- ⚠️ 07:00 · **Nagoya Grampus v Avispa Fukuoka** — Over/Under (total goals) → Under 3.5 (84%) → ✅ WON 1-0
 - ⚠️ 13:00 · **Everton v Liverpool** — Over/Under (total goals) → Under 4.5 (84%) → ✅ WON 1-1
 - ⚠️ 19:30 · **Dortmund v Leverkusen** — Dortmund total goals → Over 0.5 (84%) → ✅ WON 1-2
 - ⚠️ 15:30 · **Freiburg v RB Leipzig** — Over/Under (total goals) → Over 1.5 (84%) → ✅ WON 2-2
