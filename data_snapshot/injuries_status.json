@@ -1,17 +1,17 @@
 {
- "time": "2026-12-02 14:23 UTC",
+ "time": "2026-12-03 04:47 UTC",
  "key_present": true,
  "errors": [
-  "fixtures 2026-12-02: {'http': 429}",
   "fixtures 2026-12-03: {'http': 429}",
   "fixtures 2026-12-04: {'http': 429}",
-  "fixtures 2026-12-05: {'http': 429}"
+  "fixtures 2026-12-05: {'http': 429}",
+  "fixtures 2026-12-06: {'http': 429}"
  ],
  "leagues_found": {},
  "fixtures": 0,
  "result": "no upcoming fixtures found",
  "requests_used": 4,
- "odds_time": "2026-12-02 14:23 UTC",
+ "odds_time": "2026-12-03 04:47 UTC",
  "odds_calls": 0,
  "odds_rows": 0,
  "odds_fixtures": 0,
