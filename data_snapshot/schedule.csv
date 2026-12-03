@@ -1,12 +1,4 @@
 Div,HomeTeam,AwayTeam,Kickoff
-E0,Chelsea,Crystal Palace,2026-12-02 19:30:00+00:00
-E0,Hull,Nott'm Forest,2026-12-02 19:30:00+00:00
-E0,Liverpool,Sunderland,2026-12-02 19:30:00+00:00
-E0,Man City,Leeds,2026-12-02 19:30:00+00:00
-E0,Bournemouth,Brighton,2026-12-02 20:15:00+00:00
-E0,Aston Villa,Everton,2026-12-02 20:15:00+00:00
-E0,Brentford,Arsenal,2026-12-02 20:15:00+00:00
-E0,Newcastle,Man Utd,2026-12-02 20:15:00+00:00
 E0,Spurs,Fulham,2026-12-03 20:00:00+00:00
 E0,Chelsea,Liverpool,2026-12-05 12:30:00+00:00
 E0,Bournemouth,Hull,2026-12-05 15:00:00+00:00
@@ -1365,8 +1357,6 @@ SP1,CA Osasuna,RC Deportivo,2027-01-31 00:00:00+00:00
 SP1,Rayo Vallecano,Real Madrid,2027-01-31 00:00:00+00:00
 SP1,Sevilla FC,Athletic Club,2027-01-31 00:00:00+00:00
 SP1,Villarreal CF,R. Racing Club,2027-01-31 00:00:00+00:00
-SP1,Real Sociedad,Real Madrid,2026-12-02 18:00:00+00:00
-SP1,FC Barcelona,Atlético de Madrid,2026-12-02 20:30:00+00:00
 SP1,Deportivo Alavés,Celta,2027-02-07 00:00:00+00:00
 SP1,Athletic Club,CA Osasuna,2027-02-07 00:00:00+00:00
 SP1,Real Betis,Sevilla FC,2027-02-07 00:00:00+00:00
@@ -2939,12 +2929,6 @@ T1,Amedspor,Fenerbahçe,2027-05-22 21:00:00+00:00
 T1,Kasimpasa,Kocaelispor,2027-05-22 21:00:00+00:00
 T1,Trabzonspor,Erzurumspor,2027-05-22 21:00:00+00:00
 SC0,Dundee United,Heart of Midlothian,2027-01-12 19:45:00+00:00
-SC0,Dundee,Celtic,2026-12-02 19:45:00+00:00
-SC0,Falkirk,Motherwell,2026-12-02 19:45:00+00:00
-SC0,Heart of Midlothian,Aberdeen,2026-12-02 19:45:00+00:00
-SC0,Kilmarnock,Hibernian,2026-12-02 19:45:00+00:00
-SC0,Rangers,Dundee United,2026-12-02 19:45:00+00:00
-SC0,St. Johnstone,St. Mirren,2026-12-02 19:45:00+00:00
 SC0,Aberdeen,Dundee United,2026-12-05 15:00:00+00:00
 SC0,Celtic,St. Johnstone,2026-12-05 15:00:00+00:00
 SC0,Dundee,Falkirk,2026-12-05 15:00:00+00:00
