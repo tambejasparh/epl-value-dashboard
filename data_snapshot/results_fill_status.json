@@ -1,7 +1,7 @@
 {
- "time": "2026-12-06 23:11 UTC",
+ "time": "2026-12-07 16:49 UTC",
  "leagues": {
-  "SC2": {
+  "SC1": {
    "season": 2026,
    "finished": 0,
    "latest": null,
@@ -10,7 +10,7 @@
    },
    "teams": []
   },
-  "SC1": {
+  "SC2": {
    "season": 2026,
    "finished": 0,
    "latest": null,
@@ -28,7 +28,7 @@
    },
    "teams": []
   },
-  "E0": {
+  "EC": {
    "season": 2026,
    "finished": 0,
    "latest": null,
@@ -37,7 +37,7 @@
    },
    "teams": []
   },
-  "EC": {
+  "E0": {
    "season": 2026,
    "finished": 0,
    "latest": null,
@@ -82,7 +82,7 @@
    },
    "teams": []
   },
-  "D1": {
+  "D2": {
    "season": 2026,
    "finished": 0,
    "latest": null,
@@ -91,7 +91,7 @@
    },
    "teams": []
   },
-  "D2": {
+  "D1": {
    "season": 2026,
    "finished": 0,
    "latest": null,
@@ -127,7 +127,7 @@
    },
    "teams": []
   },
-  "SP1": {
+  "F1": {
    "season": 2026,
    "finished": 0,
    "latest": null,
@@ -136,7 +136,7 @@
    },
    "teams": []
   },
-  "F1": {
+  "SP1": {
    "season": 2026,
    "finished": 0,
    "latest": null,
