@@ -1861,80 +1861,101 @@ Kickoff (UTC),Match day,League,Competition,HomeTeam,AwayTeam,Pick key,Best pick,
 2026-12-07 20:00,2026-12-07,SC0,Scotland - Premiership,Hibernian,Rangers,AS,⭐ Rangers to score · 84% · bet at 1.23+,83.7,1.23,Fair,below 85%,1.21 - 1.72
 2026-12-07 20:00,2026-12-07,SP1,Spain - La Liga,Sevilla,Malaga,HS,⭐⭐ Sevilla to score · 86% · bet at 1.20+,85.7,1.2,Good,OK,1.87 - 0.89
 2026-12-07 20:15,2026-12-07,P1,Portugal - Primeira Liga,Alverca,Moreirense,U45,⭐⭐⭐ Under 4.5 goals · 89% · bet at 1.15+,89.3,1.15,Strong,OK,1.39 - 1.08
-2026-12-08 17:45,2026-12-08,UCL,UEFA Champions League,Villarreal,Sabah,HS,🔒 Villarreal to score · 91% · bet at 1.13+,91.1,1.13,Banker,OK,2.57 - 1.15
-2026-12-08 17:45,2026-12-08,UCL,UEFA Champions League,Viking,Feyenoord,O15,⭐ Over 1.5 goals · 84% · bet at 1.22+,84.2,1.22,Fair,below 85%,2.05 - 1.57
-2026-12-08 19:45,2026-12-08,E1,England - Championship,Swansea,Bolton,HS,⭐⭐ Swansea to score · 86% · bet at 1.20+,86.0,1.2,Good,no bookmaker odds and below 88%,1.97 - 1.37
-2026-12-08 19:45,2026-12-08,E1,England - Championship,West Brom,Cardiff,HS,⭐⭐ West Brom to score · 86% · bet at 1.20+,86.0,1.2,Good,no bookmaker odds and below 88%,1.97 - 1.10
-2026-12-08 19:45,2026-12-08,E1,England - Championship,Wrexham,Charlton,U45,🔒 Under 4.5 goals · 90% · bet at 1.14+,90.4,1.14,Banker,OK,1.46 - 0.94
-2026-12-08 19:45,2026-12-08,E1,England - Championship,Millwall,Sheffield United,U45,⭐⭐⭐ Under 4.5 goals · 88% · bet at 1.17+,88.0,1.17,Strong,OK,1.41 - 1.18
-2026-12-08 19:45,2026-12-08,E1,England - Championship,QPR,Wolves,U45,⭐⭐ Under 4.5 goals · 87% · bet at 1.18+,87.3,1.18,Good,no bookmaker odds and below 88%,1.13 - 1.50
-2026-12-08 19:45,2026-12-08,E1,England - Championship,Blackburn,Norwich,U45,⭐⭐⭐ Under 4.5 goals · 88% · bet at 1.16+,88.5,1.16,Strong,OK,1.23 - 1.31
-2026-12-08 20:00,2026-12-08,E1,England - Championship,Birmingham,Watford,U45,⭐⭐ Under 4.5 goals · 86% · bet at 1.20+,85.7,1.2,Good,no bookmaker odds and below 88%,1.81 - 0.93
-2026-12-08 20:00,2026-12-08,E1,England - Championship,West Ham,Middlesbrough,HS,⭐ West Ham to score · 83% · bet at 1.24+,83.3,1.24,Fair,below 85%,1.79 - 1.40
-2026-12-08 20:00,2026-12-08,UCL,UEFA Champions League,Aston Villa,Paris,AS,⭐ Paris to score · 81% · bet at 1.27+,80.8,1.27,Fair,below 85%,1.46 - 1.63
-2026-12-08 20:00,2026-12-08,UCL,UEFA Champions League,Man Utd,Leipzig,HS,⭐⭐ Man Utd to score · 87% · bet at 1.18+,87.4,1.18,Good,OK,2.57 - 1.16
-2026-12-08 20:00,2026-12-08,UCL,UEFA Champions League,Napoli,Club Brugge,O15,⭐ Over 1.5 goals · 83% · bet at 1.24+,83.3,1.24,Fair,below 85%,1.82 - 1.76
+2026-12-08 17:45,2026-12-08,UCL,UEFA Champions League,Villarreal,Sabah,HS,🔒 Villarreal to score · 91% · bet at 1.13+,90.9,1.13,Banker,OK,2.57 - 1.15
+2026-12-08 17:45,2026-12-08,UCL,UEFA Champions League,Viking,Feyenoord,O15,⭐ Over 1.5 goals · 85% · bet at 1.22+,84.7,1.22,Fair,below 85%,2.05 - 1.57
+2026-12-08 18:30,2026-12-08,I2,Italy - Serie B,Sampdoria,Modena,U45,🔒 Under 4.5 goals · 91% · bet at 1.13+,91.4,1.13,Banker,OK,1.01 - 1.19
+2026-12-08 19:00,2026-12-08,EC,England - National League,Boreham Wood,Sutton,HS,🔒 Boreham Wood to score · 91% · bet at 1.14+,90.5,1.14,Banker,OK,2.37 - 0.90
+2026-12-08 19:45,2026-12-08,E1,England - Championship,Blackburn,Norwich,U45,⭐⭐ Under 4.5 goals · 85% · bet at 1.21+,85.4,1.21,Good,OK,1.23 - 1.31
+2026-12-08 19:45,2026-12-08,E1,England - Championship,West Brom,Cardiff,HS,⭐⭐ West Brom to score · 87% · bet at 1.18+,87.0,1.18,Good,OK,1.97 - 1.10
+2026-12-08 19:45,2026-12-08,E1,England - Championship,QPR,Wolves,U45,⭐⭐ Under 4.5 goals · 86% · bet at 1.19+,86.2,1.19,Good,OK,1.13 - 1.50
+2026-12-08 19:45,2026-12-08,E1,England - Championship,Wrexham,Charlton,U45,⭐⭐⭐ Under 4.5 goals · 89% · bet at 1.15+,89.3,1.15,Strong,OK,1.46 - 0.94
+2026-12-08 19:45,2026-12-08,E1,England - Championship,Millwall,Sheffield United,U45,⭐⭐ Under 4.5 goals · 87% · bet at 1.18+,87.4,1.18,Good,OK,1.41 - 1.18
+2026-12-08 19:45,2026-12-08,E1,England - Championship,Swansea,Bolton,HS,⭐⭐ Swansea to score · 86% · bet at 1.20+,86.0,1.2,Good,OK,1.97 - 1.37
+2026-12-08 19:45,2026-12-08,EC,England - National League,Hartlepool,Forest Green,U45,⭐ Under 4.5 goals · 84% · bet at 1.23+,84.0,1.23,Fair,below 85%,1.20 - 1.46
+2026-12-08 19:45,2026-12-08,EC,England - National League,Solihull,Worthing,O15,⭐⭐ Over 1.5 goals · 86% · bet at 1.20+,85.5,1.2,Good,OK,1.70 - 1.96
+2026-12-08 19:45,2026-12-08,EC,England - National League,Southend,Boston Utd,HS,⭐⭐⭐ Southend to score · 89% · bet at 1.16+,89.0,1.16,Strong,OK,2.08 - 0.99
+2026-12-08 19:45,2026-12-08,EC,England - National League,Harrogate,Woking,HS,⭐⭐ Harrogate to score · 87% · bet at 1.18+,87.3,1.18,Good,OK,2.08 - 1.08
+2026-12-08 19:45,2026-12-08,EC,England - National League,Eastleigh,Hornchurch,U45,⭐⭐ Under 4.5 goals · 85% · bet at 1.21+,85.4,1.21,Good,OK,1.57 - 1.17
+2026-12-08 19:45,2026-12-08,EC,England - National League,Aldershot,Altrincham,U45,⭐ Under 4.5 goals · 81% · bet at 1.28+,80.7,1.28,Fair,below 85%,1.55 - 1.44
+2026-12-08 19:45,2026-12-08,EC,England - National League,Kidderminster,Carlisle,U45,⭐⭐ Under 4.5 goals · 87% · bet at 1.18+,87.4,1.18,Good,OK,1.03 - 1.36
+2026-12-08 20:00,2026-12-08,E1,England - Championship,West Ham,Middlesbrough,HS,⭐ West Ham to score · 81% · bet at 1.27+,81.3,1.27,Fair,below 85%,1.79 - 1.40
+2026-12-08 20:00,2026-12-08,E1,England - Championship,Birmingham,Watford,HS,⭐⭐ Birmingham to score · 86% · bet at 1.20+,85.6,1.2,Good,OK,1.81 - 0.93
+2026-12-08 20:00,2026-12-08,UCL,UEFA Champions League,Aston Villa,Paris,AS,⭐ Paris to score · 81% · bet at 1.28+,80.6,1.28,Fair,below 85%,1.46 - 1.63
+2026-12-08 20:00,2026-12-08,UCL,UEFA Champions League,Man Utd,Leipzig,HS,⭐⭐ Man Utd to score · 88% · bet at 1.18+,87.5,1.18,Good,OK,2.57 - 1.16
+2026-12-08 20:00,2026-12-08,UCL,UEFA Champions League,Napoli,Club Brugge,O15,⭐ Over 1.5 goals · 85% · bet at 1.22+,84.6,1.22,Fair,below 85%,1.82 - 1.76
 2026-12-08 20:00,2026-12-08,UCL,UEFA Champions League,Roma,Sporting CP,HS,⭐ Roma to score · 83% · bet at 1.25+,82.7,1.25,Fair,below 85%,1.61 - 1.33
-2026-12-08 20:00,2026-12-08,UCL,UEFA Champions League,Bayern München,Slavia Praha,12,🔒 Bayern München or Slavia Praha (no draw) · 90% · bet at 1.14+,90.3,1.14,Banker,OK,4.17 - 0.52
-2026-12-08 20:00,2026-12-08,UCL,UEFA Champions League,AEK Athens,Galatasaray,O15,⭐ Over 1.5 goals · 80% · bet at 1.29+,79.9,1.29,Fair,below 85%,1.64 - 1.71
-2026-12-08 20:00,2026-12-08,UCL,UEFA Champions League,Barcelona,Man City,HS,⭐⭐⭐ Barcelona to score · 89% · bet at 1.16+,88.7,1.16,Strong,OK,2.90 - 1.64
-2026-12-09 17:45,2026-12-09,UCL,UEFA Champions League,Real Betis,Como,AS,⭐ Como to score · 82% · bet at 1.25+,82.1,1.25,Fair,below 85%,1.43 - 2.15
-2026-12-09 17:45,2026-12-09,UCL,UEFA Champions League,S. Bratislava,Shakhtar,AS,⭐ Shakhtar to score · 83% · bet at 1.25+,82.7,1.25,Fair,below 85%,0.72 - 1.83
+2026-12-08 20:00,2026-12-08,UCL,UEFA Champions League,Bayern München,Slavia Praha,O15,⭐⭐⭐ Over 1.5 goals · 90% · bet at 1.15+,89.8,1.15,Strong,OK,4.17 - 0.52
+2026-12-08 20:00,2026-12-08,UCL,UEFA Champions League,AEK Athens,Galatasaray,O15,⭐ Over 1.5 goals · 79% · bet at 1.31+,78.9,1.31,Fair,below 85%,1.64 - 1.71
+2026-12-08 20:00,2026-12-08,UCL,UEFA Champions League,Barcelona,Man City,HS,⭐⭐⭐ Barcelona to score · 88% · bet at 1.17+,88.1,1.17,Strong,OK,2.90 - 1.64
+2026-12-09 17:45,2026-12-09,UCL,UEFA Champions League,Real Betis,Como,O15,⭐ Over 1.5 goals · 82% · bet at 1.26+,81.8,1.26,Fair,below 85%,1.43 - 2.15
+2026-12-09 17:45,2026-12-09,UCL,UEFA Champions League,S. Bratislava,Shakhtar,AS,⭐ Shakhtar to score · 83% · bet at 1.25+,82.6,1.25,Fair,below 85%,0.72 - 1.83
+2026-12-09 18:00,2026-12-09,I2,Italy - Serie B,Verona,Avellino,U45,⭐⭐ Under 4.5 goals · 86% · bet at 1.20+,85.8,1.2,Good,OK,1.63 - 1.06
+2026-12-09 19:00,2026-12-09,I2,Italy - Serie B,Arezzo,Cesena,U45,🔒 Under 4.5 goals · 90% · bet at 1.14+,90.1,1.14,Banker,OK,1.06 - 1.36
+2026-12-09 19:00,2026-12-09,I2,Italy - Serie B,Palermo,Cremonese,U45,⭐ Under 4.5 goals · 84% · bet at 1.22+,84.3,1.22,Fair,below 85%,1.65 - 1.12
+2026-12-09 19:00,2026-12-09,I2,Italy - Serie B,Empoli,Sudtirol,U45,⭐⭐⭐ Under 4.5 goals · 90% · bet at 1.15+,89.8,1.15,Strong,OK,1.31 - 1.09
+2026-12-09 19:00,2026-12-09,I2,Italy - Serie B,Catanzaro,Virtus Entella,U45,⭐⭐⭐ Under 4.5 goals · 89% · bet at 1.16+,88.8,1.16,Strong,OK,1.50 - 0.98
 2026-12-09 19:00,2026-12-09,SP1,Spain - La Liga,Vallecano,Ath Bilbao,U45,⭐⭐⭐ Under 4.5 goals · 90% · bet at 1.15+,89.6,1.15,Strong,OK,1.31 - 1.16
-2026-12-09 19:45,2026-12-09,E1,England - Championship,Lincoln,Stoke,U45,🔒 Under 4.5 goals · 90% · bet at 1.14+,90.1,1.14,Banker,OK,1.18 - 1.24
-2026-12-09 19:45,2026-12-09,E1,England - Championship,Preston,Portsmouth,U45,🔒 Under 4.5 goals · 90% · bet at 1.14+,90.2,1.14,Banker,OK,1.30 - 1.12
-2026-12-09 19:45,2026-12-09,E1,England - Championship,Derby,Bristol City,U45,⭐⭐⭐ Under 4.5 goals · 89% · bet at 1.16+,88.5,1.16,Strong,OK,1.33 - 1.22
-2026-12-09 20:00,2026-12-09,E1,England - Championship,Southampton,Burnley,HS,⭐⭐ Southampton to score · 85% · bet at 1.21+,85.2,1.21,Good,no bookmaker odds and below 88%,1.91 - 1.11
+2026-12-09 19:45,2026-12-09,E1,England - Championship,Preston,Portsmouth,U45,⭐⭐⭐ Under 4.5 goals · 90% · bet at 1.15+,89.8,1.15,Strong,OK,1.30 - 1.12
+2026-12-09 19:45,2026-12-09,E1,England - Championship,Lincoln,Stoke,U45,⭐⭐⭐ Under 4.5 goals · 90% · bet at 1.15+,89.8,1.15,Strong,OK,1.18 - 1.24
+2026-12-09 19:45,2026-12-09,E1,England - Championship,Derby,Bristol City,U45,⭐⭐ Under 4.5 goals · 88% · bet at 1.18+,87.7,1.18,Good,OK,1.33 - 1.22
+2026-12-09 19:45,2026-12-09,EC,England - National League,Scunthorpe,Fylde,O15,⭐⭐ Over 1.5 goals · 86% · bet at 1.20+,86.0,1.2,Good,OK,1.91 - 1.34
+2026-12-09 19:45,2026-12-09,EC,England - National League,Yeovil,Wealdstone,HS,⭐ Yeovil to score · 83% · bet at 1.24+,83.4,1.24,Fair,below 85%,1.69 - 1.30
+2026-12-09 19:45,2026-12-09,EC,England - National League,Barrow,Tamworth,HS,⭐⭐ Barrow to score · 85% · bet at 1.21+,85.0,1.21,Good,OK,1.93 - 1.17
+2026-12-09 19:45,2026-12-09,EC,England - National League,Gateshead,Halifax,AS,⭐ Halifax to score · 85% · bet at 1.22+,84.6,1.22,Fair,below 85%,1.19 - 1.76
+2026-12-09 20:00,2026-12-09,E1,England - Championship,Southampton,Burnley,HS,⭐⭐ Southampton to score · 86% · bet at 1.20+,86.1,1.2,Good,OK,1.91 - 1.11
+2026-12-09 20:00,2026-12-09,SP2,Spain - Segunda Division,Granada,Tenerife,U45,🔒 Under 4.5 goals · 92% · bet at 1.12+,91.8,1.12,Banker,OK,1.42 - 0.79
+2026-12-09 20:00,2026-12-09,SP2,Spain - Segunda Division,Andorra,Mallorca,U45,⭐⭐⭐ Under 4.5 goals · 90% · bet at 1.14+,90.0,1.14,Strong,OK,1.20 - 1.15
+2026-12-09 20:00,2026-12-09,SP2,Spain - Segunda Division,Castellon,Eibar,U45,⭐⭐ Under 4.5 goals · 86% · bet at 1.20+,86.0,1.2,Good,OK,1.51 - 0.97
 2026-12-09 20:00,2026-12-09,UCL,UEFA Champions League,Liverpool,Porto,HS,⭐⭐ Liverpool to score · 86% · bet at 1.20+,85.7,1.2,Good,OK,2.07 - 0.79
-2026-12-09 20:00,2026-12-09,UCL,UEFA Champions League,Arsenal,Real Madrid,HS,⭐ Arsenal to score · 82% · bet at 1.25+,82.1,1.25,Fair,below 85%,2.09 - 0.90
-2026-12-09 20:00,2026-12-09,UCL,UEFA Champions League,Lens,Bodø/Glimt,O15,⭐ Over 1.5 goals · 84% · bet at 1.22+,84.3,1.22,Fair,below 85%,1.61 - 2.15
+2026-12-09 20:00,2026-12-09,UCL,UEFA Champions League,Arsenal,Real Madrid,HS,⭐ Arsenal to score · 82% · bet at 1.26+,82.1,1.26,Fair,below 85%,2.09 - 0.90
+2026-12-09 20:00,2026-12-09,UCL,UEFA Champions League,Lens,Bodø/Glimt,O15,⭐ Over 1.5 goals · 84% · bet at 1.22+,84.1,1.22,Fair,below 85%,1.61 - 2.15
 2026-12-09 20:00,2026-12-09,UCL,UEFA Champions League,PSV,Atleti,O15,⭐ Over 1.5 goals · 84% · bet at 1.23+,83.7,1.23,Fair,below 85%,1.71 - 1.98
-2026-12-09 20:00,2026-12-09,UCL,UEFA Champions League,LASK,Fenerbahçe,AS,⭐ Fenerbahçe to score · 81% · bet at 1.27+,81.0,1.27,Fair,below 85%,1.31 - 1.87
-2026-12-09 20:00,2026-12-09,UCL,UEFA Champions League,Stuttgart,Lille,U45,⭐ Under 4.5 goals · 80% · bet at 1.28+,80.4,1.28,Fair,below 85%,1.38 - 1.16
-2026-12-09 20:00,2026-12-09,UCL,UEFA Champions League,B. Dortmund,Inter,O15,⭐ Over 1.5 goals · 80% · bet at 1.29+,79.9,1.29,Fair,below 85%,1.55 - 1.45
+2026-12-09 20:00,2026-12-09,UCL,UEFA Champions League,LASK,Fenerbahçe,AS,⭐ Fenerbahçe to score · 81% · bet at 1.27+,81.3,1.27,Fair,below 85%,1.31 - 1.87
+2026-12-09 20:00,2026-12-09,UCL,UEFA Champions League,Stuttgart,Lille,U45,⭐ Under 4.5 goals · 81% · bet at 1.27+,80.8,1.27,Fair,below 85%,1.38 - 1.16
+2026-12-09 20:00,2026-12-09,UCL,UEFA Champions League,B. Dortmund,Inter,O15,⭐ Over 1.5 goals · 80% · bet at 1.29+,79.6,1.29,Fair,below 85%,1.55 - 1.45
 2026-12-10 15:30,2026-12-10,UECL,UEFA Conference League,Kairat Almaty,U. Craiova,U45,⭐⭐ Under 4.5 goals · 86% · bet at 1.20+,85.5,1.2,Good,OK,1.35 - 1.31
 2026-12-10 17:45,2026-12-10,UECL,UEFA Conference League,Iberia Tbilisi,Crvena Zvezda,U45,⭐⭐ Under 4.5 goals · 87% · bet at 1.19+,86.7,1.19,Good,no bookmaker odds and below 88%,1.07 - 1.14
 2026-12-10 17:45,2026-12-10,UECL,UEFA Conference League,Freiburg,Panathinaikos,U45,⭐ Under 4.5 goals · 82% · bet at 1.26+,81.6,1.26,Fair,below 85%,1.94 - 1.01
-2026-12-10 17:45,2026-12-10,UECL,UEFA Conference League,Copenhagen,Lugano,HS,⭐ Copenhagen to score · 84% · bet at 1.23+,83.6,1.23,Fair,below 85%,2.20 - 1.62
-2026-12-10 17:45,2026-12-10,UECL,UEFA Conference League,Getafe,Inter Escaldes,U45,⭐ Under 4.5 goals · 84% · bet at 1.23+,83.9,1.23,Fair,below 85%,1.50 - 0.85
-2026-12-10 17:45,2026-12-10,UECL,UEFA Conference League,KuPS Kuopio,CSKA Sofia,U45,⭐⭐ Under 4.5 goals · 87% · bet at 1.19+,86.7,1.19,Good,OK,0.75 - 1.22
-2026-12-10 17:45,2026-12-10,UECL,UEFA Conference League,L. Red Imps,Midtjylland,AS,⭐⭐⭐ Midtjylland to score · 89% · bet at 1.16+,89.0,1.16,Strong,OK,1.23 - 2.61
+2026-12-10 17:45,2026-12-10,UECL,UEFA Conference League,Copenhagen,Lugano,HS,⭐ Copenhagen to score · 83% · bet at 1.24+,83.2,1.24,Fair,below 85%,2.20 - 1.62
+2026-12-10 17:45,2026-12-10,UECL,UEFA Conference League,Getafe,Inter Escaldes,U45,⭐ Under 4.5 goals · 84% · bet at 1.23+,83.8,1.23,Fair,below 85%,1.50 - 0.85
+2026-12-10 17:45,2026-12-10,UECL,UEFA Conference League,KuPS Kuopio,CSKA Sofia,U45,⭐⭐ Under 4.5 goals · 87% · bet at 1.19+,86.5,1.19,Good,OK,0.75 - 1.22
+2026-12-10 17:45,2026-12-10,UECL,UEFA Conference League,L. Red Imps,Midtjylland,AS,⭐⭐⭐ Midtjylland to score · 89% · bet at 1.16+,89.1,1.16,Strong,OK,1.23 - 2.61
 2026-12-10 17:45,2026-12-10,UECL,UEFA Conference League,Brann,Braga,U45,⭐ Under 4.5 goals · 83% · bet at 1.24+,83.2,1.24,Fair,below 85%,1.07 - 1.50
-2026-12-10 17:45,2026-12-10,UECL,UEFA Conference League,Trabzonspor,Jablonec,HS,⭐ Trabzonspor to score · 82% · bet at 1.25+,82.3,1.25,Fair,below 85%,1.69 - 1.01
+2026-12-10 17:45,2026-12-10,UECL,UEFA Conference League,Trabzonspor,Jablonec,HS,⭐ Trabzonspor to score · 83% · bet at 1.24+,82.9,1.24,Fair,below 85%,1.69 - 1.01
 2026-12-10 17:45,2026-12-10,UECL,UEFA Conference League,Riga,Atalanta,AS,⭐ Atalanta to score · 84% · bet at 1.22+,84.3,1.22,Fair,below 85%,0.69 - 2.01
-2026-12-10 17:45,2026-12-10,UEL,UEFA Europa League,Rennes,GNK Dinamo,HS,⭐ Rennes to score · 81% · bet at 1.27+,80.9,1.27,Fair,below 85%,1.96 - 1.06
-2026-12-10 17:45,2026-12-10,UEL,UEFA Europa League,Marseille,Celta,U45,⭐ Under 4.5 goals · 81% · bet at 1.27+,81.1,1.27,Fair,below 85%,1.56 - 1.14
-2026-12-10 17:45,2026-12-10,UEL,UEFA Europa League,AZ Alkmaar,Sturm Graz,1X,⭐ AZ Alkmaar or draw · 82% · bet at 1.26+,81.7,1.26,Fair,below 85%,2.00 - 0.71
-2026-12-10 17:45,2026-12-10,UEL,UEFA Europa League,Celje,Olympiacos,U45,⭐ Under 4.5 goals · 82% · bet at 1.25+,82.4,1.25,Fair,below 85%,1.11 - 1.49
-2026-12-10 17:45,2026-12-10,UEL,UEFA Europa League,Ararat-Armenia,N.E.C.,AS,🔒 N.E.C. to score · 90% · bet at 1.14+,90.4,1.14,Banker,OK,1.15 - 3.49
-2026-12-10 17:45,2026-12-10,UEL,UEFA Europa League,H. Beer-Sheva,Juventus,X2,⭐⭐⭐ Juventus or draw · 88% · bet at 1.17+,88.3,1.17,Strong,OK,0.45 - 2.47
-2026-12-10 17:45,2026-12-10,UEL,UEFA Europa League,Omonia,Celtic,U45,⭐ Under 4.5 goals · 81% · bet at 1.27+,81.2,1.27,Fair,below 85%,1.37 - 1.33
-2026-12-10 17:45,2026-12-10,UEL,UEFA Europa League,Jagiellonia,Crystal Palace,U45,⭐ Under 4.5 goals · 83% · bet at 1.24+,83.1,1.24,Fair,below 85%,0.95 - 1.59
-2026-12-10 17:45,2026-12-10,UEL,UEFA Europa League,Anderlecht,Hoffenheim,HS,⭐ Anderlecht to score · 78% · bet at 1.33+,77.7,1.33,Fair,below 85%,1.73 - 1.31
-2026-12-10 20:00,2026-12-10,E2,England - League One,Leicester,Sheffield Weds,HS,⭐ Leicester to score · 82% · bet at 1.25+,82.5,1.25,Fair,below 85%,1.74 - 1.32
-2026-12-10 20:00,2026-12-10,UECL,UEFA Conference League,Egnatia,Kauno Žalgiris,U45,⭐⭐ Under 4.5 goals · 85% · bet at 1.21+,85.4,1.21,Good,OK,1.65 - 0.73
+2026-12-10 17:45,2026-12-10,UEL,UEFA Europa League,Rennes,GNK Dinamo,HS,⭐ Rennes to score · 83% · bet at 1.25+,82.6,1.25,Fair,below 85%,1.96 - 1.06
+2026-12-10 17:45,2026-12-10,UEL,UEFA Europa League,Marseille,Celta,U45,⭐ Under 4.5 goals · 84% · bet at 1.23+,83.8,1.23,Fair,below 85%,1.56 - 1.14
+2026-12-10 17:45,2026-12-10,UEL,UEFA Europa League,AZ Alkmaar,Sturm Graz,HS,⭐⭐ AZ Alkmaar to score · 86% · bet at 1.20+,85.7,1.2,Good,OK,2.00 - 0.71
+2026-12-10 17:45,2026-12-10,UEL,UEFA Europa League,Celje,Olympiacos,U45,⭐ Under 4.5 goals · 82% · bet at 1.25+,82.3,1.25,Fair,below 85%,1.11 - 1.49
+2026-12-10 17:45,2026-12-10,UEL,UEFA Europa League,Ararat-Armenia,N.E.C.,AS,🔒 N.E.C. to score · 91% · bet at 1.13+,91.1,1.13,Banker,OK,1.15 - 3.49
+2026-12-10 17:45,2026-12-10,UEL,UEFA Europa League,H. Beer-Sheva,Juventus,AS,⭐⭐⭐ Juventus to score · 89% · bet at 1.16+,88.9,1.16,Strong,OK,0.45 - 2.47
+2026-12-10 17:45,2026-12-10,UEL,UEFA Europa League,Omonia,Celtic,U45,⭐ Under 4.5 goals · 81% · bet at 1.28+,80.6,1.28,Fair,below 85%,1.37 - 1.33
+2026-12-10 17:45,2026-12-10,UEL,UEFA Europa League,Jagiellonia,Crystal Palace,U45,⭐ Under 4.5 goals · 81% · bet at 1.27+,81.3,1.27,Fair,below 85%,0.95 - 1.59
+2026-12-10 17:45,2026-12-10,UEL,UEFA Europa League,Anderlecht,Hoffenheim,O15,⭐ Over 1.5 goals · 79% · bet at 1.31+,78.9,1.31,Fair,below 85%,1.73 - 1.31
+2026-12-10 20:00,2026-12-10,E2,England - League One,Leicester,Sheffield Weds,HS,⭐ Leicester to score · 84% · bet at 1.22+,84.4,1.22,Fair,below 85%,1.74 - 1.32
+2026-12-10 20:00,2026-12-10,UECL,UEFA Conference League,Egnatia,Kauno Žalgiris,U45,⭐⭐ Under 4.5 goals · 85% · bet at 1.21+,85.3,1.21,Good,OK,1.65 - 0.73
 2026-12-10 20:00,2026-12-10,UECL,UEFA Conference League,Thun,Gent,U45,⭐⭐ Under 4.5 goals · 86% · bet at 1.20+,85.8,1.2,Good,OK,1.04 - 1.08
 2026-12-10 20:00,2026-12-10,UECL,UEFA Conference League,Mjällby,Pafos,U45,⭐⭐ Under 4.5 goals · 88% · bet at 1.17+,87.9,1.17,Good,OK,1.15 - 0.86
-2026-12-10 20:00,2026-12-10,UECL,UEFA Conference League,Aarhus,Twente,U45,⭐ Under 4.5 goals · 82% · bet at 1.26+,81.6,1.26,Fair,below 85%,1.42 - 1.29
-2026-12-10 20:00,2026-12-10,UECL,UEFA Conference League,Hajduk Split,Nordsjælland,U45,⭐⭐ Under 4.5 goals · 86% · bet at 1.20+,85.5,1.2,Good,OK,1.19 - 1.10
-2026-12-10 20:00,2026-12-10,UECL,UEFA Conference League,Hearts,Borac,U45,⭐ Under 4.5 goals · 83% · bet at 1.25+,82.6,1.25,Fair,below 85%,1.31 - 1.04
-2026-12-10 20:00,2026-12-10,UECL,UEFA Conference League,Sint-Truidense,Ajax,U45,⭐ Under 4.5 goals · 79% · bet at 1.31+,78.7,1.31,Fair,below 85%,1.69 - 1.27
-2026-12-10 20:00,2026-12-10,UECL,UEFA Conference League,Brighton,Monaco,HS,⭐ Brighton to score · 83% · bet at 1.24+,83.2,1.24,Fair,below 85%,1.88 - 0.74
-2026-12-10 20:00,2026-12-10,UEL,UEFA Europa League,Lyon,Union SG,U45,⭐ Under 4.5 goals · 84% · bet at 1.23+,83.9,1.23,Fair,below 85%,1.39 - 1.08
-2026-12-10 20:00,2026-12-10,UEL,UEFA Europa League,Levski Sofia,Lillestrøm,U45,⭐⭐⭐ Under 4.5 goals · 88% · bet at 1.17+,88.2,1.17,Strong,OK,1.35 - 0.69
-2026-12-10 20:00,2026-12-10,UEL,UEFA Europa League,Leverkusen,Besiktas,HS,⭐ Leverkusen to score · 85% · bet at 1.21+,84.9,1.21,Fair,below 85%,2.37 - 0.98
-2026-12-10 20:00,2026-12-10,UEL,UEFA Europa League,Benfica,OFI Crete,HS,⭐⭐⭐ Benfica to score · 89% · bet at 1.16+,88.8,1.16,Strong,OK,3.02 - 0.68
-2026-12-10 20:00,2026-12-10,UEL,UEFA Europa League,Milan,Sunderland,U45,⭐⭐ Under 4.5 goals · 86% · bet at 1.20+,86.0,1.2,Good,no bookmaker odds and below 88%,1.37 - 0.91
-2026-12-10 20:00,2026-12-10,UEL,UEFA Europa League,Real Sociedad,Torreense,HS,🔒 Real Sociedad to score · 91% · bet at 1.13+,91.4,1.13,Banker,OK,4.00 - 0.91
-2026-12-10 20:00,2026-12-10,UEL,UEFA Europa League,Salzburg,Sparta Praha,U45,⭐ Under 4.5 goals · 81% · bet at 1.28+,80.7,1.28,Fair,below 85%,1.38 - 1.35
-2026-12-10 20:00,2026-12-10,UEL,UEFA Europa League,Lech Poznan,Ferencváros,O15,⭐ Over 1.5 goals · 77% · bet at 1.33+,77.3,1.33,Fair,below 85%,1.51 - 1.66
-2026-12-10 20:00,2026-12-10,UEL,UEFA Europa League,Bournemouth,Viktoria Plzen,1X,⭐ Bournemouth or draw · 85% · bet at 1.21+,85.0,1.21,Fair,below 85%,2.23 - 0.61
+2026-12-10 20:00,2026-12-10,UECL,UEFA Conference League,Aarhus,Twente,U45,⭐ Under 4.5 goals · 81% · bet at 1.27+,81.4,1.27,Fair,below 85%,1.42 - 1.29
+2026-12-10 20:00,2026-12-10,UECL,UEFA Conference League,Hajduk Split,Nordsjælland,U45,⭐ Under 4.5 goals · 85% · bet at 1.21+,84.9,1.21,Fair,below 85%,1.19 - 1.10
+2026-12-10 20:00,2026-12-10,UECL,UEFA Conference League,Hearts,Borac,U45,⭐ Under 4.5 goals · 81% · bet at 1.27+,81.4,1.27,Fair,below 85%,1.31 - 1.04
+2026-12-10 20:00,2026-12-10,UECL,UEFA Conference League,Sint-Truidense,Ajax,U45,⭐ Under 4.5 goals · 78% · bet at 1.31+,78.5,1.31,Fair,below 85%,1.69 - 1.27
+2026-12-10 20:00,2026-12-10,UECL,UEFA Conference League,Brighton,Monaco,HS,⭐ Brighton to score · 84% · bet at 1.23+,83.7,1.23,Fair,below 85%,1.88 - 0.74
+2026-12-10 20:00,2026-12-10,UEL,UEFA Europa League,Lyon,Union SG,U45,⭐ Under 4.5 goals · 85% · bet at 1.22+,84.7,1.22,Fair,below 85%,1.39 - 1.08
+2026-12-10 20:00,2026-12-10,UEL,UEFA Europa League,Levski Sofia,Lillestrøm,U45,⭐⭐ Under 4.5 goals · 87% · bet at 1.18+,87.2,1.18,Good,OK,1.35 - 0.69
+2026-12-10 20:00,2026-12-10,UEL,UEFA Europa League,Leverkusen,Besiktas,HS,⭐⭐ Leverkusen to score · 87% · bet at 1.18+,87.3,1.18,Good,OK,2.37 - 0.98
+2026-12-10 20:00,2026-12-10,UEL,UEFA Europa League,Benfica,OFI Crete,1X,🔒 Benfica or draw · 91% · bet at 1.13+,91.1,1.13,Banker,OK,3.02 - 0.68
+2026-12-10 20:00,2026-12-10,UEL,UEFA Europa League,Milan,Sunderland,U45,⭐⭐ Under 4.5 goals · 86% · bet at 1.19+,86.3,1.19,Good,OK,1.37 - 0.91
+2026-12-10 20:00,2026-12-10,UEL,UEFA Europa League,Real Sociedad,Torreense,1X,🔒 Real Sociedad or draw · 91% · bet at 1.13+,91.0,1.13,Banker,OK,4.00 - 0.91
+2026-12-10 20:00,2026-12-10,UEL,UEFA Europa League,Salzburg,Sparta Praha,U45,⭐ Under 4.5 goals · 80% · bet at 1.29+,79.8,1.29,Fair,below 85%,1.38 - 1.35
+2026-12-10 20:00,2026-12-10,UEL,UEFA Europa League,Lech Poznan,Ferencváros,U45,⭐ Under 4.5 goals · 79% · bet at 1.31+,78.8,1.31,Fair,below 85%,1.51 - 1.66
+2026-12-10 20:00,2026-12-10,UEL,UEFA Europa League,Bournemouth,Viktoria Plzen,HS,⭐⭐⭐ Bournemouth to score · 89% · bet at 1.16+,88.7,1.16,Strong,OK,2.23 - 0.61
 2026-12-11 17:00,2026-12-11,T1,Turkey - Super Lig,Corum,Amedspor,O15,⭐⭐ Over 1.5 goals · 87% · bet at 1.18+,87.0,1.18,Good,no bookmaker odds and below 88%,1.54 - 1.95
 2026-12-11 19:00,2026-12-11,F2,France - Ligue 2,Guingamp,Dijon,U45,⭐ Under 4.5 goals · 82% · bet at 1.26+,81.9,1.26,Fair,below 85%,1.59 - 1.39
-2026-12-11 19:00,2026-12-11,F2,France - Ligue 2,Nantes,Annecy,U45,🔒 Under 4.5 goals · 91% · bet at 1.14+,90.6,1.14,Banker,OK,1.28 - 1.11
 2026-12-11 19:00,2026-12-11,F2,France - Ligue 2,Boulogne,Rodez,U45,⭐⭐⭐ Under 4.5 goals · 90% · bet at 1.15+,89.6,1.15,Strong,OK,1.28 - 1.18
-2026-12-11 19:00,2026-12-11,F2,France - Ligue 2,Nancy,Clermont,U35,⭐ Under 3.5 goals · 81% · bet at 1.27+,81.1,1.27,Fair,below 85%,1.37 - 0.87
 2026-12-11 19:00,2026-12-11,F2,France - Ligue 2,Laval,Dunkerque,U45,⭐⭐ Under 4.5 goals · 86% · bet at 1.20+,85.6,1.2,Good,no bookmaker odds and below 88%,1.30 - 1.44
+2026-12-11 19:00,2026-12-11,F2,France - Ligue 2,Nancy,Clermont,U35,⭐ Under 3.5 goals · 81% · bet at 1.27+,81.1,1.27,Fair,below 85%,1.37 - 0.87
+2026-12-11 19:00,2026-12-11,F2,France - Ligue 2,Nantes,Annecy,U45,🔒 Under 4.5 goals · 91% · bet at 1.14+,90.6,1.14,Banker,OK,1.28 - 1.11
 2026-12-11 19:30,2026-12-11,D1,Germany - Bundesliga,Hamburg,Schalke 04,U45,⭐⭐ Under 4.5 goals · 87% · bet at 1.19+,86.8,1.19,Good,no bookmaker odds and below 88%,1.72 - 0.94
 2026-12-11 19:45,2026-12-11,F1,France - Ligue 1,Auxerre,Toulouse,U45,⭐⭐ Under 4.5 goals · 87% · bet at 1.18+,87.4,1.18,Good,no bookmaker odds and below 88%,1.19 - 1.43
 2026-12-11 19:45,2026-12-11,I1,Italy - Serie A,Udinese,Frosinone,O15,⭐⭐⭐ Over 1.5 goals · 88% · bet at 1.17+,88.3,1.17,Strong,OK,1.69 - 2.01
@@ -1943,53 +1964,53 @@ Kickoff (UTC),Match day,League,Competition,HomeTeam,AwayTeam,Pick key,Best pick,
 2026-12-11 20:15,2026-12-11,P1,Portugal - Primeira Liga,Academico Viseu,Arouca,U45,⭐⭐ Under 4.5 goals · 86% · bet at 1.19+,86.4,1.19,Good,no bookmaker odds and below 88%,1.44 - 1.26
 2026-12-12 10:30,2026-12-12,T1,Turkey - Super Lig,Erzurumspor,Kasimpasa,U45,🔒 Under 4.5 goals · 91% · bet at 1.13+,91.5,1.13,Banker,OK,1.06 - 1.25
 2026-12-12 12:30,2026-12-12,E1,England - Championship,Stoke,West Brom,U35,⭐ Under 3.5 goals · 81% · bet at 1.28+,80.7,1.28,Fair,below 85%,1.09 - 1.17
-2026-12-12 12:30,2026-12-12,E1,England - Championship,Preston,Middlesbrough,U45,⭐⭐ Under 4.5 goals · 87% · bet at 1.19+,86.9,1.19,Good,no bookmaker odds and below 88%,1.10 - 1.57
 2026-12-12 12:30,2026-12-12,E1,England - Championship,QPR,Watford,U45,⭐⭐ Under 4.5 goals · 87% · bet at 1.18+,87.1,1.18,Good,no bookmaker odds and below 88%,1.65 - 0.99
-2026-12-12 12:30,2026-12-12,E2,England - League One,Stevenage,Stockport,U35,⭐ Under 3.5 goals · 83% · bet at 1.25+,82.6,1.25,Fair,below 85%,0.99 - 1.18
+2026-12-12 12:30,2026-12-12,E1,England - Championship,Preston,Middlesbrough,U45,⭐⭐ Under 4.5 goals · 87% · bet at 1.19+,86.9,1.19,Good,no bookmaker odds and below 88%,1.10 - 1.57
 2026-12-12 12:30,2026-12-12,E2,England - League One,Burton,Reading,U45,⭐⭐ Under 4.5 goals · 88% · bet at 1.18+,87.5,1.18,Good,no bookmaker odds and below 88%,1.23 - 1.39
-2026-12-12 12:30,2026-12-12,E3,England - League Two,Tranmere,York,U45,⭐ Under 4.5 goals · 83% · bet at 1.24+,83.3,1.24,Fair,below 85%,1.31 - 1.58
+2026-12-12 12:30,2026-12-12,E2,England - League One,Stevenage,Stockport,U35,⭐ Under 3.5 goals · 83% · bet at 1.25+,82.6,1.25,Fair,below 85%,0.99 - 1.18
 2026-12-12 12:30,2026-12-12,E3,England - League Two,Chesterfield,Grimsby,U45,⭐ Under 4.5 goals · 84% · bet at 1.22+,84.4,1.22,Fair,below 85%,1.53 - 1.30
-2026-12-12 13:00,2026-12-12,F2,France - Ligue 2,Pau FC,St Etienne,U45,⭐ Under 4.5 goals · 84% · bet at 1.23+,83.8,1.23,Fair,below 85%,1.10 - 1.76
+2026-12-12 12:30,2026-12-12,E3,England - League Two,Tranmere,York,U45,⭐ Under 4.5 goals · 83% · bet at 1.24+,83.3,1.24,Fair,below 85%,1.31 - 1.58
 2026-12-12 13:00,2026-12-12,F2,France - Ligue 2,Red Star,Grenoble,U45,⭐⭐⭐ Under 4.5 goals · 89% · bet at 1.16+,88.8,1.16,Strong,OK,1.50 - 1.02
+2026-12-12 13:00,2026-12-12,F2,France - Ligue 2,Pau FC,St Etienne,U45,⭐ Under 4.5 goals · 84% · bet at 1.23+,83.8,1.23,Fair,below 85%,1.10 - 1.76
 2026-12-12 13:00,2026-12-12,SP1,Spain - La Liga,Levante,Alaves,U45,⭐⭐ Under 4.5 goals · 87% · bet at 1.19+,86.5,1.19,Good,no bookmaker odds and below 88%,1.35 - 1.34
 2026-12-12 13:00,2026-12-12,T1,Turkey - Super Lig,Alanyaspor,Samsunspor,U45,⭐⭐ Under 4.5 goals · 88% · bet at 1.17+,87.9,1.17,Good,no bookmaker odds and below 88%,1.40 - 1.19
 2026-12-12 14:00,2026-12-12,I1,Italy - Serie A,Cagliari,Venezia,U45,🔒 Under 4.5 goals · 90% · bet at 1.14+,90.3,1.14,Banker,OK,1.31 - 1.09
-2026-12-12 14:30,2026-12-12,D1,Germany - Bundesliga,Stuttgart,Union Berlin,HS,🔒 Stuttgart to score · 90% · bet at 1.14+,90.2,1.14,Banker,OK,2.32 - 1.07
-2026-12-12 14:30,2026-12-12,D1,Germany - Bundesliga,Dortmund,Augsburg,HS,⭐⭐ Dortmund to score · 87% · bet at 1.19+,86.9,1.19,Good,no bookmaker odds and below 88%,2.03 - 1.05
 2026-12-12 14:30,2026-12-12,D1,Germany - Bundesliga,Paderborn,Elversberg,O15,⭐⭐⭐ Over 1.5 goals · 89% · bet at 1.16+,88.5,1.16,Strong,OK,2.08 - 1.58
 2026-12-12 14:30,2026-12-12,D1,Germany - Bundesliga,FC Koln,RB Leipzig,O15,⭐ Over 1.5 goals · 85% · bet at 1.22+,84.6,1.22,Fair,below 85%,1.51 - 1.78
-2026-12-12 15:00,2026-12-12,E0,England - Premier League,Ipswich,Newcastle,AS,⭐ Newcastle to score · 84% · bet at 1.23+,84.1,1.23,Fair,below 85%,1.27 - 1.84
+2026-12-12 14:30,2026-12-12,D1,Germany - Bundesliga,Stuttgart,Union Berlin,HS,🔒 Stuttgart to score · 90% · bet at 1.14+,90.2,1.14,Banker,OK,2.32 - 1.07
+2026-12-12 14:30,2026-12-12,D1,Germany - Bundesliga,Dortmund,Augsburg,HS,⭐⭐ Dortmund to score · 87% · bet at 1.19+,86.9,1.19,Good,no bookmaker odds and below 88%,2.03 - 1.05
 2026-12-12 15:00,2026-12-12,E0,England - Premier League,Liverpool,Leeds,U45,⭐⭐ Under 4.5 goals · 86% · bet at 1.20+,85.5,1.2,Good,no bookmaker odds and below 88%,1.64 - 1.11
+2026-12-12 15:00,2026-12-12,E0,England - Premier League,Ipswich,Newcastle,AS,⭐ Newcastle to score · 84% · bet at 1.23+,84.1,1.23,Fair,below 85%,1.27 - 1.84
 2026-12-12 15:00,2026-12-12,E0,England - Premier League,Fulham,Brentford,U45,⭐⭐ Under 4.5 goals · 86% · bet at 1.19+,86.2,1.19,Good,no bookmaker odds and below 88%,1.36 - 1.34
-2026-12-12 15:00,2026-12-12,E1,England - Championship,Sheffield United,Burnley,U45,⭐⭐ Under 4.5 goals · 87% · bet at 1.18+,87.2,1.18,Good,no bookmaker odds and below 88%,1.50 - 1.14
-2026-12-12 15:00,2026-12-12,E1,England - Championship,Wolves,Millwall,U45,⭐⭐ Under 4.5 goals · 86% · bet at 1.20+,86.0,1.2,Good,no bookmaker odds and below 88%,1.80 - 0.92
 2026-12-12 15:00,2026-12-12,E1,England - Championship,Blackburn,Derby,U45,🔒 Under 4.5 goals · 91% · bet at 1.13+,91.3,1.13,Banker,OK,1.34 - 0.98
-2026-12-12 15:00,2026-12-12,E1,England - Championship,Cardiff,Southampton,AS,⭐⭐ Southampton to score · 87% · bet at 1.18+,87.1,1.18,Good,no bookmaker odds and below 88%,1.48 - 2.04
-2026-12-12 15:00,2026-12-12,E1,England - Championship,West Ham,Bristol City,HS,⭐⭐⭐ West Ham to score · 89% · bet at 1.15+,89.2,1.15,Strong,OK,2.23 - 1.08
-2026-12-12 15:00,2026-12-12,E1,England - Championship,Portsmouth,Birmingham,U45,⭐⭐⭐ Under 4.5 goals · 89% · bet at 1.16+,89.0,1.16,Strong,OK,1.19 - 1.32
 2026-12-12 15:00,2026-12-12,E1,England - Championship,Charlton,Swansea,U45,⭐⭐⭐ Under 4.5 goals · 89% · bet at 1.15+,89.5,1.15,Strong,OK,1.22 - 1.25
-2026-12-12 15:00,2026-12-12,E2,England - League One,Bradford,AFC Wimbledon,1X,⭐ Bradford or draw · 83% · bet at 1.25+,82.7,1.25,Fair,below 85%,1.51 - 0.72
-2026-12-12 15:00,2026-12-12,E2,England - League One,Doncaster,Bromley,HS,⭐⭐ Doncaster to score · 85% · bet at 1.21+,85.2,1.21,Good,no bookmaker odds and below 88%,1.91 - 0.98
-2026-12-12 15:00,2026-12-12,E2,England - League One,Huddersfield,Leyton Orient,HS,⭐ Huddersfield to score · 83% · bet at 1.23+,83.5,1.23,Fair,below 85%,1.80 - 1.12
-2026-12-12 15:00,2026-12-12,E2,England - League One,Luton,Wigan,U45,⭐⭐ Under 4.5 goals · 88% · bet at 1.17+,87.9,1.17,Good,no bookmaker odds and below 88%,1.70 - 0.88
-2026-12-12 15:00,2026-12-12,E2,England - League One,Mansfield,Wycombe,U45,⭐⭐ Under 4.5 goals · 86% · bet at 1.20+,85.8,1.2,Good,no bookmaker odds and below 88%,1.41 - 1.32
-2026-12-12 15:00,2026-12-12,E2,England - League One,Milton Keynes Dons,Cambridge,HS,⭐⭐ Milton Keynes Dons to score · 86% · bet at 1.19+,86.4,1.19,Good,no bookmaker odds and below 88%,1.99 - 1.11
+2026-12-12 15:00,2026-12-12,E1,England - Championship,Portsmouth,Birmingham,U45,⭐⭐⭐ Under 4.5 goals · 89% · bet at 1.16+,89.0,1.16,Strong,OK,1.19 - 1.32
+2026-12-12 15:00,2026-12-12,E1,England - Championship,West Ham,Bristol City,HS,⭐⭐⭐ West Ham to score · 89% · bet at 1.15+,89.2,1.15,Strong,OK,2.23 - 1.08
+2026-12-12 15:00,2026-12-12,E1,England - Championship,Cardiff,Southampton,AS,⭐⭐ Southampton to score · 87% · bet at 1.18+,87.1,1.18,Good,no bookmaker odds and below 88%,1.48 - 2.04
+2026-12-12 15:00,2026-12-12,E1,England - Championship,Wolves,Millwall,U45,⭐⭐ Under 4.5 goals · 86% · bet at 1.20+,86.0,1.2,Good,no bookmaker odds and below 88%,1.80 - 0.92
+2026-12-12 15:00,2026-12-12,E1,England - Championship,Sheffield United,Burnley,U45,⭐⭐ Under 4.5 goals · 87% · bet at 1.18+,87.2,1.18,Good,no bookmaker odds and below 88%,1.50 - 1.14
 2026-12-12 15:00,2026-12-12,E2,England - League One,Notts County,Plymouth,U45,🔒 Under 4.5 goals · 91% · bet at 1.13+,91.1,1.13,Banker,OK,1.21 - 1.13
-2026-12-12 15:00,2026-12-12,E2,England - League One,Oxford,Blackpool,HS,⭐⭐ Oxford to score · 86% · bet at 1.19+,86.4,1.19,Good,no bookmaker odds and below 88%,1.99 - 1.08
 2026-12-12 15:00,2026-12-12,E2,England - League One,Peterboro,Barnsley,O15,⭐ Over 1.5 goals · 84% · bet at 1.23+,83.7,1.23,Fair,below 85%,1.78 - 1.46
-2026-12-12 15:00,2026-12-12,E3,England - League Two,Salford,Colchester,U45,⭐⭐⭐ Under 4.5 goals · 90% · bet at 1.15+,89.9,1.15,Strong,OK,1.43 - 1.02
-2026-12-12 15:00,2026-12-12,E3,England - League Two,Crawley Town,Newport County,U45,⭐⭐ Under 4.5 goals · 87% · bet at 1.19+,86.7,1.19,Good,no bookmaker odds and below 88%,1.44 - 1.23
-2026-12-12 15:00,2026-12-12,E3,England - League Two,Barnet,Northampton,U45,🔒 Under 4.5 goals · 91% · bet at 1.13+,90.9,1.13,Banker,OK,1.64 - 0.72
-2026-12-12 15:00,2026-12-12,E3,England - League Two,Fleetwood Town,Swindon,U45,⭐⭐ Under 4.5 goals · 87% · bet at 1.18+,87.5,1.18,Good,no bookmaker odds and below 88%,1.46 - 1.15
+2026-12-12 15:00,2026-12-12,E2,England - League One,Oxford,Blackpool,HS,⭐⭐ Oxford to score · 86% · bet at 1.19+,86.4,1.19,Good,no bookmaker odds and below 88%,1.99 - 1.08
+2026-12-12 15:00,2026-12-12,E2,England - League One,Milton Keynes Dons,Cambridge,HS,⭐⭐ Milton Keynes Dons to score · 86% · bet at 1.19+,86.4,1.19,Good,no bookmaker odds and below 88%,1.99 - 1.11
+2026-12-12 15:00,2026-12-12,E2,England - League One,Luton,Wigan,U45,⭐⭐ Under 4.5 goals · 88% · bet at 1.17+,87.9,1.17,Good,no bookmaker odds and below 88%,1.70 - 0.88
+2026-12-12 15:00,2026-12-12,E2,England - League One,Huddersfield,Leyton Orient,HS,⭐ Huddersfield to score · 83% · bet at 1.23+,83.5,1.23,Fair,below 85%,1.80 - 1.12
+2026-12-12 15:00,2026-12-12,E2,England - League One,Doncaster,Bromley,HS,⭐⭐ Doncaster to score · 85% · bet at 1.21+,85.2,1.21,Good,no bookmaker odds and below 88%,1.91 - 0.98
+2026-12-12 15:00,2026-12-12,E2,England - League One,Bradford,AFC Wimbledon,1X,⭐ Bradford or draw · 83% · bet at 1.25+,82.7,1.25,Fair,below 85%,1.51 - 0.72
+2026-12-12 15:00,2026-12-12,E2,England - League One,Mansfield,Wycombe,U45,⭐⭐ Under 4.5 goals · 86% · bet at 1.20+,85.8,1.2,Good,no bookmaker odds and below 88%,1.41 - 1.32
+2026-12-12 15:00,2026-12-12,E3,England - League Two,Shrewsbury,Port Vale,U45,⭐⭐⭐ Under 4.5 goals · 90% · bet at 1.15+,89.8,1.15,Strong,OK,1.05 - 1.40
+2026-12-12 15:00,2026-12-12,E3,England - League Two,Exeter,Rochdale,U35,⭐ Under 3.5 goals · 85% · bet at 1.21+,84.8,1.21,Fair,below 85%,1.34 - 0.70
+2026-12-12 15:00,2026-12-12,E3,England - League Two,Rotherham,Walsall,U45,⭐ Under 4.5 goals · 85% · bet at 1.21+,84.9,1.21,Fair,below 85%,1.39 - 1.40
 2026-12-12 15:00,2026-12-12,E3,England - League Two,Oldham,Gillingham,U45,⭐⭐⭐ Under 4.5 goals · 89% · bet at 1.16+,88.8,1.16,Strong,OK,1.49 - 1.03
+2026-12-12 15:00,2026-12-12,E3,England - League Two,Fleetwood Town,Swindon,U45,⭐⭐ Under 4.5 goals · 87% · bet at 1.18+,87.5,1.18,Good,no bookmaker odds and below 88%,1.46 - 1.15
+2026-12-12 15:00,2026-12-12,E3,England - League Two,Crawley Town,Newport County,U45,⭐⭐ Under 4.5 goals · 87% · bet at 1.19+,86.7,1.19,Good,no bookmaker odds and below 88%,1.44 - 1.23
 2026-12-12 15:00,2026-12-12,E3,England - League Two,Cheltenham,Crewe,U45,⭐⭐ Under 4.5 goals · 86% · bet at 1.19+,86.3,1.19,Good,no bookmaker odds and below 88%,1.31 - 1.39
 2026-12-12 15:00,2026-12-12,E3,England - League Two,Bristol Rvs,Accrington,U45,⭐⭐⭐ Under 4.5 goals · 89% · bet at 1.15+,89.4,1.15,Strong,OK,1.35 - 1.13
-2026-12-12 15:00,2026-12-12,E3,England - League Two,Shrewsbury,Port Vale,U45,⭐⭐⭐ Under 4.5 goals · 90% · bet at 1.15+,89.8,1.15,Strong,OK,1.05 - 1.40
-2026-12-12 15:00,2026-12-12,E3,England - League Two,Rotherham,Walsall,U45,⭐ Under 4.5 goals · 85% · bet at 1.21+,84.9,1.21,Fair,below 85%,1.39 - 1.40
-2026-12-12 15:00,2026-12-12,E3,England - League Two,Exeter,Rochdale,U35,⭐ Under 3.5 goals · 85% · bet at 1.21+,84.8,1.21,Fair,below 85%,1.34 - 0.70
-2026-12-12 15:00,2026-12-12,SC0,Scotland - Premiership,Kilmarnock,Dundee,HS,⭐ Kilmarnock to score · 83% · bet at 1.25+,82.7,1.25,Fair,below 85%,1.75 - 1.35
+2026-12-12 15:00,2026-12-12,E3,England - League Two,Barnet,Northampton,U45,🔒 Under 4.5 goals · 91% · bet at 1.13+,90.9,1.13,Banker,OK,1.64 - 0.72
+2026-12-12 15:00,2026-12-12,E3,England - League Two,Salford,Colchester,U45,⭐⭐⭐ Under 4.5 goals · 90% · bet at 1.15+,89.9,1.15,Strong,OK,1.43 - 1.02
 2026-12-12 15:00,2026-12-12,SC0,Scotland - Premiership,Falkirk,Aberdeen,U45,⭐⭐ Under 4.5 goals · 87% · bet at 1.19+,86.7,1.19,Good,no bookmaker odds and below 88%,1.57 - 1.11
 2026-12-12 15:00,2026-12-12,SC0,Scotland - Premiership,Dundee United,St Mirren,U45,⭐⭐ Under 4.5 goals · 86% · bet at 1.20+,85.8,1.2,Good,no bookmaker odds and below 88%,1.60 - 1.13
+2026-12-12 15:00,2026-12-12,SC0,Scotland - Premiership,Kilmarnock,Dundee,HS,⭐ Kilmarnock to score · 83% · bet at 1.25+,82.7,1.25,Fair,below 85%,1.75 - 1.35
 2026-12-12 15:15,2026-12-12,SP1,Spain - La Liga,Villarreal,Vallecano,U45,⭐ Under 4.5 goals · 84% · bet at 1.22+,84.3,1.22,Fair,below 85%,1.77 - 1.05
 2026-12-12 15:30,2026-12-12,N1,Netherlands - Eredivisie,Utrecht,For Sittard,HS,⭐ Utrecht to score · 85% · bet at 1.22+,84.8,1.22,Fair,below 85%,1.88 - 1.25
 2026-12-12 15:30,2026-12-12,P1,Portugal - Primeira Liga,Estoril,Santa Clara,U45,🔒 Under 4.5 goals · 91% · bet at 1.13+,91.1,1.13,Banker,OK,1.09 - 1.25
@@ -2003,9 +2024,9 @@ Kickoff (UTC),Match day,League,Competition,HomeTeam,AwayTeam,Pick key,Best pick,
 2026-12-12 18:00,2026-12-12,P1,Portugal - Primeira Liga,Maritimo,Rio Ave,U45,⭐⭐ Under 4.5 goals · 86% · bet at 1.20+,85.9,1.2,Good,no bookmaker odds and below 88%,1.52 - 1.20
 2026-12-12 19:00,2026-12-12,F2,France - Ligue 2,Metz,Reims,U45,⭐ Under 4.5 goals · 82% · bet at 1.26+,81.8,1.26,Fair,below 85%,1.49 - 1.49
 2026-12-12 19:45,2026-12-12,F1,France - Ligue 1,Brest,Troyes,U45,⭐ Under 4.5 goals · 85% · bet at 1.22+,84.6,1.22,Fair,below 85%,1.73 - 1.08
-2026-12-12 19:45,2026-12-12,F1,France - Ligue 1,Le Havre,Le Mans,U45,⭐ Under 4.5 goals · 84% · bet at 1.23+,83.7,1.23,Fair,below 85%,1.37 - 1.50
 2026-12-12 19:45,2026-12-12,F1,France - Ligue 1,Angers,Strasbourg,U45,⭐ Under 4.5 goals · 84% · bet at 1.23+,83.9,1.23,Fair,below 85%,1.17 - 1.69
 2026-12-12 19:45,2026-12-12,F1,France - Ligue 1,Nice,Lens,U45,⭐ Under 4.5 goals · 81% · bet at 1.27+,81.3,1.27,Fair,below 85%,1.38 - 1.63
+2026-12-12 19:45,2026-12-12,F1,France - Ligue 1,Le Havre,Le Mans,U45,⭐ Under 4.5 goals · 84% · bet at 1.23+,83.7,1.23,Fair,below 85%,1.37 - 1.50
 2026-12-12 19:45,2026-12-12,I1,Italy - Serie A,Como,Bologna,U45,⭐⭐⭐ Under 4.5 goals · 90% · bet at 1.15+,89.8,1.15,Strong,OK,1.48 - 0.97
 2026-12-12 20:00,2026-12-12,N1,Netherlands - Eredivisie,Zwolle,Excelsior,U45,⭐ Under 4.5 goals · 85% · bet at 1.21+,84.8,1.21,Fair,below 85%,1.41 - 1.38
 2026-12-12 20:00,2026-12-12,SP1,Spain - La Liga,Betis,Santander,1X,⭐ Betis or draw · 84% · bet at 1.23+,84.0,1.23,Fair,below 85%,2.82 - 1.36
@@ -2014,13 +2035,13 @@ Kickoff (UTC),Match day,League,Competition,HomeTeam,AwayTeam,Pick key,Best pick,
 2026-12-13 11:15,2026-12-13,N1,Netherlands - Eredivisie,PSV Eindhoven,Telstar,1X,🔒 PSV Eindhoven or draw · 92% · bet at 1.12+,91.6,1.12,Banker,OK,3.33 - 1.09
 2026-12-13 11:30,2026-12-13,I1,Italy - Serie A,Lazio,Roma,U45,⭐⭐ Under 4.5 goals · 85% · bet at 1.21+,85.2,1.21,Good,no bookmaker odds and below 88%,1.28 - 1.49
 2026-12-13 13:00,2026-12-13,SP1,Spain - La Liga,Ath Madrid,Valencia,U45,⭐⭐ Under 4.5 goals · 86% · bet at 1.20+,86.0,1.2,Good,no bookmaker odds and below 88%,1.92 - 0.81
-2026-12-13 13:00,2026-12-13,T1,Turkey - Super Lig,Goztep,Konyaspor,U45,⭐⭐ Under 4.5 goals · 87% · bet at 1.18+,87.4,1.18,Good,no bookmaker odds and below 88%,1.67 - 0.95
 2026-12-13 13:00,2026-12-13,T1,Turkey - Super Lig,Rizespor,Buyuksehyr,O15,⭐ Over 1.5 goals · 83% · bet at 1.24+,82.8,1.24,Fair,below 85%,1.59 - 1.54
+2026-12-13 13:00,2026-12-13,T1,Turkey - Super Lig,Goztep,Konyaspor,U45,⭐⭐ Under 4.5 goals · 87% · bet at 1.18+,87.4,1.18,Good,no bookmaker odds and below 88%,1.67 - 0.95
 2026-12-13 13:30,2026-12-13,N1,Netherlands - Eredivisie,Willem II,Den Haag,U45,⭐ Under 4.5 goals · 83% · bet at 1.25+,82.5,1.25,Fair,below 85%,1.35 - 1.59
 2026-12-13 13:30,2026-12-13,N1,Netherlands - Eredivisie,Groningen,Feyenoord,AS,⭐⭐ Feyenoord to score · 86% · bet at 1.20+,85.8,1.2,Good,no bookmaker odds and below 88%,1.43 - 1.95
-2026-12-13 14:00,2026-12-13,E0,England - Premier League,Arsenal,Bournemouth,U45,⭐⭐⭐ Under 4.5 goals · 88% · bet at 1.17+,88.2,1.17,Strong,OK,1.68 - 0.89
-2026-12-13 14:00,2026-12-13,E0,England - Premier League,Brighton,Everton,U45,⭐⭐ Under 4.5 goals · 87% · bet at 1.19+,86.6,1.19,Good,no bookmaker odds and below 88%,1.70 - 0.99
 2026-12-13 14:00,2026-12-13,E0,England - Premier League,Sunderland,Nott'm Forest,U45,🔒 Under 4.5 goals · 91% · bet at 1.13+,91.1,1.13,Banker,OK,1.14 - 1.21
+2026-12-13 14:00,2026-12-13,E0,England - Premier League,Brighton,Everton,U45,⭐⭐ Under 4.5 goals · 87% · bet at 1.19+,86.6,1.19,Good,no bookmaker odds and below 88%,1.70 - 0.99
+2026-12-13 14:00,2026-12-13,E0,England - Premier League,Arsenal,Bournemouth,U45,⭐⭐⭐ Under 4.5 goals · 88% · bet at 1.17+,88.2,1.17,Strong,OK,1.68 - 0.89
 2026-12-13 14:00,2026-12-13,E1,England - Championship,Lincoln,Norwich,U45,⭐ Under 4.5 goals · 84% · bet at 1.22+,84.2,1.22,Fair,below 85%,1.23 - 1.61
 2026-12-13 14:00,2026-12-13,F1,France - Ligue 1,Lorient,Lille,U35,⭐ Under 3.5 goals · 83% · bet at 1.25+,82.7,1.25,Fair,below 85%,1.07 - 1.09
 2026-12-13 14:00,2026-12-13,I1,Italy - Serie A,Inter,Torino,1X,⭐⭐⭐ Inter or draw · 89% · bet at 1.16+,88.7,1.16,Strong,OK,2.55 - 0.90
