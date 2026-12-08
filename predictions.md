@@ -1,38 +1,9 @@
 # Football predictions — day by day
-_Updated Tue 08 Dec 2026 17:29 (Africa/Douala time). Bankroll for stakes: 100.00_
+_Updated Tue 08 Dec 2026 22:02 (Africa/Douala time). Bankroll for stakes: 100.00_
 
 ## 🟢 Safe goals picks — Under 4.5 / 5.5 / 6.5 85%+, Over 0.5 / 1.5 98%+, BTTS 96%+
 
 _Safest first. 💚 = 1xBet pays at least the fair minimum._
-
-### Tuesday 08 December (24 matches)
-
-1. 20:45 · **Hartlepool v Forest Green** (England - National League) — Over/Under → Under 5.5 · 93%
-2. 21:00 · **Birmingham v Watford** (England - Championship) — Over/Under → Under 5.5 · 93%
-3. 19:30 · **Sampdoria v Modena** (Italy - Serie B) — Over/Under → Under 4.5 · 91%
-4. 21:00 · **West Ham v Middlesbrough** (England - Championship) — Over/Under → Under 5.5 · 91%
-5. 20:45 · **Aldershot v Altrincham** (England - National League) — Over/Under → Under 5.5 · 91%
-6. 20:45 · **Harrogate v Woking** (England - National League) — Over/Under → Under 5.5 · 90%
-7. 20:45 · **Swansea v Bolton** (England - Championship) — Over/Under → Under 5.5 · 90%
-8. 20:45 · **West Brom v Cardiff** (England - Championship) — Over/Under → Under 5.5 · 90%
-9. 20:45 · **Wrexham v Charlton** (England - Championship) — Over/Under → Under 4.5 · 89%
-10. 21:00 · **Napoli v Club Brugge** (UEFA Champions League) — Over/Under → Under 6.5 · 89%
-11. 18:45 · **Viking v Feyenoord** (UEFA Champions League) — Over/Under → Under 6.5 · 89%
-12. 20:00 · **Boreham Wood v Sutton** (England - National League) — Over/Under → Under 5.5 · 89%
-13. 20:45 · **Southend v Boston Utd** (England - National League) — Over/Under → Under 5.5 · 89%
-14. 21:00 · **Man Utd v Leipzig** (UEFA Champions League) — Over/Under → Under 6.5 · 88%
-15. 20:45 · **Millwall v Sheffield United** (England - Championship) — Over/Under → Under 4.5 · 87%
-16. 20:45 · **Kidderminster v Carlisle** (England - National League) — Over/Under → Under 4.5 · 87%
-17. 18:45 · **Villarreal v Sabah** (UEFA Champions League) — Over/Under → Under 6.5 · 87%
-18. 21:00 · **AEK Athens v Galatasaray** (UEFA Champions League) — Over/Under → Under 5.5 · 87%
-19. 21:00 · **Aston Villa v Paris** (UEFA Champions League) — Over/Under → Under 5.5 · 87%
-20. 20:45 · **Solihull v Worthing** (England - National League) — Over/Under → Under 5.5 · 86%
-21. 20:45 · **QPR v Wolves** (England - Championship) — Over/Under → Under 4.5 · 86%
-22. 21:00 · **Roma v Sporting CP** (UEFA Champions League) — Over/Under → Under 5.5 · 86%
-23. 20:45 · **Eastleigh v Hornchurch** (England - National League) — Over/Under → Under 4.5 · 85%
-24. 20:45 · **Blackburn v Norwich** (England - Championship) — Over/Under → Under 4.5 · 85%
-
-🎟️ One ticket with the top matches — top 2: 87% · top 3: 79% · top 5: 66% · top 8: 48% · top 10: 38%
 
 ### Wednesday 09 December (26 matches)
 
@@ -245,24 +216,18 @@ _Safest first. 💚 = 1xBet pays at least the fair minimum._
 
 🎟️ One ticket with the top matches — top 2: 86% · top 3: 79% · top 5: 66%
 
+### Tuesday 15 December (4 matches)
+
+1. 20:45 · **Doncaster v Oxford** (England - League One) — Over/Under → Under 5.5 · 93%
+2. 20:45 · **Colchester v Port Vale** (England - League Two) — Over/Under → Under 4.5 · 91%
+3. 20:45 · **Peterboro v Notts County** (England - League One) — Over/Under → Under 4.5 · 91%
+4. 20:45 · **Barnsley v Milton Keynes Dons** (England - League One) — Over/Under → Under 5.5 · 89%
+
+🎟️ One ticket with the top matches — top 2: 85% · top 3: 77%
+
 ## ✅ Your bets for each day (already checked - just place them)
 
 _Only 85%+ picks, backed by bookmaker odds (or 88%+ without), with no key player missing for the team you back. Skip a bet if your odds are lower than the number shown._
-
-### Tuesday 08 December
-
-1. 19:30 · **Sampdoria v Modena** (Italy - Serie B)  
-   ✅ **BET: Over/Under (total goals) → Under 4.5** — only if odds are **1.13+** (91% chance)
-2. 18:45 · **Villarreal v Sabah** (UEFA Champions League)  
-   ✅ **BET: Villarreal total goals → Over 0.5** — only if odds are **1.13+** (91% chance)
-3. 20:00 · **Boreham Wood v Sutton** (England - National League)  
-   ✅ **BET: Boreham Wood total goals → Over 0.5** — only if odds are **1.14+** (91% chance)
-4. 21:00 · **Bayern München v Slavia Praha** (UEFA Champions League)  
-   ✅ **BET: Over/Under (total goals) → Over 1.5** — only if odds are **1.15+** (90% chance)
-5. 20:45 · **Wrexham v Charlton** (England - Championship)  
-   ✅ **BET: Over/Under (total goals) → Under 4.5** — only if odds are **1.15+** (89% chance)
-
-🎟️ All 5 on one ticket: all 5 win about **60%** of the time (lose about 40%). Take it only if the ticket's total odds are at least **1.92**. A 2-pick ticket (#1 + #2) wins about 83%. In testing on 472 past match days, the top-5 ticket won on 67% of days - it still lost about 1 day in 3.
 
 ### Wednesday 09 December
 
@@ -346,38 +311,18 @@ _Only 85%+ picks, backed by bookmaker odds (or 88%+ without), with no key player
 
 🎟️ All 3 on one ticket: all 3 win about **73%** of the time (lose about 27%). Take it only if the ticket's total odds are at least **1.50**. A 2-pick ticket (#1 + #2) wins about 82%. In testing on 472 past match days, the top-3 ticket won on 79% of days - it still lost about 1 day in 5.
 
+### Tuesday 15 December
+
+1. 20:45 · **Colchester v Port Vale** (England - League Two)  
+   ✅ **BET: Over/Under (total goals) → Under 4.5** — only if odds are **1.13+** (91% chance)
+2. 20:45 · **Peterboro v Notts County** (England - League One)  
+   ✅ **BET: Over/Under (total goals) → Under 4.5** — only if odds are **1.14+** (91% chance)
+
+🎟️ All 2 on one ticket: all 2 win about **83%** of the time (lose about 17%). Take it only if the ticket's total odds are at least **1.28**. In testing on 472 past match days, the top-2 ticket won on 83% of days - it still lost about 1 day in 6.
+
 ## 📋 Every match: what to bet (whatever the odds)
 
 _✅ = passes all checks (same as 'Your bets'); ⚠️ = riskier._
-
-### Tuesday 08 December (26 matches)
-
-- ✅ 19:30 · **Sampdoria v Modena** (Italy - Serie B) — BET: Over/Under (total goals) → Under 4.5 · 91%
-- ✅ 18:45 · **Villarreal v Sabah** (UEFA Champions League) — BET: Villarreal total goals → Over 0.5 · 91%
-- ✅ 20:00 · **Boreham Wood v Sutton** (England - National League) — BET: Boreham Wood total goals → Over 0.5 · 91%
-- ✅ 21:00 · **Bayern München v Slavia Praha** (UEFA Champions League) — BET: Over/Under (total goals) → Over 1.5 · 90%
-- ✅ 20:45 · **Wrexham v Charlton** (England - Championship) — BET: Over/Under (total goals) → Under 4.5 · 89%
-- ✅ 20:45 · **Southend v Boston Utd** (England - National League) — BET: Southend total goals → Over 0.5 · 89%
-- ✅ 21:00 · **Barcelona v Man City** (UEFA Champions League) — BET: Barcelona total goals → Over 0.5 · 88%
-- ✅ 21:00 · **Man Utd v Leipzig** (UEFA Champions League) — BET: Man Utd total goals → Over 0.5 · 88%
-- ✅ 20:45 · **Millwall v Sheffield United** (England - Championship) — BET: Over/Under (total goals) → Under 4.5 · 87%
-- ✅ 20:45 · **Kidderminster v Carlisle** (England - National League) — BET: Over/Under (total goals) → Under 4.5 · 87%
-- ✅ 20:45 · **Harrogate v Woking** (England - National League) — BET: Harrogate total goals → Over 0.5 · 87%
-- ✅ 20:45 · **West Brom v Cardiff** (England - Championship) — BET: West Brom total goals → Over 0.5 · 87%
-- ✅ 20:45 · **QPR v Wolves** (England - Championship) — BET: Over/Under (total goals) → Under 4.5 · 86%
-- ✅ 20:45 · **Swansea v Bolton** (England - Championship) — BET: Swansea total goals → Over 0.5 · 86%
-- ✅ 21:00 · **Birmingham v Watford** (England - Championship) — BET: Birmingham total goals → Over 0.5 · 86%
-- ✅ 20:45 · **Solihull v Worthing** (England - National League) — BET: Over/Under (total goals) → Over 1.5 · 86%
-- ✅ 20:45 · **Eastleigh v Hornchurch** (England - National League) — BET: Over/Under (total goals) → Under 4.5 · 85%
-- ✅ 20:45 · **Blackburn v Norwich** (England - Championship) — BET: Over/Under (total goals) → Under 4.5 · 85%
-- ⚠️ 18:45 · **Viking v Feyenoord** (UEFA Champions League) — BET: Over/Under (total goals) → Over 1.5 · 85%
-- ⚠️ 21:00 · **Napoli v Club Brugge** (UEFA Champions League) — BET: Over/Under (total goals) → Over 1.5 · 85%
-- ⚠️ 20:45 · **Hartlepool v Forest Green** (England - National League) — BET: Over/Under (total goals) → Under 4.5 · 84%
-- ⚠️ 21:00 · **Roma v Sporting CP** (UEFA Champions League) — BET: Roma total goals → Over 0.5 · 83%
-- ⚠️ 21:00 · **West Ham v Middlesbrough** (England - Championship) — BET: West Ham total goals → Over 0.5 · 81%
-- ⚠️ 20:45 · **Aldershot v Altrincham** (England - National League) — BET: Over/Under (total goals) → Under 4.5 · 81%
-- ⚠️ 21:00 · **Aston Villa v Paris** (UEFA Champions League) — BET: Paris total goals → Over 0.5 · 81%
-- ⚠️ 21:00 · **AEK Athens v Galatasaray** (UEFA Champions League) — BET: Over/Under (total goals) → Over 1.5 · 79%
 
 ### Wednesday 09 December (26 matches)
 
@@ -580,7 +525,45 @@ _✅ = passes all checks (same as 'Your bets'); ⚠️ = riskier._
 - ⚠️ 18:00 · **Gaziantep v Besiktas** (Turkey - Super Lig) — BET: Besiktas total goals → Over 0.5 · 84%
 - ⚠️ 20:45 · **Sochaux v Montpellier** (France - Ligue 2) — BET: Over/Under (total goals) → Under 3.5 · 83%
 
+### Tuesday 15 December (4 matches)
+
+- ✅ 20:45 · **Colchester v Port Vale** (England - League Two) — BET: Over/Under (total goals) → Under 4.5 · 91%
+- ✅ 20:45 · **Peterboro v Notts County** (England - League One) — BET: Over/Under (total goals) → Under 4.5 · 91%
+- ⚠️ 20:45 · **Barnsley v Milton Keynes Dons** (England - League One) — BET: Over/Under (total goals) → Over 1.5 · 84%
+- ⚠️ 20:45 · **Doncaster v Oxford** (England - League One) — BET: Over/Under (total goals) → Under 4.5 · 83%
+
 ## 🧾 Results of the last days (bets given before kick-off)
+
+### Tuesday 08 December
+
+⏳ No finished results for this day yet.
+
+- ✅ 19:30 · **Sampdoria v Modena** — Over/Under (total goals) → Under 4.5 (91%) → ⏳ playing / waiting for result
+- ✅ 18:45 · **Villarreal v Sabah** — Villarreal total goals → Over 0.5 (91%) → ⏳ playing / waiting for result
+- ✅ 20:00 · **Boreham Wood v Sutton** — Boreham Wood total goals → Over 0.5 (90%) → ⏳ playing / waiting for result
+- ✅ 21:00 · **Bayern München v Slavia Praha** — Over/Under (total goals) → Over 1.5 (90%) → ⏳ playing / waiting for result
+- ✅ 20:45 · **Wrexham v Charlton** — Over/Under (total goals) → Under 4.5 (89%) → ⏳ playing / waiting for result
+- ✅ 20:45 · **Southend v Boston Utd** — Southend total goals → Over 0.5 (89%) → ⏳ playing / waiting for result
+- ✅ 21:00 · **Barcelona v Man City** — Barcelona total goals → Over 0.5 (88%) → ⏳ playing / waiting for result
+- ✅ 21:00 · **Man Utd v Leipzig** — Man Utd total goals → Over 0.5 (88%) → ⏳ playing / waiting for result
+- ✅ 20:45 · **Millwall v Sheffield United** — Over/Under (total goals) → Under 4.5 (87%) → ⏳ playing / waiting for result
+- ✅ 20:45 · **Kidderminster v Carlisle** — Over/Under (total goals) → Under 4.5 (87%) → ⏳ playing / waiting for result
+- ✅ 20:45 · **Harrogate v Woking** — Harrogate total goals → Over 0.5 (87%) → ⏳ playing / waiting for result
+- ✅ 20:45 · **West Brom v Cardiff** — West Brom total goals → Over 0.5 (87%) → ⏳ playing / waiting for result
+- ✅ 20:45 · **QPR v Wolves** — Over/Under (total goals) → Under 4.5 (86%) → ⏳ playing / waiting for result
+- ✅ 20:45 · **Swansea v Bolton** — Swansea total goals → Over 0.5 (86%) → ⏳ playing / waiting for result
+- ✅ 21:00 · **Birmingham v Watford** — Birmingham total goals → Over 0.5 (86%) → ⏳ playing / waiting for result
+- ✅ 20:45 · **Solihull v Worthing** — Over/Under (total goals) → Over 1.5 (86%) → ⏳ playing / waiting for result
+- ✅ 20:45 · **Blackburn v Norwich** — Over/Under (total goals) → Under 4.5 (85%) → ⏳ playing / waiting for result
+- ✅ 20:45 · **Eastleigh v Hornchurch** — Over/Under (total goals) → Under 4.5 (85%) → ⏳ playing / waiting for result
+- ⚠️ 18:45 · **Viking v Feyenoord** — Over/Under (total goals) → Over 1.5 (85%) → ⏳ playing / waiting for result
+- ⚠️ 21:00 · **Napoli v Club Brugge** — Over/Under (total goals) → Over 1.5 (85%) → ⏳ playing / waiting for result
+- ⚠️ 20:45 · **Hartlepool v Forest Green** — Over/Under (total goals) → Under 4.5 (84%) → ⏳ playing / waiting for result
+- ⚠️ 21:00 · **Roma v Sporting CP** — Roma total goals → Over 0.5 (83%) → ⏳ playing / waiting for result
+- ⚠️ 21:00 · **West Ham v Middlesbrough** — West Ham total goals → Over 0.5 (81%) → ⏳ playing / waiting for result
+- ⚠️ 20:45 · **Aldershot v Altrincham** — Over/Under (total goals) → Under 4.5 (81%) → ⏳ playing / waiting for result
+- ⚠️ 21:00 · **Aston Villa v Paris** — Paris total goals → Over 0.5 (81%) → ⏳ playing / waiting for result
+- ⚠️ 21:00 · **AEK Athens v Galatasaray** — Over/Under (total goals) → Over 1.5 (79%) → ⏳ playing / waiting for result
 
 ### Monday 07 December
 
@@ -652,36 +635,9 @@ Results: **46 of 49 bets won** (94%) · ✅ checked bets: **34 of 37 won** · 1 
 - ⚠️ 13:30 · **St Pauli v Heidenheim** — Over/Under (total goals) → Over 1.5 (82%) → ✅ WON 2-1
 - ⚠️ 16:45 · **Den Haag v Excelsior** — Over/Under (total goals) → Under 4.5 (82%) → ⏳ playing / waiting for result
 
-### Saturday 05 December
-
-Results: **17 of 22 bets won** (77%) · ✅ checked bets: **13 of 17 won**
-
-- ✅ 18:00 · **Frosinone v Inter** — Over/Under (total goals) → Over 1.5 (92%) → ✅ WON 4-4
-- ✅ 19:00 · **Santa Clara v Porto** — Over/Under (total goals) → Under 4.5 (91%) → ✅ WON 2-2
-- ✅ 20:45 · **Lens v Le Havre** — Lens total goals → Over 0.5 (90%) → ❌ LOST 0-1
-- ✅ 20:45 · **Monaco v Angers** — Monaco total goals → Over 0.5 (90%) → ✅ WON 2-1
-- ✅ 21:00 · **Barcelona v Celta** — Over/Under (total goals) → Over 1.5 (89%) → ✅ WON 4-1
-- ✅ 19:30 · **Juve Stabia v Benevento** — Over/Under (total goals) → Under 4.5 (89%) → ✅ WON 2-1
-- ✅ 20:00 · **AZ Alkmaar v PSV Eindhoven** — Over/Under (total goals) → Over 1.5 (88%) → ✅ WON 1-2
-- ✅ 20:45 · **St Etienne v Nancy** — Over/Under (total goals) → Under 4.5 (88%) → ✅ WON 0-0
-- ✅ 18:30 · **Villarreal v Sociedad** — Villarreal total goals → Over 0.5 (88%) → ✅ WON 3-1
-- ✅ 21:30 · **Sp Braga v Arouca** — Over/Under (total goals) → Under 4.5 (88%) → ❌ LOST 3-2
-- ✅ 20:45 · **Strasbourg v Lorient** — Over/Under (total goals) → Under 4.5 (88%) → ✅ WON 0-2
-- ✅ 20:45 · **Napoli v Lecce** — Double Chance → 1X (Napoli or draw) (88%) → ❌ LOST 0-1
-- ✅ 18:45 · **Sparta Rotterdam v Nijmegen** — Over/Under (total goals) → Over 1.5 (86%) → ✅ WON 0-3
-- ✅ 20:45 · **Paris FC v Le Mans** — Paris FC total goals → Over 0.5 (86%) → ❌ LOST 0-0
-- ✅ 18:30 · **Nott'm Forest v Brighton** — Over/Under (total goals) → Under 4.5 (86%) → ✅ WON 0-0
-- ✅ 18:30 · **Ein Frankfurt v Werder Bremen** — Over/Under (total goals) → Over 1.5 (86%) → ✅ WON 2-1
-- ✅ 18:30 · **Andorra v Oviedo** — Over/Under (total goals) → Under 4.5 (86%) → ✅ WON 1-0
-- ⚠️ 18:30 · **St Mirren v Hearts** — Hearts total goals → Over 0.5 (84%) → ✅ WON 0-5
-- ⚠️ 21:00 · **For Sittard v Zwolle** — Over/Under (total goals) → Under 4.5 (84%) → ✅ WON 0-0
-- ⚠️ 20:30 · **Hannover v Hertha** — Over/Under (total goals) → Under 4.5 (83%) → ❌ LOST 3-3
-- ⚠️ 21:00 · **Brentford v Man City** — Man City total goals → Over 0.5 (83%) → ✅ WON 1-1
-- ⚠️ 21:00 · **Tenerife v Eldense** — Over/Under (total goals) → Under 3.5 (82%) → ✅ WON 1-1
-
 ## 📈 Live track record of best picks
 
-**1581 of 1837 best picks won (86%)** · ✅ 'Your bets' (passed all checks): 391/451 (87%) · 🔒+⭐⭐⭐ picks: 504/569 (89%) · 236 waiting for results
+**1581 of 1837 best picks won (86%)** · ✅ 'Your bets' (passed all checks): 391/451 (87%) · 🔒+⭐⭐⭐ picks: 504/569 (89%) · 240 waiting for results
 Banker 215/243 (88%) · Strong 289/326 (89%) · Good 535/612 (87%) · Fair 542/656 (83%)
 
 **🛡️ Rules for low-odds betting (read every time)**
@@ -697,22 +653,6 @@ Banker 215/243 (88%) · Strong 289/326 (89%) · Good 535/612 (87%) · Fair 542/6
 No bets this week - the prices are fair. That is normal.
 
 ## 🎯 Strongest best picks (🔒 Banker + ⭐⭐⭐ Strong, same safety checks as 'Your bets'; won ~91% in testing)
-
-**Tuesday 08 December**
-- 19:30 · **Sampdoria v Modena** (Italy - Serie B) — 🔒 Under 4.5 goals · 91% · bet at 1.13+  
-  📝 Open the 'Total goals' (Over/Under) market and choose 'Under 4.5'. You WIN if the match has 0, 1, 2, 3 or 4 goals in total (both teams added together). You LOSE if it has 5 or more goals. Only place it if your bookmaker's odds for this choice are 1.13 or higher.
-- 18:45 · **Villarreal v Sabah** (UEFA Champions League) — 🔒 Villarreal to score · 91% · bet at 1.13+  
-  📝 Open the 'Villarreal total goals' (team goals) market and choose 'Over 0.5' (some bookmakers call it 'Villarreal to score: Yes'). You WIN if Villarreal scores at least 1 goal - the final result does not matter. You LOSE only if Villarreal scores 0. Only place it if your bookmaker's odds for this choice are 1.13 or higher.
-- 20:00 · **Boreham Wood v Sutton** (England - National League) — 🔒 Boreham Wood to score · 91% · bet at 1.14+  
-  📝 Open the 'Boreham Wood total goals' (team goals) market and choose 'Over 0.5' (some bookmakers call it 'Boreham Wood to score: Yes'). You WIN if Boreham Wood scores at least 1 goal - the final result does not matter. You LOSE only if Boreham Wood scores 0. Only place it if your bookmaker's odds for this choice are 1.14 or higher.
-- 21:00 · **Bayern München v Slavia Praha** (UEFA Champions League) — ⭐⭐⭐ Over 1.5 goals · 90% · bet at 1.15+  
-  📝 Open the 'Total goals' (Over/Under) market and choose 'Over 1.5'. You WIN if the match has 2 or more goals in total (both teams added together). You LOSE if it has 0 or 1 goal. Only place it if your bookmaker's odds for this choice are 1.15 or higher.
-- 20:45 · **Wrexham v Charlton** (England - Championship) — ⭐⭐⭐ Under 4.5 goals · 89% · bet at 1.15+  
-  📝 Open the 'Total goals' (Over/Under) market and choose 'Under 4.5'. You WIN if the match has 0, 1, 2, 3 or 4 goals in total (both teams added together). You LOSE if it has 5 or more goals. Only place it if your bookmaker's odds for this choice are 1.15 or higher.
-- 20:45 · **Southend v Boston Utd** (England - National League) — ⭐⭐⭐ Southend to score · 89% · bet at 1.16+  
-  📝 Open the 'Southend total goals' (team goals) market and choose 'Over 0.5' (some bookmakers call it 'Southend to score: Yes'). You WIN if Southend scores at least 1 goal - the final result does not matter. You LOSE only if Southend scores 0. Only place it if your bookmaker's odds for this choice are 1.16 or higher.
-- 21:00 · **Barcelona v Man City** (UEFA Champions League) — ⭐⭐⭐ Barcelona to score · 88% · bet at 1.17+  
-  📝 Open the 'Barcelona total goals' (team goals) market and choose 'Over 0.5' (some bookmakers call it 'Barcelona to score: Yes'). You WIN if Barcelona scores at least 1 goal - the final result does not matter. You LOSE only if Barcelona scores 0. Only place it if your bookmaker's odds for this choice are 1.17 or higher.
 
 **Wednesday 09 December**
 - 21:00 · **Granada v Tenerife** (Spain - Segunda Division) — 🔒 Under 4.5 goals · 92% · bet at 1.12+  
@@ -798,38 +738,13 @@ No bets this week - the prices are fair. That is normal.
 - 20:45 · **Juventus v Monza** (Italy - Serie A) — ⭐⭐⭐ Juventus to score · 89% · bet at 1.16+  
   📝 Open the 'Juventus total goals' (team goals) market and choose 'Over 0.5' (some bookmakers call it 'Juventus to score: Yes'). You WIN if Juventus scores at least 1 goal - the final result does not matter. You LOSE only if Juventus scores 0. Only place it if your bookmaker's odds for this choice are 1.16 or higher.
 
+**Tuesday 15 December**
+- 20:45 · **Colchester v Port Vale** (England - League Two) — 🔒 Under 4.5 goals · 91% · bet at 1.13+  
+  📝 Open the 'Total goals' (Over/Under) market and choose 'Under 4.5'. You WIN if the match has 0, 1, 2, 3 or 4 goals in total (both teams added together). You LOSE if it has 5 or more goals. Only place it if your bookmaker's odds for this choice are 1.13 or higher.
+- 20:45 · **Peterboro v Notts County** (England - League One) — 🔒 Under 4.5 goals · 91% · bet at 1.14+  
+  📝 Open the 'Total goals' (Over/Under) market and choose 'Under 4.5'. You WIN if the match has 0, 1, 2, 3 or 4 goals in total (both teams added together). You LOSE if it has 5 or more goals. Only place it if your bookmaker's odds for this choice are 1.14 or higher.
+
 ## 📅 Every match, day by day
-
-### Tuesday 08 December (26 matches)
-
-| Time | Competition | Match | Advice | Stake | 🎯 Best pick | Predicted | H / D / A % | Over 0.5 / 1.5 / 2.5 / 3.5 / 4.5 / 5.5 / 6.5 % | Under 0.5 / 1.5 / 2.5 / 3.5 / 4.5 / 5.5 / 6.5 % |
-|---|---|---|---|---|---|---|---|---|---|
-| 18:45 | UEFA Champions League | Villarreal v Sabah | Bookmakers: Villarreal 1.18 · draw 8.05 · Sabah 13.35. Model: back Villarreal only at 1.50+ | - | 🔒 Villarreal to score · 91% · bet at 1.13+ | 2-1 | 68 / 16 / 16 | 98 / 88 / 72 / 51 / 32 / 17 / 8 | 2 / 12 / 28 / 49 / 68 / 83 / 92 |
-| 18:45 | UEFA Champions League | Viking v Feyenoord | Bookmakers: Viking 2.15 · draw 4.00 · Feyenoord 3.05. Model: back Viking only at 2.07+ | - | ⭐ Over 1.5 goals · 85% · bet at 1.22+ | 2-1 | 50 / 20 / 30 | 98 / 87 / 70 / 49 / 30 / 16 / 7 | 2 / 13 / 30 / 51 / 70 / 84 / 93 |
-| 19:30 | Italy - Serie B | Sampdoria v Modena | NO BET (model not profitable in this league) | - | 🔒 Under 4.5 goals · 91% · bet at 1.13+ | 0-1 | 30 / 32 / 39 | 88 / 66 / 38 / 18 / 7 / 3 / 1 | 12 / 34 / 62 / 82 / 93 / 97 / 99 |
-| 20:00 | England - National League | Boreham Wood v Sutton | NO BET (model not profitable in this league) | - | 🔒 Boreham Wood to score · 91% · bet at 1.14+ | 2-0 | 70 / 17 / 13 | 96 / 84 / 63 / 41 / 23 / 11 / 5 | 4 / 16 / 37 / 59 / 77 / 89 / 95 |
-| 20:45 | England - Championship | Blackburn v Norwich | **WATCH Under 2.5 @ 2.20 (Bet365, edge +16.9%) - paper only** | - | ⭐⭐ Under 4.5 goals · 85% · bet at 1.21+ | 0-1 | 34 / 28 / 38 | 92 / 73 / 47 / 25 / 12 / 5 / 2 | 8 / 27 / 53 / 75 / 88 / 95 / 98 |
-| 20:45 | England - Championship | West Brom v Cardiff | **WATCH Under 2.5 @ 2.63 (Bet365, edge +7.2%) - paper only** | - | ⭐⭐ West Brom to score · 87% · bet at 1.18+ | 2-1 | 57 / 22 / 20 | 95 / 81 / 59 / 37 / 20 / 9 / 4 | 5 / 19 / 41 / 63 / 80 / 91 / 96 |
-| 20:45 | England - Championship | QPR v Wolves | NO BET (price is fair) | - | ⭐⭐ Under 4.5 goals · 86% · bet at 1.19+ | 0-1 | 28 / 27 / 45 | 92 / 74 / 49 / 27 / 13 / 5 / 2 | 8 / 26 / 51 / 73 / 87 / 95 / 98 |
-| 20:45 | England - Championship | Wrexham v Charlton | **WATCH Away Win @ 4.75 (Bet365, edge +13.4%) - paper only** | - | ⭐⭐⭐ Under 4.5 goals · 89% · bet at 1.15+ | 1-0 | 49 / 27 / 24 | 90 / 70 / 43 / 22 / 10 / 4 / 1 | 10 / 30 / 57 / 78 / 90 / 96 / 99 |
-| 20:45 | England - Championship | Millwall v Sheffield United | **WATCH Home Win @ 2.50 (Bet365, edge +4.5%) - paper only** | - | ⭐⭐ Under 4.5 goals · 87% · bet at 1.18+ | 1-0 | 42 / 27 / 31 | 92 / 73 / 48 / 26 / 12 / 5 / 2 | 8 / 27 / 52 / 74 / 88 / 95 / 98 |
-| 20:45 | England - Championship | Swansea v Bolton | **WATCH Over 2.5 @ 1.67 (Bet365, edge +8.1%) - paper only** | - | ⭐⭐ Swansea to score · 86% · bet at 1.20+ | 2-1 | 51 / 23 / 26 | 96 / 85 / 65 / 43 / 24 / 12 / 5 | 4 / 15 / 35 / 57 / 76 / 88 / 95 |
-| 20:45 | England - National League | Hartlepool v Forest Green | NO BET (model not profitable in this league) | - | ⭐ Under 4.5 goals · 84% · bet at 1.23+ | 0-1 | 31 / 26 / 43 | 93 / 74 / 50 / 28 / 13 / 5 / 2 | 7 / 26 / 50 / 72 / 87 / 95 / 98 |
-| 20:45 | England - National League | Solihull v Worthing | NO BET (model not profitable in this league) | - | ⭐⭐ Over 1.5 goals · 86% · bet at 1.20+ | 1-2 | 34 / 21 / 44 | 97 / 88 / 71 / 50 / 31 / 16 / 8 | 3 / 12 / 29 / 50 / 69 / 84 / 92 |
-| 20:45 | England - National League | Southend v Boston Utd | NO BET (model not profitable in this league) | - | ⭐⭐⭐ Southend to score · 89% · bet at 1.16+ | 2-0 | 63 / 20 / 17 | 95 / 81 / 59 / 37 / 20 / 9 / 4 | 5 / 19 / 41 / 63 / 80 / 91 / 96 |
-| 20:45 | England - National League | Harrogate v Woking | NO BET (model not profitable in this league) | - | ⭐⭐ Harrogate to score · 87% · bet at 1.18+ | 2-1 | 60 / 21 / 19 | 96 / 82 / 61 / 39 / 21 / 10 / 4 | 4 / 18 / 39 / 61 / 79 / 90 / 96 |
-| 20:45 | England - National League | Eastleigh v Hornchurch | NO BET (model not profitable in this league) | - | ⭐⭐ Under 4.5 goals · 85% · bet at 1.21+ | 1-0 | 47 / 25 / 28 | 94 / 76 / 52 / 30 / 14 / 6 / 2 | 6 / 24 / 48 / 70 / 86 / 94 / 98 |
-| 20:45 | England - National League | Aldershot v Altrincham | NO BET (model not profitable in this league) | - | ⭐ Under 4.5 goals · 81% · bet at 1.28+ | 2-1 | 40 / 24 / 35 | 95 / 80 / 58 / 35 / 18 / 8 / 3 | 5 / 20 / 42 / 65 / 82 / 92 / 97 |
-| 20:45 | England - National League | Kidderminster v Carlisle | NO BET (model not profitable in this league) | - | ⭐⭐ Under 4.5 goals · 87% · bet at 1.18+ | 0-1 | 29 / 27 / 44 | 91 / 69 / 43 / 22 / 9 / 3 / 1 | 9 / 31 / 57 / 78 / 91 / 97 / 99 |
-| 21:00 | England - Championship | West Ham v Middlesbrough | **WATCH Over 2.5 @ 1.73 (Bet365, edge +7.0%) - paper only** | - | ⭐ West Ham to score · 81% · bet at 1.27+ | 2-1 | 46 / 24 / 30 | 96 / 83 / 62 / 40 / 22 / 10 / 4 | 4 / 17 / 38 / 60 / 78 / 90 / 96 |
-| 21:00 | England - Championship | Birmingham v Watford | **WATCH Under 2.5 @ 2.20 (Bet365, edge +6.3%) - paper only** | - | ⭐⭐ Birmingham to score · 86% · bet at 1.20+ | 1-0 | 58 / 24 / 19 | 93 / 76 / 52 / 30 / 14 / 6 / 2 | 7 / 24 / 48 / 70 / 86 / 94 / 98 |
-| 21:00 | UEFA Champions League | Aston Villa v Paris | Bookmakers: Aston Villa 3.60 · draw 3.95 · Paris 1.97. Model: back Paris only at 2.42+ | - | ⭐ Paris to score · 81% · bet at 1.28+ | 1-2 | 35 / 22 / 43 | 96 / 80 / 59 / 37 / 20 / 9 / 4 | 4 / 20 / 41 / 63 / 80 / 91 / 96 |
-| 21:00 | UEFA Champions League | Man Utd v Leipzig | Bookmakers: Man Utd 2.05 · draw 4.20 · Leipzig 3.20. Model: back Man Utd only at 1.50+ | - | ⭐⭐ Man Utd to score · 88% · bet at 1.18+ | 2-1 | 68 / 16 / 16 | 98 / 88 / 72 / 51 / 32 / 17 / 8 | 2 / 12 / 28 / 49 / 68 / 83 / 92 |
-| 21:00 | UEFA Champions League | Napoli v Club Brugge | Bookmakers: Napoli 1.83 · draw 4.20 · Club Brugge 3.70. Model: back Napoli only at 2.52+ | - | ⭐ Over 1.5 goals · 85% · bet at 1.22+ | 2-1 | 41 / 21 / 39 | 98 / 86 / 69 / 48 / 29 / 15 / 7 | 2 / 14 / 31 / 52 / 71 / 85 / 93 |
-| 21:00 | UEFA Champions League | Roma v Sporting CP | Bookmakers: Roma 1.54 · draw 4.60 · Sporting CP 5.50. Model: back Roma only at 2.29+ | - | ⭐ Roma to score · 83% · bet at 1.25+ | 1-0 | 45 / 22 / 32 | 96 / 78 / 56 / 34 / 18 / 8 / 3 | 4 / 22 / 44 / 66 / 82 / 92 / 97 |
-| 21:00 | UEFA Champions League | Bayern München v Slavia Praha | Bookmakers: Bayern München 1.18 · draw 8.20 · Slavia Praha 13.25. Model: back Bayern München only at 1.09+ | - | ⭐⭐⭐ Over 1.5 goals · 90% · bet at 1.15+ | 4-0 | 94 / 4 / 2 | 99 / 95 / 85 / 69 / 50 / 33 / 19 | 1 / 5 / 15 / 31 / 50 / 67 / 81 |
-| 21:00 | UEFA Champions League | AEK Athens v Galatasaray | Bookmakers: AEK Athens 2.48 · draw 3.48 · Galatasaray 2.85. Model: back Galatasaray only at 2.53+ | - | ⭐ Over 1.5 goals · 79% · bet at 1.31+ | 1-2 | 38 / 21 / 41 | 97 / 84 / 65 / 43 / 25 / 12 / 5 | 3 / 16 / 35 / 57 / 75 / 88 / 95 |
-| 21:00 | UEFA Champions League | Barcelona v Man City | Bookmakers: Barcelona 2.02 · draw 4.22 · Man City 3.20. Model: back Barcelona only at 1.61+ | - | ⭐⭐⭐ Barcelona to score · 88% · bet at 1.17+ | 2-1 | 64 / 16 / 20 | 99 / 94 / 83 / 66 / 48 / 30 / 17 | 1 / 6 / 17 / 34 / 52 / 70 / 83 |
 
 ### Wednesday 09 December (26 matches)
 
@@ -1043,6 +958,15 @@ No bets this week - the prices are fair. That is normal.
 | 21:00 | England - Premier League | Hull v Tottenham | Odds not out yet: back Hull only at 2.51+ (re-check when odds appear) | - | 🔒 Under 4.5 goals · 90% · bet at 1.14+ | 1-0 | 41 / 30 / 29 | 90 / 70 / 43 / 22 / 10 / 4 / 1 | 10 / 30 / 57 / 78 / 90 / 96 / 99 |
 | 21:00 | Spain - La Liga | Espanol v Celta | NO BET (model not profitable in this league) | - | 🔒 Under 4.5 goals · 91% · bet at 1.13+ | 1-0 | 36 / 29 / 35 | 90 / 68 / 42 / 21 / 9 / 3 / 1 | 10 / 32 / 58 / 79 / 91 / 97 / 99 |
 | 21:15 | Portugal - Primeira Liga | Benfica v Sp Braga | NO BET (model not profitable in this league) | - | ⭐⭐ Benfica to score · 85% · bet at 1.21+ | 1-0 | 58 / 21 / 21 | 95 / 79 / 57 / 34 / 18 / 8 / 3 | 5 / 21 / 43 / 66 / 82 / 92 / 97 |
+
+### Tuesday 15 December (4 matches)
+
+| Time | Competition | Match | Advice | Stake | 🎯 Best pick | Predicted | H / D / A % | Over 0.5 / 1.5 / 2.5 / 3.5 / 4.5 / 5.5 / 6.5 % | Under 0.5 / 1.5 / 2.5 / 3.5 / 4.5 / 5.5 / 6.5 % |
+|---|---|---|---|---|---|---|---|---|---|
+| 20:45 | England - League One | Peterboro v Notts County | NO BET (model not profitable in this league) | - | 🔒 Under 4.5 goals · 91% · bet at 1.14+ | 1-0 | 38 / 29 / 34 | 90 / 69 / 42 / 22 / 9 / 3 / 1 | 10 / 31 / 58 / 78 / 91 / 97 / 99 |
+| 20:45 | England - League One | Doncaster v Oxford | NO BET (model not profitable in this league) | - | ⭐ Under 4.5 goals · 83% · bet at 1.24+ | 1-2 | 29 / 25 / 46 | 94 / 79 / 55 / 33 / 17 / 7 / 3 | 6 / 21 / 45 / 67 / 83 / 93 / 97 |
+| 20:45 | England - League One | Barnsley v Milton Keynes Dons | NO BET (model not profitable in this league) | - | ⭐ Over 1.5 goals · 84% · bet at 1.22+ | 1-2 | 32 / 24 / 45 | 96 / 84 / 64 / 42 / 23 / 11 / 5 | 4 / 16 / 36 / 58 / 77 / 89 / 95 |
+| 20:45 | England - League Two | Colchester v Port Vale | NO BET (model not profitable in this league) | - | 🔒 Under 4.5 goals · 91% · bet at 1.13+ | 0-1 | 35 / 29 / 36 | 90 / 68 / 41 / 20 / 9 / 3 / 1 | 10 / 32 / 59 / 80 / 91 / 97 / 99 |
 
 ## ☑️ Before you place any bet
 1. Your bookmaker's odds must be **at least** the price shown (for 🏆 games: at least the 'back only at' price). Lower odds = skip the bet.
