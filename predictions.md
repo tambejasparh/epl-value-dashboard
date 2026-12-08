@@ -1,5 +1,5 @@
 # Football predictions — day by day
-_Updated Tue 08 Dec 2026 03:48 (Africa/Douala time). Bankroll for stakes: 100.00_
+_Updated Tue 08 Dec 2026 06:36 (Africa/Douala time). Bankroll for stakes: 100.00_
 
 ## 🟢 Safe goals picks — Under 4.5 / 5.5 / 6.5 85%+, Over 0.5 / 1.5 98%+, BTTS 96%+
 
@@ -612,10 +612,9 @@ Results: **42 of 45 bets won** (93%) · ✅ checked bets: **31 of 34 won** · 5 
 
 ### Saturday 05 December
 
-Results: **73 of 89 bets won** (82%) · ✅ checked bets: **45 of 54 won** · 5 still waiting
+Results: **73 of 89 bets won** (82%) · ✅ checked bets: **45 of 54 won** · 2 still waiting
 
 - ✅ 16:30 · **Nacional v Benfica** — Benfica total goals → Over 0.5 (92%) → ✅ WON 0-4
-- ✅ 06:00 · **Verdy v Kyoto** — Over/Under (total goals) → Under 4.5 (92%) → ⏳ playing / waiting for result
 - ✅ 16:00 · **Queens Park v Arbroath** — Over/Under (total goals) → Under 4.5 (92%) → ✅ WON 1-3
 - ✅ 18:00 · **Frosinone v Inter** — Over/Under (total goals) → Over 1.5 (92%) → ✅ WON 4-4
 - ✅ 16:00 · **Celtic v St Johnstone** — Double Chance → 1X (Celtic or draw) (91%) → ✅ WON 5-1
@@ -644,7 +643,6 @@ Results: **73 of 89 bets won** (82%) · ✅ checked bets: **45 of 54 won** · 5 
 - ✅ 16:00 · **Ross County v East Fife** — Over/Under (total goals) → Over 1.5 (88%) → ✅ WON 2-0
 - ✅ 21:30 · **Sp Braga v Arouca** — Over/Under (total goals) → Under 4.5 (88%) → ❌ LOST 3-2
 - ✅ 16:00 · **Worthing v Boston Utd** — Worthing total goals → Over 0.5 (88%) → ✅ WON 2-0
-- ⚠️ 06:00 · **Urawa Reds v Nagoya Grampus** — Over/Under (total goals) → Under 4.5 (88%) → ⏳ playing / waiting for result
 - ✅ 20:45 · **Strasbourg v Lorient** — Over/Under (total goals) → Under 4.5 (88%) → ✅ WON 0-2
 - ✅ 20:45 · **Napoli v Lecce** — Double Chance → 1X (Napoli or draw) (88%) → ❌ LOST 0-1
 - ✅ 13:30 · **Watford v Millwall** — Over/Under (total goals) → Under 4.5 (87%) → ✅ WON 1-2
@@ -681,7 +679,6 @@ Results: **73 of 89 bets won** (82%) · ✅ checked bets: **45 of 54 won** · 5 
 - ⚠️ 16:15 · **Vallecano v Levante** — Over/Under (total goals) → Under 4.5 (84%) → ✅ WON 2-1
 - ⚠️ 16:00 · **Bournemouth v Hull** — Bournemouth total goals → Over 0.5 (84%) → ❌ LOST 0-2
 - ⚠️ 16:00 · **Dundee v Falkirk** — Over/Under (total goals) → Under 4.5 (84%) → ✅ WON 1-0
-- ⚠️ 05:00 · **Chiba v Kashima Antlers** — Kashima Antlers total goals → Over 0.5 (84%) → ⏳ playing / waiting for result
 - ⚠️ 18:30 · **St Mirren v Hearts** — Hearts total goals → Over 0.5 (84%) → ✅ WON 0-5
 - ⚠️ 16:00 · **Wolves v Southampton** — Over/Under (total goals) → Under 4.5 (84%) → ❌ LOST 4-1
 - ⚠️ 16:00 · **Aldershot v Forest Green** — Forest Green total goals → Over 0.5 (84%) → ✅ WON 2-5
