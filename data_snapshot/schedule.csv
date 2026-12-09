@@ -239,14 +239,6 @@ E0,Ipswich,Everton,2027-05-30 15:00:00+00:00
 E0,Liverpool,Bournemouth,2027-05-30 15:00:00+00:00
 E0,Man Utd,Fulham,2027-05-30 15:00:00+00:00
 E0,Sunderland,Man City,2027-05-30 15:00:00+00:00
-E1,Blackburn Rovers,Norwich City,2026-12-08 19:45:00+00:00
-E1,Millwall,Sheffield United,2026-12-08 19:45:00+00:00
-E1,Queens Park Rangers,Wolverhampton Wanderers,2026-12-08 19:45:00+00:00
-E1,Swansea City,Bolton Wanderers,2026-12-08 19:45:00+00:00
-E1,West Bromwich Albion,Cardiff City,2026-12-08 19:45:00+00:00
-E1,Wrexham,Charlton Athletic,2026-12-08 19:45:00+00:00
-E1,Birmingham City,Watford,2026-12-08 20:00:00+00:00
-E1,West Ham United,Middlesbrough,2026-12-08 20:00:00+00:00
 E1,Derby County,Bristol City,2026-12-09 19:45:00+00:00
 E1,Lincoln City,Stoke City,2026-12-09 19:45:00+00:00
 E1,Preston North End,Portsmouth,2026-12-09 19:45:00+00:00
@@ -1773,141 +1765,141 @@ D1,Hamburger SV,Borussia Dortmund,2027-01-23 17:30:00+00:00
 D1,Eintracht Frankfurt,1. FC Union Berlin,2027-01-24 14:30:00+00:00
 D1,Bayer 04 Leverkusen,SV Elversberg,2027-01-24 16:30:00+00:00
 D1,TSG Hoffenheim,1. FC Köln,2027-01-24 18:30:00+00:00
-D1,SV Elversberg,Borussia Mönchengladbach,2027-01-29 00:00:00+00:00
-D1,1. FC Köln,VfB Stuttgart,2027-01-29 00:00:00+00:00
-D1,1. FC Union Berlin,Bayer 04 Leverkusen,2027-01-29 00:00:00+00:00
-D1,1. FSV Mainz 05,Hamburger SV,2027-01-29 00:00:00+00:00
-D1,FC Augsburg,Eintracht Frankfurt,2027-01-29 00:00:00+00:00
-D1,Sport-Club Freiburg,SC Paderborn 07,2027-01-29 00:00:00+00:00
-D1,RB Leipzig,SV Werder Bremen,2027-01-29 00:00:00+00:00
-D1,Borussia Dortmund,TSG Hoffenheim,2027-01-29 00:00:00+00:00
-D1,FC Bayern München,FC Schalke 04,2027-01-29 00:00:00+00:00
-D1,SC Paderborn 07,Borussia Dortmund,2027-02-05 00:00:00+00:00
-D1,FC Schalke 04,1. FC Union Berlin,2027-02-05 00:00:00+00:00
-D1,SV Werder Bremen,1. FC Köln,2027-02-05 00:00:00+00:00
-D1,Hamburger SV,RB Leipzig,2027-02-05 00:00:00+00:00
-D1,Borussia Mönchengladbach,Sport-Club Freiburg,2027-02-05 00:00:00+00:00
-D1,Eintracht Frankfurt,1. FSV Mainz 05,2027-02-05 00:00:00+00:00
-D1,Bayer 04 Leverkusen,FC Augsburg,2027-02-05 00:00:00+00:00
-D1,VfB Stuttgart,TSG Hoffenheim,2027-02-05 00:00:00+00:00
-D1,FC Bayern München,SV Elversberg,2027-02-05 00:00:00+00:00
-D1,SV Elversberg,FC Schalke 04,2027-02-12 00:00:00+00:00
-D1,1. FC Köln,Hamburger SV,2027-02-12 00:00:00+00:00
-D1,1. FC Union Berlin,FC Bayern München,2027-02-12 00:00:00+00:00
-D1,1. FSV Mainz 05,Borussia Mönchengladbach,2027-02-12 00:00:00+00:00
-D1,FC Augsburg,SV Werder Bremen,2027-02-12 00:00:00+00:00
-D1,Sport-Club Freiburg,Eintracht Frankfurt,2027-02-12 00:00:00+00:00
-D1,TSG Hoffenheim,SC Paderborn 07,2027-02-12 00:00:00+00:00
-D1,RB Leipzig,Bayer 04 Leverkusen,2027-02-12 00:00:00+00:00
-D1,Borussia Dortmund,VfB Stuttgart,2027-02-12 00:00:00+00:00
-D1,SV Elversberg,1. FC Union Berlin,2027-02-19 00:00:00+00:00
-D1,FC Schalke 04,Sport-Club Freiburg,2027-02-19 00:00:00+00:00
-D1,SV Werder Bremen,Borussia Dortmund,2027-02-19 00:00:00+00:00
-D1,Hamburger SV,TSG Hoffenheim,2027-02-19 00:00:00+00:00
-D1,Borussia Mönchengladbach,1. FC Köln,2027-02-19 00:00:00+00:00
-D1,Eintracht Frankfurt,RB Leipzig,2027-02-19 00:00:00+00:00
-D1,Bayer 04 Leverkusen,1. FSV Mainz 05,2027-02-19 00:00:00+00:00
-D1,VfB Stuttgart,SC Paderborn 07,2027-02-19 00:00:00+00:00
-D1,FC Bayern München,FC Augsburg,2027-02-19 00:00:00+00:00
-D1,SC Paderborn 07,SV Werder Bremen,2027-02-26 00:00:00+00:00
-D1,1. FC Köln,Eintracht Frankfurt,2027-02-26 00:00:00+00:00
-D1,1. FSV Mainz 05,FC Schalke 04,2027-02-26 00:00:00+00:00
-D1,FC Augsburg,SV Elversberg,2027-02-26 00:00:00+00:00
-D1,Sport-Club Freiburg,Bayer 04 Leverkusen,2027-02-26 00:00:00+00:00
-D1,TSG Hoffenheim,Borussia Mönchengladbach,2027-02-26 00:00:00+00:00
-D1,VfB Stuttgart,Hamburger SV,2027-02-26 00:00:00+00:00
-D1,RB Leipzig,FC Bayern München,2027-02-26 00:00:00+00:00
-D1,Borussia Dortmund,1. FC Union Berlin,2027-02-26 00:00:00+00:00
-D1,SV Elversberg,RB Leipzig,2027-03-02 00:00:00+00:00
-D1,FC Schalke 04,1. FC Köln,2027-03-02 00:00:00+00:00
-D1,SV Werder Bremen,1. FSV Mainz 05,2027-03-02 00:00:00+00:00
-D1,Hamburger SV,SC Paderborn 07,2027-03-02 00:00:00+00:00
-D1,Borussia Mönchengladbach,VfB Stuttgart,2027-03-02 00:00:00+00:00
-D1,1. FC Union Berlin,FC Augsburg,2027-03-02 00:00:00+00:00
-D1,Eintracht Frankfurt,Borussia Dortmund,2027-03-02 00:00:00+00:00
-D1,Bayer 04 Leverkusen,TSG Hoffenheim,2027-03-02 00:00:00+00:00
-D1,FC Bayern München,Sport-Club Freiburg,2027-03-02 00:00:00+00:00
-D1,SC Paderborn 07,Borussia Mönchengladbach,2027-03-05 00:00:00+00:00
-D1,1. FC Köln,1. FC Union Berlin,2027-03-05 00:00:00+00:00
-D1,Hamburger SV,Eintracht Frankfurt,2027-03-05 00:00:00+00:00
-D1,1. FSV Mainz 05,SV Elversberg,2027-03-05 00:00:00+00:00
-D1,Sport-Club Freiburg,FC Augsburg,2027-03-05 00:00:00+00:00
-D1,TSG Hoffenheim,SV Werder Bremen,2027-03-05 00:00:00+00:00
-D1,VfB Stuttgart,Bayer 04 Leverkusen,2027-03-05 00:00:00+00:00
-D1,RB Leipzig,FC Schalke 04,2027-03-05 00:00:00+00:00
-D1,Borussia Dortmund,FC Bayern München,2027-03-05 00:00:00+00:00
-D1,SV Elversberg,Borussia Dortmund,2027-03-12 00:00:00+00:00
-D1,FC Schalke 04,TSG Hoffenheim,2027-03-12 00:00:00+00:00
-D1,SV Werder Bremen,VfB Stuttgart,2027-03-12 00:00:00+00:00
-D1,Borussia Mönchengladbach,Hamburger SV,2027-03-12 00:00:00+00:00
-D1,1. FC Union Berlin,Sport-Club Freiburg,2027-03-12 00:00:00+00:00
-D1,FC Augsburg,RB Leipzig,2027-03-12 00:00:00+00:00
-D1,Eintracht Frankfurt,SC Paderborn 07,2027-03-12 00:00:00+00:00
-D1,Bayer 04 Leverkusen,1. FC Köln,2027-03-12 00:00:00+00:00
-D1,FC Bayern München,1. FSV Mainz 05,2027-03-12 00:00:00+00:00
-D1,SC Paderborn 07,Bayer 04 Leverkusen,2027-03-19 00:00:00+00:00
-D1,1. FC Köln,FC Bayern München,2027-03-19 00:00:00+00:00
-D1,Hamburger SV,SV Werder Bremen,2027-03-19 00:00:00+00:00
-D1,1. FSV Mainz 05,FC Augsburg,2027-03-19 00:00:00+00:00
-D1,Sport-Club Freiburg,SV Elversberg,2027-03-19 00:00:00+00:00
-D1,TSG Hoffenheim,Eintracht Frankfurt,2027-03-19 00:00:00+00:00
-D1,VfB Stuttgart,FC Schalke 04,2027-03-19 00:00:00+00:00
-D1,RB Leipzig,1. FC Union Berlin,2027-03-19 00:00:00+00:00
-D1,Borussia Dortmund,Borussia Mönchengladbach,2027-03-19 00:00:00+00:00
-D1,SV Elversberg,1. FC Köln,2027-04-02 00:00:00+00:00
-D1,FC Schalke 04,SC Paderborn 07,2027-04-02 00:00:00+00:00
-D1,Borussia Mönchengladbach,SV Werder Bremen,2027-04-02 00:00:00+00:00
-D1,1. FC Union Berlin,1. FSV Mainz 05,2027-04-02 00:00:00+00:00
-D1,FC Augsburg,TSG Hoffenheim,2027-04-02 00:00:00+00:00
-D1,Eintracht Frankfurt,VfB Stuttgart,2027-04-02 00:00:00+00:00
-D1,Bayer 04 Leverkusen,Borussia Dortmund,2027-04-02 00:00:00+00:00
-D1,RB Leipzig,Sport-Club Freiburg,2027-04-02 00:00:00+00:00
-D1,FC Bayern München,Hamburger SV,2027-04-02 00:00:00+00:00
-D1,SC Paderborn 07,FC Bayern München,2027-04-09 00:00:00+00:00
-D1,SV Werder Bremen,Eintracht Frankfurt,2027-04-09 00:00:00+00:00
-D1,1. FC Köln,FC Augsburg,2027-04-09 00:00:00+00:00
-D1,Hamburger SV,1. FC Union Berlin,2027-04-09 00:00:00+00:00
-D1,Borussia Mönchengladbach,Bayer 04 Leverkusen,2027-04-09 00:00:00+00:00
-D1,1. FSV Mainz 05,RB Leipzig,2027-04-09 00:00:00+00:00
-D1,TSG Hoffenheim,Sport-Club Freiburg,2027-04-09 00:00:00+00:00
-D1,VfB Stuttgart,SV Elversberg,2027-04-09 00:00:00+00:00
-D1,Borussia Dortmund,FC Schalke 04,2027-04-09 00:00:00+00:00
-D1,SV Elversberg,SC Paderborn 07,2027-04-16 00:00:00+00:00
-D1,FC Schalke 04,Hamburger SV,2027-04-16 00:00:00+00:00
-D1,1. FC Union Berlin,VfB Stuttgart,2027-04-16 00:00:00+00:00
-D1,FC Augsburg,Borussia Dortmund,2027-04-16 00:00:00+00:00
-D1,Eintracht Frankfurt,Borussia Mönchengladbach,2027-04-16 00:00:00+00:00
-D1,Sport-Club Freiburg,1. FSV Mainz 05,2027-04-16 00:00:00+00:00
-D1,Bayer 04 Leverkusen,SV Werder Bremen,2027-04-16 00:00:00+00:00
-D1,RB Leipzig,1. FC Köln,2027-04-16 00:00:00+00:00
-D1,FC Bayern München,TSG Hoffenheim,2027-04-16 00:00:00+00:00
-D1,SC Paderborn 07,FC Augsburg,2027-04-23 00:00:00+00:00
-D1,SV Werder Bremen,FC Bayern München,2027-04-23 00:00:00+00:00
-D1,1. FC Köln,1. FSV Mainz 05,2027-04-23 00:00:00+00:00
-D1,Hamburger SV,SV Elversberg,2027-04-23 00:00:00+00:00
-D1,Borussia Mönchengladbach,FC Schalke 04,2027-04-23 00:00:00+00:00
-D1,Eintracht Frankfurt,Bayer 04 Leverkusen,2027-04-23 00:00:00+00:00
-D1,TSG Hoffenheim,1. FC Union Berlin,2027-04-23 00:00:00+00:00
-D1,VfB Stuttgart,Sport-Club Freiburg,2027-04-23 00:00:00+00:00
-D1,Borussia Dortmund,RB Leipzig,2027-04-23 00:00:00+00:00
-D1,SV Elversberg,TSG Hoffenheim,2027-05-07 00:00:00+00:00
-D1,FC Schalke 04,Eintracht Frankfurt,2027-05-07 00:00:00+00:00
-D1,1. FC Union Berlin,SV Werder Bremen,2027-05-07 00:00:00+00:00
-D1,1. FSV Mainz 05,Borussia Dortmund,2027-05-07 00:00:00+00:00
-D1,FC Augsburg,VfB Stuttgart,2027-05-07 00:00:00+00:00
-D1,Sport-Club Freiburg,1. FC Köln,2027-05-07 00:00:00+00:00
-D1,Bayer 04 Leverkusen,Hamburger SV,2027-05-07 00:00:00+00:00
-D1,RB Leipzig,SC Paderborn 07,2027-05-07 00:00:00+00:00
-D1,FC Bayern München,Borussia Mönchengladbach,2027-05-07 00:00:00+00:00
-D1,SC Paderborn 07,1. FC Union Berlin,2027-05-14 00:00:00+00:00
-D1,SV Werder Bremen,FC Schalke 04,2027-05-14 00:00:00+00:00
-D1,Hamburger SV,Sport-Club Freiburg,2027-05-14 00:00:00+00:00
-D1,Borussia Mönchengladbach,FC Augsburg,2027-05-14 00:00:00+00:00
-D1,Eintracht Frankfurt,SV Elversberg,2027-05-14 00:00:00+00:00
-D1,Bayer 04 Leverkusen,FC Bayern München,2027-05-14 00:00:00+00:00
-D1,TSG Hoffenheim,1. FSV Mainz 05,2027-05-14 00:00:00+00:00
-D1,VfB Stuttgart,RB Leipzig,2027-05-14 00:00:00+00:00
-D1,Borussia Dortmund,1. FC Köln,2027-05-14 00:00:00+00:00
+D1,SV Elversberg,Borussia Mönchengladbach,2027-01-30 14:30:00+00:00
+D1,1. FC Köln,VfB Stuttgart,2027-01-30 14:30:00+00:00
+D1,1. FC Union Berlin,Bayer 04 Leverkusen,2027-01-30 14:30:00+00:00
+D1,1. FSV Mainz 05,Hamburger SV,2027-01-30 14:30:00+00:00
+D1,FC Augsburg,Eintracht Frankfurt,2027-01-30 14:30:00+00:00
+D1,Sport-Club Freiburg,SC Paderborn 07,2027-01-30 14:30:00+00:00
+D1,RB Leipzig,SV Werder Bremen,2027-01-30 14:30:00+00:00
+D1,Borussia Dortmund,TSG Hoffenheim,2027-01-30 14:30:00+00:00
+D1,FC Bayern München,FC Schalke 04,2027-01-30 14:30:00+00:00
+D1,SC Paderborn 07,Borussia Dortmund,2027-02-06 14:30:00+00:00
+D1,FC Schalke 04,1. FC Union Berlin,2027-02-06 14:30:00+00:00
+D1,SV Werder Bremen,1. FC Köln,2027-02-06 14:30:00+00:00
+D1,Hamburger SV,RB Leipzig,2027-02-06 14:30:00+00:00
+D1,Borussia Mönchengladbach,Sport-Club Freiburg,2027-02-06 14:30:00+00:00
+D1,Eintracht Frankfurt,1. FSV Mainz 05,2027-02-06 14:30:00+00:00
+D1,Bayer 04 Leverkusen,FC Augsburg,2027-02-06 14:30:00+00:00
+D1,VfB Stuttgart,TSG Hoffenheim,2027-02-06 14:30:00+00:00
+D1,FC Bayern München,SV Elversberg,2027-02-06 14:30:00+00:00
+D1,SV Elversberg,FC Schalke 04,2027-02-13 14:30:00+00:00
+D1,1. FC Köln,Hamburger SV,2027-02-13 14:30:00+00:00
+D1,1. FC Union Berlin,FC Bayern München,2027-02-13 14:30:00+00:00
+D1,1. FSV Mainz 05,Borussia Mönchengladbach,2027-02-13 14:30:00+00:00
+D1,FC Augsburg,SV Werder Bremen,2027-02-13 14:30:00+00:00
+D1,Sport-Club Freiburg,Eintracht Frankfurt,2027-02-13 14:30:00+00:00
+D1,TSG Hoffenheim,SC Paderborn 07,2027-02-13 14:30:00+00:00
+D1,RB Leipzig,Bayer 04 Leverkusen,2027-02-13 14:30:00+00:00
+D1,Borussia Dortmund,VfB Stuttgart,2027-02-13 14:30:00+00:00
+D1,SV Elversberg,1. FC Union Berlin,2027-02-20 14:30:00+00:00
+D1,FC Schalke 04,Sport-Club Freiburg,2027-02-20 14:30:00+00:00
+D1,SV Werder Bremen,Borussia Dortmund,2027-02-20 14:30:00+00:00
+D1,Hamburger SV,TSG Hoffenheim,2027-02-20 14:30:00+00:00
+D1,Borussia Mönchengladbach,1. FC Köln,2027-02-20 14:30:00+00:00
+D1,Eintracht Frankfurt,RB Leipzig,2027-02-20 14:30:00+00:00
+D1,Bayer 04 Leverkusen,1. FSV Mainz 05,2027-02-20 14:30:00+00:00
+D1,VfB Stuttgart,SC Paderborn 07,2027-02-20 14:30:00+00:00
+D1,FC Bayern München,FC Augsburg,2027-02-20 14:30:00+00:00
+D1,SC Paderborn 07,SV Werder Bremen,2027-02-27 14:30:00+00:00
+D1,1. FC Köln,Eintracht Frankfurt,2027-02-27 14:30:00+00:00
+D1,1. FSV Mainz 05,FC Schalke 04,2027-02-27 14:30:00+00:00
+D1,FC Augsburg,SV Elversberg,2027-02-27 14:30:00+00:00
+D1,Sport-Club Freiburg,Bayer 04 Leverkusen,2027-02-27 14:30:00+00:00
+D1,TSG Hoffenheim,Borussia Mönchengladbach,2027-02-27 14:30:00+00:00
+D1,VfB Stuttgart,Hamburger SV,2027-02-27 14:30:00+00:00
+D1,RB Leipzig,FC Bayern München,2027-02-27 14:30:00+00:00
+D1,Borussia Dortmund,1. FC Union Berlin,2027-02-27 14:30:00+00:00
+D1,SV Elversberg,RB Leipzig,2027-03-02 19:30:00+00:00
+D1,FC Schalke 04,1. FC Köln,2027-03-02 19:30:00+00:00
+D1,SV Werder Bremen,1. FSV Mainz 05,2027-03-02 19:30:00+00:00
+D1,Hamburger SV,SC Paderborn 07,2027-03-02 19:30:00+00:00
+D1,Borussia Mönchengladbach,VfB Stuttgart,2027-03-02 19:30:00+00:00
+D1,1. FC Union Berlin,FC Augsburg,2027-03-02 19:30:00+00:00
+D1,Eintracht Frankfurt,Borussia Dortmund,2027-03-02 19:30:00+00:00
+D1,Bayer 04 Leverkusen,TSG Hoffenheim,2027-03-02 19:30:00+00:00
+D1,FC Bayern München,Sport-Club Freiburg,2027-03-02 19:30:00+00:00
+D1,SC Paderborn 07,Borussia Mönchengladbach,2027-03-06 14:30:00+00:00
+D1,1. FC Köln,1. FC Union Berlin,2027-03-06 14:30:00+00:00
+D1,Hamburger SV,Eintracht Frankfurt,2027-03-06 14:30:00+00:00
+D1,1. FSV Mainz 05,SV Elversberg,2027-03-06 14:30:00+00:00
+D1,Sport-Club Freiburg,FC Augsburg,2027-03-06 14:30:00+00:00
+D1,TSG Hoffenheim,SV Werder Bremen,2027-03-06 14:30:00+00:00
+D1,VfB Stuttgart,Bayer 04 Leverkusen,2027-03-06 14:30:00+00:00
+D1,RB Leipzig,FC Schalke 04,2027-03-06 14:30:00+00:00
+D1,Borussia Dortmund,FC Bayern München,2027-03-06 14:30:00+00:00
+D1,FC Bayern München,1. FSV Mainz 05,2027-03-12 14:30:00+00:00
+D1,SV Elversberg,Borussia Dortmund,2027-03-13 14:30:00+00:00
+D1,FC Schalke 04,TSG Hoffenheim,2027-03-13 14:30:00+00:00
+D1,SV Werder Bremen,VfB Stuttgart,2027-03-13 14:30:00+00:00
+D1,Borussia Mönchengladbach,Hamburger SV,2027-03-13 14:30:00+00:00
+D1,1. FC Union Berlin,Sport-Club Freiburg,2027-03-13 14:30:00+00:00
+D1,FC Augsburg,RB Leipzig,2027-03-13 14:30:00+00:00
+D1,Eintracht Frankfurt,SC Paderborn 07,2027-03-13 14:30:00+00:00
+D1,Bayer 04 Leverkusen,1. FC Köln,2027-03-13 14:30:00+00:00
+D1,SC Paderborn 07,Bayer 04 Leverkusen,2027-03-20 14:30:00+00:00
+D1,1. FC Köln,FC Bayern München,2027-03-20 14:30:00+00:00
+D1,Hamburger SV,SV Werder Bremen,2027-03-20 14:30:00+00:00
+D1,1. FSV Mainz 05,FC Augsburg,2027-03-20 14:30:00+00:00
+D1,Sport-Club Freiburg,SV Elversberg,2027-03-20 14:30:00+00:00
+D1,TSG Hoffenheim,Eintracht Frankfurt,2027-03-20 14:30:00+00:00
+D1,VfB Stuttgart,FC Schalke 04,2027-03-20 14:30:00+00:00
+D1,RB Leipzig,1. FC Union Berlin,2027-03-20 14:30:00+00:00
+D1,Borussia Dortmund,Borussia Mönchengladbach,2027-03-20 14:30:00+00:00
+D1,SV Elversberg,1. FC Köln,2027-04-03 13:30:00+00:00
+D1,FC Schalke 04,SC Paderborn 07,2027-04-03 13:30:00+00:00
+D1,Borussia Mönchengladbach,SV Werder Bremen,2027-04-03 13:30:00+00:00
+D1,1. FC Union Berlin,1. FSV Mainz 05,2027-04-03 13:30:00+00:00
+D1,FC Augsburg,TSG Hoffenheim,2027-04-03 13:30:00+00:00
+D1,Eintracht Frankfurt,VfB Stuttgart,2027-04-03 13:30:00+00:00
+D1,Bayer 04 Leverkusen,Borussia Dortmund,2027-04-03 13:30:00+00:00
+D1,RB Leipzig,Sport-Club Freiburg,2027-04-03 13:30:00+00:00
+D1,FC Bayern München,Hamburger SV,2027-04-03 13:30:00+00:00
+D1,SC Paderborn 07,FC Bayern München,2027-04-10 13:30:00+00:00
+D1,SV Werder Bremen,Eintracht Frankfurt,2027-04-10 13:30:00+00:00
+D1,1. FC Köln,FC Augsburg,2027-04-10 13:30:00+00:00
+D1,Hamburger SV,1. FC Union Berlin,2027-04-10 13:30:00+00:00
+D1,Borussia Mönchengladbach,Bayer 04 Leverkusen,2027-04-10 13:30:00+00:00
+D1,1. FSV Mainz 05,RB Leipzig,2027-04-10 13:30:00+00:00
+D1,TSG Hoffenheim,Sport-Club Freiburg,2027-04-10 13:30:00+00:00
+D1,VfB Stuttgart,SV Elversberg,2027-04-10 13:30:00+00:00
+D1,Borussia Dortmund,FC Schalke 04,2027-04-10 13:30:00+00:00
+D1,SV Elversberg,SC Paderborn 07,2027-04-17 13:30:00+00:00
+D1,FC Schalke 04,Hamburger SV,2027-04-17 13:30:00+00:00
+D1,1. FC Union Berlin,VfB Stuttgart,2027-04-17 13:30:00+00:00
+D1,FC Augsburg,Borussia Dortmund,2027-04-17 13:30:00+00:00
+D1,Eintracht Frankfurt,Borussia Mönchengladbach,2027-04-17 13:30:00+00:00
+D1,Sport-Club Freiburg,1. FSV Mainz 05,2027-04-17 13:30:00+00:00
+D1,Bayer 04 Leverkusen,SV Werder Bremen,2027-04-17 13:30:00+00:00
+D1,RB Leipzig,1. FC Köln,2027-04-17 13:30:00+00:00
+D1,FC Bayern München,TSG Hoffenheim,2027-04-17 13:30:00+00:00
+D1,SC Paderborn 07,FC Augsburg,2027-04-24 13:30:00+00:00
+D1,SV Werder Bremen,FC Bayern München,2027-04-24 13:30:00+00:00
+D1,1. FC Köln,1. FSV Mainz 05,2027-04-24 13:30:00+00:00
+D1,Hamburger SV,SV Elversberg,2027-04-24 13:30:00+00:00
+D1,Borussia Mönchengladbach,FC Schalke 04,2027-04-24 13:30:00+00:00
+D1,Eintracht Frankfurt,Bayer 04 Leverkusen,2027-04-24 13:30:00+00:00
+D1,TSG Hoffenheim,1. FC Union Berlin,2027-04-24 13:30:00+00:00
+D1,VfB Stuttgart,Sport-Club Freiburg,2027-04-24 13:30:00+00:00
+D1,Borussia Dortmund,RB Leipzig,2027-04-24 13:30:00+00:00
+D1,SV Elversberg,TSG Hoffenheim,2027-05-08 13:30:00+00:00
+D1,FC Schalke 04,Eintracht Frankfurt,2027-05-08 13:30:00+00:00
+D1,1. FC Union Berlin,SV Werder Bremen,2027-05-08 13:30:00+00:00
+D1,1. FSV Mainz 05,Borussia Dortmund,2027-05-08 13:30:00+00:00
+D1,FC Augsburg,VfB Stuttgart,2027-05-08 13:30:00+00:00
+D1,Sport-Club Freiburg,1. FC Köln,2027-05-08 13:30:00+00:00
+D1,Bayer 04 Leverkusen,Hamburger SV,2027-05-08 13:30:00+00:00
+D1,RB Leipzig,SC Paderborn 07,2027-05-08 13:30:00+00:00
+D1,FC Bayern München,Borussia Mönchengladbach,2027-05-08 13:30:00+00:00
+D1,SC Paderborn 07,1. FC Union Berlin,2027-05-15 13:30:00+00:00
+D1,SV Werder Bremen,FC Schalke 04,2027-05-15 13:30:00+00:00
+D1,Hamburger SV,Sport-Club Freiburg,2027-05-15 13:30:00+00:00
+D1,Borussia Mönchengladbach,FC Augsburg,2027-05-15 13:30:00+00:00
+D1,Eintracht Frankfurt,SV Elversberg,2027-05-15 13:30:00+00:00
+D1,Bayer 04 Leverkusen,FC Bayern München,2027-05-15 13:30:00+00:00
+D1,TSG Hoffenheim,1. FSV Mainz 05,2027-05-15 13:30:00+00:00
+D1,VfB Stuttgart,RB Leipzig,2027-05-15 13:30:00+00:00
+D1,Borussia Dortmund,1. FC Köln,2027-05-15 13:30:00+00:00
 D1,SV Elversberg,SV Werder Bremen,2027-05-22 13:30:00+00:00
 D1,FC Schalke 04,Bayer 04 Leverkusen,2027-05-22 13:30:00+00:00
 D1,1. FC Köln,SC Paderborn 07,2027-05-22 13:30:00+00:00
