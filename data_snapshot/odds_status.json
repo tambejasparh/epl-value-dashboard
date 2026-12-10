@@ -1,5 +1,5 @@
 {
- "time": "2026-12-10 06:46 UTC",
+ "time": "2026-12-10 20:43 UTC",
  "key_present": true,
  "active": [
   "soccer_uefa_champs_league",
@@ -7,11 +7,6 @@
   "soccer_uefa_europa_league",
   "soccer_uefa_nations_league"
  ],
- "with_matches_soon": [
-  "soccer_uefa_europa_conference_league",
-  "soccer_uefa_europa_league"
- ],
- "credits_remaining": "476",
- "matches_with_odds": 36,
- "result": "saved odds for 36 matches"
+ "with_matches_soon": [],
+ "result": "no cup / national-team matches in the next 3 days"
 }

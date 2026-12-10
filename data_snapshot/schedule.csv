@@ -239,10 +239,6 @@ E0,Ipswich,Everton,2027-05-30 15:00:00+00:00
 E0,Liverpool,Bournemouth,2027-05-30 15:00:00+00:00
 E0,Man Utd,Fulham,2027-05-30 15:00:00+00:00
 E0,Sunderland,Man City,2027-05-30 15:00:00+00:00
-E1,Derby County,Bristol City,2026-12-09 19:45:00+00:00
-E1,Lincoln City,Stoke City,2026-12-09 19:45:00+00:00
-E1,Preston North End,Portsmouth,2026-12-09 19:45:00+00:00
-E1,Southampton,Burnley,2026-12-09 20:00:00+00:00
 E1,Bolton Wanderers,Wrexham,2026-12-11 20:00:00+00:00
 E1,Preston North End,Middlesbrough,2026-12-12 12:30:00+00:00
 E1,Queens Park Rangers,Watford,2026-12-12 12:30:00+00:00
@@ -1242,7 +1238,6 @@ E3,Salford City,Tranmere Rovers,2027-05-08 14:00:00+00:00
 E3,Shrewsbury Town,York City,2027-05-08 14:00:00+00:00
 E3,Swindon Town,Gillingham,2027-05-08 14:00:00+00:00
 E3,Walsall,Newport County,2027-05-08 14:00:00+00:00
-SP1,Rayo Vallecano,Athletic Club,2026-12-09 19:00:00+00:00
 SP1,Elche CF,Sevilla FC,2026-12-11 20:00:00+00:00
 SP1,Levante UD,Deportivo Alavés,2026-12-12 13:00:00+00:00
 SP1,Villarreal CF,Rayo Vallecano,2026-12-12 15:15:00+00:00
