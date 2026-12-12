@@ -1,120 +1,118 @@
 # Football predictions — day by day
-_Updated Sat 12 Dec 2026 03:00 (Africa/Douala time). Bankroll for stakes: 100.00_
+_Updated Sat 12 Dec 2026 07:23 (Africa/Douala time). Bankroll for stakes: 100.00_
 
 ## 🟢 Safe goals picks — Under 4.5 / 5.5 / 6.5 85%+, Over 0.5 / 1.5 98%+, BTTS 96%+
 
 _Safest first. 💚 = 1xBet pays at least the fair minimum._
 
-### Saturday 12 December (106 matches)
+### Saturday 12 December (104 matches)
 
 1. 14:00 · **Pau FC v St Etienne** (France - Ligue 2) — Over/Under → Under 5.5 · 94%
 2. 16:00 · **Fulham v Brentford** (England - Premier League) — Over/Under → Under 5.5 · 94%
-3. 06:00 · **Cerezo Osaka v Machida** (Japan - J1 League) — Over/Under → Under 5.5 · 94%
-4. 17:15 · **Cesena v Palermo** (Italy - Serie B) — Over/Under → Under 5.5 · 93%
-5. 15:00 · **Mantova v Benevento** (Italy - Serie B) — Over/Under → Under 5.5 · 93%
-6. 16:00 · **Liverpool v Leeds** (England - Premier League) — Over/Under → Under 5.5 · 93%
-7. 16:15 · **Cadiz v Sabadell** (Spain - Segunda Division) — Over/Under → Under 4.5 · 93%
-8. 13:30 · **QPR v Watford** (England - Championship) — Over/Under → Under 5.5 · 93%
-9. 16:00 · **Wolves v Millwall** (England - Championship) — Over/Under → Under 5.5 · 93%
-10. 20:45 · **Brest v Troyes** (France - Ligue 1) — Over/Under → Under 5.5 · 93%
-11. 16:00 · **Annan Athletic v Edinburgh City** (Scotland - League Two) — Over/Under → Under 5.5 · 93%
-12. 21:00 · **Zwolle v Excelsior** (Netherlands - Eredivisie) — Over/Under → Under 5.5 · 93%
-13. 16:00 · **Montrose v Airdrie Utd** (Scotland - League One) — Over/Under → Under 5.5 · 93%
-14. 16:00 · **Inverness C v Queens Park** (Scotland - Championship) — Over/Under → Under 5.5 · 93%
-15. 16:00 · **Mansfield v Wycombe** (England - League One) — Over/Under → Under 5.5 · 93%
-16. 16:00 · **Dumbarton v Kelty Hearts** (Scotland - League Two) — Over/Under → Under 5.5 · 93%
-17. 16:00 · **Rotherham v Walsall** (England - League Two) — Over/Under → Under 5.5 · 93%
-18. 08:00 · **Gamba Osaka v Verdy** (Japan - J1 League) — Over/Under → Under 4.5 · 93%
-19. 16:00 · **Luton v Wigan** (England - League One) — Over/Under → Under 5.5 · 93%
-20. 20:45 · **Angers v Strasbourg** (France - Ligue 1) — Over/Under → Under 5.5 · 93%
-21. 06:00 · **Shimizu S-Pulse v Vissel Kobe** (Japan - J1 League) — Over/Under → Under 4.5 · 92%
-22. 13:30 · **Tranmere v York** (England - League Two) — Over/Under → Under 5.5 · 92%
-23. 13:30 · **Chesterfield v Grimsby** (England - League Two) — Over/Under → Under 5.5 · 92%
-24. 20:00 · **Metz v Reims** (France - Ligue 2) — Over/Under → Under 5.5 · 92%
-25. 15:00 · **Pisa v Ascoli** (Italy - Serie B) — Over/Under → Under 5.5 · 92%
-26. 13:30 · **Preston v Middlesbrough** (England - Championship) — Over/Under → Under 5.5 · 92%
-27. 16:00 · **Doncaster v Bromley** (England - League One) — Over/Under → Under 5.5 · 92%
-28. 20:45 · **Beveren v Cercle Brugge** (Belgium - Pro League) — Over/Under → Under 5.5 · 92%
-29. 18:30 · **East Kilbride v East Fife** (Scotland - League One) — Over/Under → Under 5.5 · 92%
-30. 21:00 · **Las Palmas v Celta B** (Spain - Segunda Division) — Over/Under → Under 5.5 · 92%
-31. 13:00 · **Braunschweig v Karlsruhe** (Germany - 2. Bundesliga) — Over/Under → Under 5.5 · 92%
-32. 16:00 · **Milton Keynes Dons v Cambridge** (England - League One) — Over/Under → Under 5.5 · 92%
-33. 16:00 · **Ipswich v Newcastle** (England - Premier League) — Over/Under → Under 5.5 · 92%
-34. 13:30 · **Stoke v West Brom** (England - Championship) — Over/Under → Under 4.5 · 91%
-35. 20:45 · **Nice v Lens** (France - Ligue 1) — Over/Under → Under 5.5 · 91%
-36. 16:15 · **Villarreal v Vallecano** (Spain - La Liga) — Over/Under → Under 5.5 · 91%
-37. 16:00 · **Kilmarnock v Dundee** (Scotland - Premiership) — Over/Under → Under 5.5 · 91%
-38. 17:30 · **Levadeiakos v Asteras Tripolis** (Greece - Super League) — Over/Under → Under 4.5 · 91%
-39. 16:00 · **Huddersfield v Leyton Orient** (England - League One) — Over/Under → Under 5.5 · 91%
-40. 16:00 · **Cove Rangers v Queen of Sth** (Scotland - League One) — Over/Under → Under 5.5 · 91%
-41. 16:00 · **Exeter v Rochdale** (England - League Two) — Over/Under → Under 4.5 · 91%
-42. 16:00 · **Dundee United v St Mirren** (Scotland - Premiership) — Over/Under → Under 5.5 · 91%
-43. 16:00 · **Oxford v Blackpool** (England - League One) — Over/Under → Under 5.5 · 91%
-44. 16:30 · **Utrecht v For Sittard** (Netherlands - Eredivisie) — Over/Under → Under 5.5 · 90%
-45. 16:30 · **Estoril v Santa Clara** (Portugal - Primeira Liga) — Over/Under → Under 4.5 · 90%
-46. 11:30 · **Erzurumspor v Kasimpasa** (Turkey - Super Lig) — Over/Under → Under 4.5 · 90%
-47. 15:00 · **Cagliari v Venezia** (Italy - Serie A) — Over/Under → Under 4.5 · 90%
-48. 13:30 · **Stevenage v Stockport** (England - League One) — Over/Under → Under 4.5 · 90%
-49. 16:00 · **Shrewsbury v Port Vale** (England - League Two) — Over/Under → Under 4.5 · 90%
-50. 16:00 · **Blackburn v Derby** (England - Championship) — Over/Under → Under 4.5 · 90%
-51. 17:15 · **Paris SG v Paris FC** (France - Ligue 1) — Over/Under → Under 5.5 · 89%
-52. 16:00 · **Clyde v Elgin** (Scotland - League Two) — Over/Under → Under 5.5 · 89%
-53. 16:00 · **West Ham v Bristol City** (England - Championship) — Over/Under → Under 5.5 · 89%
-54. 16:30 · **Iraklis v Aris** (Greece - Super League) — Over/Under → Under 4.5 · 89%
-55. 16:00 · **Ayr v Livingston** (Scotland - Championship) — Over/Under → Under 4.5 · 89%
-56. 15:00 · **Juve Stabia v Padova** (Italy - Serie B) — Over/Under → Under 4.5 · 89%
-57. 16:00 · **Portsmouth v Birmingham** (England - Championship) — Over/Under → Under 4.5 · 89%
-58. 13:00 · **Hertha v Darmstadt** (Germany - 2. Bundesliga) — Over/Under → Under 5.5 · 89%
-59. 16:00 · **Peterboro v Barnsley** (England - League One) — Over/Under → Under 5.5 · 89%
-60. 18:30 · **Man City v Chelsea** (England - Premier League) — Over/Under → Under 5.5 · 89%
-61. 21:00 · **Betis v Santander** (Spain - La Liga) — Over/Under → Under 6.5 · 89%
-62. 16:00 · **Barnet v Northampton** (England - League Two) — Over/Under → Under 4.5 · 88%
-63. 16:00 · **Alloa v Ross County** (Scotland - League One) — Over/Under → Under 5.5 · 88%
-64. 16:00 · **Charlton v Swansea** (England - Championship) — Over/Under → Under 4.5 · 88%
-65. 15:30 · **Dortmund v Augsburg** (Germany - Bundesliga) — Over/Under → Under 5.5 · 88%
-66. 16:00 · **Notts County v Plymouth** (England - League One) — Over/Under → Under 4.5 · 88%
-67. 16:00 · **Bradford v AFC Wimbledon** (England - League One) — Over/Under → Under 4.5 · 88%
-68. 19:30 · **Sampdoria v Vicenza** (Italy - Serie B) — Over/Under → Under 4.5 · 88%
-69. 14:00 · **Red Star v Grenoble** (France - Ligue 2) — Over/Under → Under 4.5 · 88%
-70. 16:00 · **Oldham v Gillingham** (England - League Two) — Over/Under → Under 4.5 · 88%
-71. 16:00 · **Bristol Rvs v Accrington** (England - League Two) — Over/Under → Under 4.5 · 88%
-72. 20:45 · **Como v Bologna** (Italy - Serie A) — Over/Under → Under 4.5 · 87%
-73. 18:30 · **Malaga v Barcelona** (Spain - La Liga) — Over/Under → Under 6.5 · 87%
-74. 20:30 · **Dresden v Cottbus** (Germany - 2. Bundesliga) — Over/Under → Under 5.5 · 87%
-75. 16:00 · **Dunfermline v Stenhousemuir** (Scotland - Championship) — Over/Under → Under 4.5 · 87%
-76. 19:00 · **Maritimo v Rio Ave** (Portugal - Primeira Liga) — Over/Under → Under 4.5 · 87%
-77. 16:00 · **Raith Rvs v Morton** (Scotland - Championship) — Over/Under → Under 4.5 · 87%
-78. 15:30 · **FC Koln v RB Leipzig** (Germany - Bundesliga) — Over/Under → Under 5.5 · 87%
-79. 18:45 · **Heerenveen v Go Ahead Eagles** (Netherlands - Eredivisie) — Over/Under → Under 5.5 · 87%
-80. 18:00 · **Lecce v Sassuolo** (Italy - Serie A) — Over/Under → Under 4.5 · 87%
-81. 14:00 · **Alanyaspor v Samsunspor** (Turkey - Super Lig) — Over/Under → Under 4.5 · 87%
-82. 16:00 · **Salford v Colchester** (England - League Two) — Over/Under → Under 4.5 · 87%
-83. 14:00 · **Levante v Alaves** (Spain - La Liga) — Over/Under → Under 4.5 · 87%
-84. 18:15 · **RAAL La Louviere v Antwerp** (Belgium - Pro League) — Over/Under → Under 4.5 · 86%
-85. 17:00 · **Eyupspor v Galatasaray** (Turkey - Super Lig) — Over/Under → Under 5.5 · 86%
-86. 16:00 · **Kalamata v Panetolikos** (Greece - Super League) — Over/Under → Under 4.5 · 86%
-87. 18:30 · **Oviedo v Sociedad B** (Spain - Segunda Division) — Over/Under → Under 4.5 · 86%
-88. 16:00 · **Spartans v Stirling** (Scotland - League Two) — Over/Under → Under 5.5 · 86%
-89. 15:30 · **Paderborn v Elversberg** (Germany - Bundesliga) — Over/Under → Under 5.5 · 86%
-90. 16:00 · **Sheffield United v Burnley** (England - Championship) — Over/Under → Under 4.5 · 86%
-91. 16:00 · **Falkirk v Aberdeen** (Scotland - Premiership) — Over/Under → Under 4.5 · 86%
-92. 20:45 · **Waregem v Standard** (Belgium - Pro League) — Over/Under → Under 4.5 · 86%
-93. 21:30 · **Gil Vicente v Sp Lisbon** (Portugal - Primeira Liga) — Over/Under → Under 4.5 · 86%
-94. 16:00 · **Cardiff v Southampton** (England - Championship) — Over/Under → Under 5.5 · 86%
-95. 15:30 · **Stuttgart v Union Berlin** (Germany - Bundesliga) — Over/Under → Under 5.5 · 86%
-96. 18:30 · **M'gladbach v Ein Frankfurt** (Germany - Bundesliga) — Over/Under → Under 5.5 · 86%
-97. 14:00 · **Leganes v Ceuta** (Spain - Segunda Division) — Over/Under → Under 4.5 · 86%
-98. 13:00 · **Holstein Kiel v Hannover** (Germany - 2. Bundesliga) — Over/Under → Under 4.5 · 86%
-99. 16:00 · **Crawley Town v Newport County** (England - League Two) — Over/Under → Under 4.5 · 85%
-100. 16:00 · **Cheltenham v Crewe** (England - League Two) — Over/Under → Under 4.5 · 85%
-101. 16:00 · **Peterhead v Hamilton** (Scotland - League One) — Over/Under → Under 4.5 · 85%
-102. 16:00 · **Kortrijk v Lommel SK** (Belgium - Pro League) — Over/Under → Under 4.5 · 85%
-103. 20:45 · **Le Havre v Le Mans** (France - Ligue 1) — Over/Under → Under 4.5 · 85%
-104. 16:00 · **Stranraer v Forfar** (Scotland - League Two) — Over/Under → Under 4.5 · 85%
-105. 16:00 · **Fleetwood Town v Swindon** (England - League Two) — Over/Under → Under 4.5 · 85%
-106. 13:30 · **Burton v Reading** (England - League One) — Over/Under → Under 4.5 · 85%
+3. 17:15 · **Cesena v Palermo** (Italy - Serie B) — Over/Under → Under 5.5 · 93%
+4. 15:00 · **Mantova v Benevento** (Italy - Serie B) — Over/Under → Under 5.5 · 93%
+5. 16:00 · **Liverpool v Leeds** (England - Premier League) — Over/Under → Under 5.5 · 93%
+6. 16:15 · **Cadiz v Sabadell** (Spain - Segunda Division) — Over/Under → Under 4.5 · 93%
+7. 13:30 · **QPR v Watford** (England - Championship) — Over/Under → Under 5.5 · 93%
+8. 16:00 · **Wolves v Millwall** (England - Championship) — Over/Under → Under 5.5 · 93%
+9. 20:45 · **Brest v Troyes** (France - Ligue 1) — Over/Under → Under 5.5 · 93%
+10. 16:00 · **Annan Athletic v Edinburgh City** (Scotland - League Two) — Over/Under → Under 5.5 · 93%
+11. 21:00 · **Zwolle v Excelsior** (Netherlands - Eredivisie) — Over/Under → Under 5.5 · 93%
+12. 16:00 · **Montrose v Airdrie Utd** (Scotland - League One) — Over/Under → Under 5.5 · 93%
+13. 16:00 · **Inverness C v Queens Park** (Scotland - Championship) — Over/Under → Under 5.5 · 93%
+14. 16:00 · **Mansfield v Wycombe** (England - League One) — Over/Under → Under 5.5 · 93%
+15. 16:00 · **Dumbarton v Kelty Hearts** (Scotland - League Two) — Over/Under → Under 5.5 · 93%
+16. 16:00 · **Rotherham v Walsall** (England - League Two) — Over/Under → Under 5.5 · 93%
+17. 08:00 · **Gamba Osaka v Verdy** (Japan - J1 League) — Over/Under → Under 4.5 · 93%
+18. 16:00 · **Luton v Wigan** (England - League One) — Over/Under → Under 5.5 · 93%
+19. 20:45 · **Angers v Strasbourg** (France - Ligue 1) — Over/Under → Under 5.5 · 93%
+20. 13:30 · **Tranmere v York** (England - League Two) — Over/Under → Under 5.5 · 92%
+21. 13:30 · **Chesterfield v Grimsby** (England - League Two) — Over/Under → Under 5.5 · 92%
+22. 20:00 · **Metz v Reims** (France - Ligue 2) — Over/Under → Under 5.5 · 92%
+23. 15:00 · **Pisa v Ascoli** (Italy - Serie B) — Over/Under → Under 5.5 · 92%
+24. 13:30 · **Preston v Middlesbrough** (England - Championship) — Over/Under → Under 5.5 · 92%
+25. 16:00 · **Doncaster v Bromley** (England - League One) — Over/Under → Under 5.5 · 92%
+26. 20:45 · **Beveren v Cercle Brugge** (Belgium - Pro League) — Over/Under → Under 5.5 · 92%
+27. 18:30 · **East Kilbride v East Fife** (Scotland - League One) — Over/Under → Under 5.5 · 92%
+28. 21:00 · **Las Palmas v Celta B** (Spain - Segunda Division) — Over/Under → Under 5.5 · 92%
+29. 13:00 · **Braunschweig v Karlsruhe** (Germany - 2. Bundesliga) — Over/Under → Under 5.5 · 92%
+30. 16:00 · **Milton Keynes Dons v Cambridge** (England - League One) — Over/Under → Under 5.5 · 92%
+31. 16:00 · **Ipswich v Newcastle** (England - Premier League) — Over/Under → Under 5.5 · 92%
+32. 13:30 · **Stoke v West Brom** (England - Championship) — Over/Under → Under 4.5 · 91%
+33. 20:45 · **Nice v Lens** (France - Ligue 1) — Over/Under → Under 5.5 · 91%
+34. 16:15 · **Villarreal v Vallecano** (Spain - La Liga) — Over/Under → Under 5.5 · 91%
+35. 16:00 · **Kilmarnock v Dundee** (Scotland - Premiership) — Over/Under → Under 5.5 · 91%
+36. 17:30 · **Levadeiakos v Asteras Tripolis** (Greece - Super League) — Over/Under → Under 4.5 · 91%
+37. 16:00 · **Huddersfield v Leyton Orient** (England - League One) — Over/Under → Under 5.5 · 91%
+38. 16:00 · **Cove Rangers v Queen of Sth** (Scotland - League One) — Over/Under → Under 5.5 · 91%
+39. 16:00 · **Exeter v Rochdale** (England - League Two) — Over/Under → Under 4.5 · 91%
+40. 16:00 · **Dundee United v St Mirren** (Scotland - Premiership) — Over/Under → Under 5.5 · 91%
+41. 16:00 · **Oxford v Blackpool** (England - League One) — Over/Under → Under 5.5 · 91%
+42. 16:30 · **Utrecht v For Sittard** (Netherlands - Eredivisie) — Over/Under → Under 5.5 · 90%
+43. 16:30 · **Estoril v Santa Clara** (Portugal - Primeira Liga) — Over/Under → Under 4.5 · 90%
+44. 11:30 · **Erzurumspor v Kasimpasa** (Turkey - Super Lig) — Over/Under → Under 4.5 · 90%
+45. 15:00 · **Cagliari v Venezia** (Italy - Serie A) — Over/Under → Under 4.5 · 90%
+46. 13:30 · **Stevenage v Stockport** (England - League One) — Over/Under → Under 4.5 · 90%
+47. 16:00 · **Shrewsbury v Port Vale** (England - League Two) — Over/Under → Under 4.5 · 90%
+48. 16:00 · **Blackburn v Derby** (England - Championship) — Over/Under → Under 4.5 · 90%
+49. 17:15 · **Paris SG v Paris FC** (France - Ligue 1) — Over/Under → Under 5.5 · 89%
+50. 16:00 · **Clyde v Elgin** (Scotland - League Two) — Over/Under → Under 5.5 · 89%
+51. 16:00 · **West Ham v Bristol City** (England - Championship) — Over/Under → Under 5.5 · 89%
+52. 16:30 · **Iraklis v Aris** (Greece - Super League) — Over/Under → Under 4.5 · 89%
+53. 16:00 · **Ayr v Livingston** (Scotland - Championship) — Over/Under → Under 4.5 · 89%
+54. 15:00 · **Juve Stabia v Padova** (Italy - Serie B) — Over/Under → Under 4.5 · 89%
+55. 16:00 · **Portsmouth v Birmingham** (England - Championship) — Over/Under → Under 4.5 · 89%
+56. 13:00 · **Hertha v Darmstadt** (Germany - 2. Bundesliga) — Over/Under → Under 5.5 · 89%
+57. 16:00 · **Peterboro v Barnsley** (England - League One) — Over/Under → Under 5.5 · 89%
+58. 18:30 · **Man City v Chelsea** (England - Premier League) — Over/Under → Under 5.5 · 89%
+59. 21:00 · **Betis v Santander** (Spain - La Liga) — Over/Under → Under 6.5 · 89%
+60. 16:00 · **Barnet v Northampton** (England - League Two) — Over/Under → Under 4.5 · 88%
+61. 16:00 · **Alloa v Ross County** (Scotland - League One) — Over/Under → Under 5.5 · 88%
+62. 16:00 · **Charlton v Swansea** (England - Championship) — Over/Under → Under 4.5 · 88%
+63. 15:30 · **Dortmund v Augsburg** (Germany - Bundesliga) — Over/Under → Under 5.5 · 88%
+64. 16:00 · **Notts County v Plymouth** (England - League One) — Over/Under → Under 4.5 · 88%
+65. 16:00 · **Bradford v AFC Wimbledon** (England - League One) — Over/Under → Under 4.5 · 88%
+66. 19:30 · **Sampdoria v Vicenza** (Italy - Serie B) — Over/Under → Under 4.5 · 88%
+67. 14:00 · **Red Star v Grenoble** (France - Ligue 2) — Over/Under → Under 4.5 · 88%
+68. 16:00 · **Oldham v Gillingham** (England - League Two) — Over/Under → Under 4.5 · 88%
+69. 16:00 · **Bristol Rvs v Accrington** (England - League Two) — Over/Under → Under 4.5 · 88%
+70. 20:45 · **Como v Bologna** (Italy - Serie A) — Over/Under → Under 4.5 · 87%
+71. 18:30 · **Malaga v Barcelona** (Spain - La Liga) — Over/Under → Under 6.5 · 87%
+72. 20:30 · **Dresden v Cottbus** (Germany - 2. Bundesliga) — Over/Under → Under 5.5 · 87%
+73. 16:00 · **Dunfermline v Stenhousemuir** (Scotland - Championship) — Over/Under → Under 4.5 · 87%
+74. 19:00 · **Maritimo v Rio Ave** (Portugal - Primeira Liga) — Over/Under → Under 4.5 · 87%
+75. 16:00 · **Raith Rvs v Morton** (Scotland - Championship) — Over/Under → Under 4.5 · 87%
+76. 15:30 · **FC Koln v RB Leipzig** (Germany - Bundesliga) — Over/Under → Under 5.5 · 87%
+77. 18:45 · **Heerenveen v Go Ahead Eagles** (Netherlands - Eredivisie) — Over/Under → Under 5.5 · 87%
+78. 18:00 · **Lecce v Sassuolo** (Italy - Serie A) — Over/Under → Under 4.5 · 87%
+79. 14:00 · **Alanyaspor v Samsunspor** (Turkey - Super Lig) — Over/Under → Under 4.5 · 87%
+80. 16:00 · **Salford v Colchester** (England - League Two) — Over/Under → Under 4.5 · 87%
+81. 14:00 · **Levante v Alaves** (Spain - La Liga) — Over/Under → Under 4.5 · 87%
+82. 18:15 · **RAAL La Louviere v Antwerp** (Belgium - Pro League) — Over/Under → Under 4.5 · 86%
+83. 17:00 · **Eyupspor v Galatasaray** (Turkey - Super Lig) — Over/Under → Under 5.5 · 86%
+84. 16:00 · **Kalamata v Panetolikos** (Greece - Super League) — Over/Under → Under 4.5 · 86%
+85. 18:30 · **Oviedo v Sociedad B** (Spain - Segunda Division) — Over/Under → Under 4.5 · 86%
+86. 16:00 · **Spartans v Stirling** (Scotland - League Two) — Over/Under → Under 5.5 · 86%
+87. 15:30 · **Paderborn v Elversberg** (Germany - Bundesliga) — Over/Under → Under 5.5 · 86%
+88. 16:00 · **Sheffield United v Burnley** (England - Championship) — Over/Under → Under 4.5 · 86%
+89. 16:00 · **Falkirk v Aberdeen** (Scotland - Premiership) — Over/Under → Under 4.5 · 86%
+90. 20:45 · **Waregem v Standard** (Belgium - Pro League) — Over/Under → Under 4.5 · 86%
+91. 21:30 · **Gil Vicente v Sp Lisbon** (Portugal - Primeira Liga) — Over/Under → Under 4.5 · 86%
+92. 16:00 · **Cardiff v Southampton** (England - Championship) — Over/Under → Under 5.5 · 86%
+93. 15:30 · **Stuttgart v Union Berlin** (Germany - Bundesliga) — Over/Under → Under 5.5 · 86%
+94. 18:30 · **M'gladbach v Ein Frankfurt** (Germany - Bundesliga) — Over/Under → Under 5.5 · 86%
+95. 14:00 · **Leganes v Ceuta** (Spain - Segunda Division) — Over/Under → Under 4.5 · 86%
+96. 13:00 · **Holstein Kiel v Hannover** (Germany - 2. Bundesliga) — Over/Under → Under 4.5 · 86%
+97. 16:00 · **Crawley Town v Newport County** (England - League Two) — Over/Under → Under 4.5 · 85%
+98. 16:00 · **Cheltenham v Crewe** (England - League Two) — Over/Under → Under 4.5 · 85%
+99. 16:00 · **Peterhead v Hamilton** (Scotland - League One) — Over/Under → Under 4.5 · 85%
+100. 16:00 · **Kortrijk v Lommel SK** (Belgium - Pro League) — Over/Under → Under 4.5 · 85%
+101. 20:45 · **Le Havre v Le Mans** (France - Ligue 1) — Over/Under → Under 4.5 · 85%
+102. 16:00 · **Stranraer v Forfar** (Scotland - League Two) — Over/Under → Under 4.5 · 85%
+103. 16:00 · **Fleetwood Town v Swindon** (England - League Two) — Over/Under → Under 4.5 · 85%
+104. 13:30 · **Burton v Reading** (England - League One) — Over/Under → Under 4.5 · 85%
 
-🎟️ One ticket with the top matches — top 2: 88% · top 3: 82% · top 5: 72% · top 8: 58% · top 10: 50%
+🎟️ One ticket with the top matches — top 2: 88% · top 3: 82% · top 5: 71% · top 8: 58% · top 10: 50%
 
 ### Sunday 13 December (61 matches)
 
@@ -327,7 +325,7 @@ _Only 85%+ picks, backed by bookmaker odds (or 88%+ without), with no key player
 
 _✅ = passes all checks (same as 'Your bets'); ⚠️ = riskier._
 
-### Saturday 12 December (106 matches)
+### Saturday 12 December (104 matches)
 
 - ✅ 18:30 · **Malaga v Barcelona** (Spain - La Liga) — BET: Over/Under (total goals) → Over 1.5 · 92%
 - ✅ 13:30 · **Stoke v West Brom** (England - Championship) — BET: Over/Under (total goals) → Under 4.5 · 91%
@@ -404,7 +402,6 @@ _✅ = passes all checks (same as 'Your bets'); ⚠️ = riskier._
 - ✅ 13:30 · **Burton v Reading** (England - League One) — BET: Over/Under (total goals) → Under 4.5 · 85%
 - ⚠️ 14:00 · **Pau FC v St Etienne** (France - Ligue 2) — BET: Over/Under (total goals) → Under 4.5 · 85%
 - ⚠️ 16:00 · **Fulham v Brentford** (England - Premier League) — BET: Over/Under (total goals) → Under 4.5 · 85%
-- ⚠️ 06:00 · **Cerezo Osaka v Machida** (Japan - J1 League) — BET: Over/Under (total goals) → Under 4.5 · 85%
 - ⚠️ 16:00 · **Clyde v Elgin** (Scotland - League Two) — BET: Clyde total goals → Over 0.5 · 85%
 - ⚠️ 17:15 · **Cesena v Palermo** (Italy - Serie B) — BET: Over/Under (total goals) → Under 4.5 · 85%
 - ⚠️ 15:00 · **Mantova v Benevento** (Italy - Serie B) — BET: Over/Under (total goals) → Under 4.5 · 85%
@@ -433,7 +430,6 @@ _✅ = passes all checks (same as 'Your bets'); ⚠️ = riskier._
 - ⚠️ 08:00 · **Gamba Osaka v Verdy** (Japan - J1 League) — BET: Over/Under (total goals) → Under 3.5 · 82%
 - ⚠️ 20:45 · **Beveren v Cercle Brugge** (Belgium - Pro League) — BET: Over/Under (total goals) → Under 4.5 · 82%
 - ⚠️ 13:00 · **Braunschweig v Karlsruhe** (Germany - 2. Bundesliga) — BET: Over/Under (total goals) → Under 4.5 · 82%
-- ⚠️ 06:00 · **Shimizu S-Pulse v Vissel Kobe** (Japan - J1 League) — BET: Over/Under (total goals) → Under 3.5 · 81%
 - ⚠️ 20:45 · **Nice v Lens** (France - Ligue 1) — BET: Over/Under (total goals) → Under 4.5 · 81%
 
 ### Sunday 13 December (61 matches)
@@ -553,6 +549,13 @@ _✅ = passes all checks (same as 'Your bets'); ⚠️ = riskier._
 - ⚠️ 20:45 · **Cambridge v Stevenage** (England - League One) — BET: Over/Under (total goals) → Under 3.5 · 83%
 
 ## 🧾 Results of the last days (bets given before kick-off)
+
+### Saturday 12 December
+
+⏳ No finished results for this day yet.
+
+- ⚠️ 06:00 · **Cerezo Osaka v Machida** — Over/Under (total goals) → Under 4.5 (85%) → ⏳ playing / waiting for result
+- ⚠️ 06:00 · **Shimizu S-Pulse v Vissel Kobe** — Over/Under (total goals) → Under 3.5 (81%) → ⏳ playing / waiting for result
 
 ### Friday 11 December
 
@@ -747,12 +750,10 @@ Banker 223/251 (89%) · Strong 302/340 (89%) · Good 561/640 (88%) · Fair 576/6
 
 ## 📅 Every match, day by day
 
-### Saturday 12 December (106 matches)
+### Saturday 12 December (104 matches)
 
 | Time | Competition | Match | Advice | Stake | 🎯 Best pick | Predicted | H / D / A % | Over 0.5 / 1.5 / 2.5 / 3.5 / 4.5 / 5.5 / 6.5 % | Under 0.5 / 1.5 / 2.5 / 3.5 / 4.5 / 5.5 / 6.5 % |
 |---|---|---|---|---|---|---|---|---|---|
-| 06:00 | Japan - J1 League | Cerezo Osaka v Machida | NO BET (model not profitable in this league) | - | ⭐ Under 4.5 goals · 85% · bet at 1.21+ | 0-1 | 21 / 23 / 56 | 94 / 77 / 53 / 31 / 15 / 6 / 2 | 6 / 23 / 47 / 69 / 85 / 94 / 98 |
-| 06:00 | Japan - J1 League | Shimizu S-Pulse v Vissel Kobe | NO BET (model not profitable in this league) | - | ⭐ Under 3.5 goals · 81% · bet at 1.26+ | 0-1 | 20 / 27 / 53 | 89 / 65 / 38 / 19 / 8 / 3 / 1 | 11 / 35 / 62 / 81 / 92 / 97 / 99 |
 | 08:00 | Japan - J1 League | Gamba Osaka v Verdy | NO BET (model not profitable in this league) | - | ⭐ Under 3.5 goals · 82% · bet at 1.25+ | 1-0 | 50 / 28 / 22 | 89 / 64 / 37 / 18 / 7 / 2 / 1 | 11 / 36 / 63 / 82 / 93 / 98 / 99 |
 | 11:30 | Turkey - Super Lig | Erzurumspor v Kasimpasa | NO BET (model not profitable in this league) | - | 🔒 Under 4.5 goals · 90% · bet at 1.14+ | 0-1 | 30 / 30 / 40 | 89 / 68 / 41 / 20 / 9 / 3 / 1 | 11 / 32 / 59 / 80 / 91 / 97 / 99 |
 | 13:00 | Germany - 2. Bundesliga | Hertha v Darmstadt | NO BET (model not profitable in this league) | - | ⭐⭐⭐ Hertha to score · 89% · bet at 1.16+ | 2-1 | 56 / 23 / 20 | 95 / 81 / 58 / 36 / 19 / 9 / 3 | 5 / 19 / 42 / 64 / 81 / 91 / 97 |
