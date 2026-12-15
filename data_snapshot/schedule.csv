@@ -1,5 +1,4 @@
 Div,HomeTeam,AwayTeam,Kickoff
-E0,Hull,Spurs,2026-12-14 20:00:00+00:00
 E0,Brentford,Newcastle,2026-12-19 12:30:00+00:00
 E0,Bournemouth,Coventry,2026-12-19 15:00:00+00:00
 E0,Leeds,Fulham,2026-12-19 15:00:00+00:00
@@ -1193,7 +1192,6 @@ E3,Salford City,Tranmere Rovers,2027-05-08 14:00:00+00:00
 E3,Shrewsbury Town,York City,2027-05-08 14:00:00+00:00
 E3,Swindon Town,Gillingham,2027-05-08 14:00:00+00:00
 E3,Walsall,Newport County,2027-05-08 14:00:00+00:00
-SP1,RCD Espanyol de Barcelona,Celta,2026-12-14 20:00:00+00:00
 SP1,Sevilla FC,R. Racing Club,2026-12-19 13:00:00+00:00
 SP1,Valencia CF,RCD Espanyol de Barcelona,2026-12-19 15:15:00+00:00
 SP1,CA Osasuna,Villarreal CF,2026-12-19 17:30:00+00:00
@@ -1412,8 +1410,6 @@ SP1,Málaga CF,Sevilla FC,2027-05-30 00:00:00+00:00
 SP1,CA Osasuna,Valencia CF,2027-05-30 00:00:00+00:00
 SP1,Real Madrid,RC Deportivo,2027-05-30 00:00:00+00:00
 SP1,Real Sociedad,Villarreal CF,2027-05-30 00:00:00+00:00
-I1,Atalanta,Genoa,2026-12-14 17:30:00+00:00
-I1,Juventus,Monza,2026-12-14 19:45:00+00:00
 I1,Frosinone,Lazio,2026-12-18 17:30:00+00:00
 I1,Lecce,Internazionale,2026-12-18 19:45:00+00:00
 I1,Sassuolo,Parma,2026-12-19 14:00:00+00:00
@@ -2351,7 +2347,6 @@ N1,PEC Zwolle,FC Twente,2027-05-23 12:30:00+00:00
 N1,Feyenoord,FC Groningen,2027-05-23 12:30:00+00:00
 N1,ADO Den Haag,AZ,2027-05-23 12:30:00+00:00
 P1,Estoril Praia,Marítimo M.,2027-01-04 20:15:00+00:00
-P1,SL Benfica,SC Braga,2026-12-14 20:15:00+00:00
 P1,FC Alverca,Gil Vicente FC,2026-12-19 18:00:00+00:00
 P1,FC Arouca,Casa Pia AC,2026-12-19 20:30:00+00:00
 P1,CD Nacional,Moreirense FC,2026-12-20 15:30:00+00:00
@@ -2532,7 +2527,6 @@ P1,Vitória SC,FC Famalicão,2027-05-15 23:00:00+00:00
 P1,Gil Vicente FC,CD Nacional,2027-05-15 23:00:00+00:00
 P1,Moreirense FC,Rio Ave FC,2027-05-15 23:00:00+00:00
 P1,Santa Clara,Sporting CP,2027-05-15 23:00:00+00:00
-T1,Gaziantep,Besiktas,2026-12-14 17:00:00+00:00
 T1,Kasimpasa,Fenerbahçe,2026-12-18 17:00:00+00:00
 T1,Amedspor,Göztepe,2026-12-18 17:00:00+00:00
 T1,Konyaspor,Eyüpspor,2026-12-19 10:30:00+00:00
