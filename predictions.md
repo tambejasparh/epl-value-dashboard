@@ -1,5 +1,5 @@
 # Football predictions — day by day
-_Updated Tue 15 Dec 2026 06:55 (Africa/Douala time). Bankroll for stakes: 100.00_
+_Updated Tue 15 Dec 2026 11:35 (Africa/Douala time). Bankroll for stakes: 100.00_
 
 ## 🟢 Safe goals picks — Under 4.5 / 5.5 / 6.5 85%+, Over 0.5 / 1.5 98%+, BTTS 96%+
 
@@ -476,7 +476,7 @@ Results: **50 of 54 bets won** (93%) · ✅ checked bets: **35 of 38 won** · 7 
 
 ### Saturday 12 December
 
-Results: **87 of 102 bets won** (85%) · ✅ checked bets: **63 of 72 won** · 2 still waiting
+Results: **86 of 101 bets won** (85%) · ✅ checked bets: **62 of 71 won** · 1 still waiting
 
 - ✅ 18:30 · **Malaga v Barcelona** — Over/Under (total goals) → Over 1.5 (92%) → ✅ WON 0-6
 - ✅ 13:30 · **Stoke v West Brom** — Over/Under (total goals) → Under 4.5 (91%) → ✅ WON 1-0
@@ -486,7 +486,6 @@ Results: **87 of 102 bets won** (85%) · ✅ checked bets: **63 of 72 won** · 2
 - ✅ 21:00 · **Betis v Santander** — Over/Under (total goals) → Over 1.5 (91%) → ✅ WON 1-1
 - ✅ 16:00 · **Exeter v Rochdale** — Over/Under (total goals) → Under 4.5 (91%) → ❌ LOST 3-2
 - ✅ 17:00 · **Eyupspor v Galatasaray** — Double Chance → X2 (Galatasaray or draw) (91%) → ✅ WON 0-4
-- ✅ 11:30 · **Erzurumspor v Kasimpasa** — Over/Under (total goals) → Under 4.5 (90%) → ✅ WON 0-1
 - ✅ 16:30 · **Estoril v Santa Clara** — Over/Under (total goals) → Under 4.5 (90%) → ✅ WON 2-0
 - ✅ 15:00 · **Cagliari v Venezia** — Over/Under (total goals) → Under 4.5 (90%) → ✅ WON 0-0
 - ✅ 13:30 · **Stevenage v Stockport** — Over/Under (total goals) → Under 4.5 (90%) → ✅ WON 1-1
@@ -578,7 +577,6 @@ Results: **87 of 102 bets won** (85%) · ✅ checked bets: **63 of 72 won** · 2
 - ⚠️ 16:00 · **Cove Rangers v Queen of Sth** — Cove Rangers total goals → Over 0.5 (83%) → ✅ WON 1-1
 - ⚠️ 16:00 · **Kilmarnock v Dundee** — Kilmarnock total goals → Over 0.5 (83%) → ✅ WON 3-1
 - ⚠️ 20:00 · **Metz v Reims** — Over/Under (total goals) → Under 4.5 (83%) → ✅ WON 1-2
-- ⚠️ 08:00 · **Gamba Osaka v Verdy** — Over/Under (total goals) → Under 3.5 (82%) → ⏳ playing / waiting for result
 - ⚠️ 20:45 · **Beveren v Cercle Brugge** — Over/Under (total goals) → Under 4.5 (82%) → ✅ WON 3-0
 - ⚠️ 13:00 · **Braunschweig v Karlsruhe** — Over/Under (total goals) → Under 4.5 (82%) → ❌ LOST 4-2
 - ⚠️ 20:45 · **Nice v Lens** — Over/Under (total goals) → Under 4.5 (81%) → ✅ WON 1-2
