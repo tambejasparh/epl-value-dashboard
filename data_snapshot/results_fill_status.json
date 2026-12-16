@@ -1,7 +1,7 @@
 {
- "time": "2026-12-16 01:00 UTC",
+ "time": "2026-12-16 04:00 UTC",
  "leagues": {
-  "SC1": {
+  "SC2": {
    "season": 2026,
    "finished": 0,
    "latest": null,
@@ -10,7 +10,7 @@
    },
    "teams": []
   },
-  "SC2": {
+  "SC1": {
    "season": 2026,
    "finished": 0,
    "latest": null,
@@ -37,24 +37,6 @@
    },
    "teams": []
   },
-  "E2": {
-   "season": 2026,
-   "finished": 0,
-   "latest": null,
-   "errors": {
-    "plan": "Free plans do not have access to this season, try from 2022 to 2024."
-   },
-   "teams": []
-  },
-  "E1": {
-   "season": 2026,
-   "finished": 0,
-   "latest": null,
-   "errors": {
-    "plan": "Free plans do not have access to this season, try from 2022 to 2024."
-   },
-   "teams": []
-  },
   "E0": {
    "season": 2026,
    "finished": 0,
@@ -64,7 +46,25 @@
    },
    "teams": []
   },
+  "E2": {
+   "season": 2026,
+   "finished": 0,
+   "latest": null,
+   "errors": {
+    "plan": "Free plans do not have access to this season, try from 2022 to 2024."
+   },
+   "teams": []
+  },
   "E3": {
+   "season": 2026,
+   "finished": 0,
+   "latest": null,
+   "errors": {
+    "plan": "Free plans do not have access to this season, try from 2022 to 2024."
+   },
+   "teams": []
+  },
+  "E1": {
    "season": 2026,
    "finished": 0,
    "latest": null,
@@ -109,7 +109,7 @@
    },
    "teams": []
   },
-  "I1": {
+  "SP2": {
    "season": 2026,
    "finished": 0,
    "latest": null,
@@ -127,7 +127,7 @@
    },
    "teams": []
   },
-  "SP2": {
+  "F1": {
    "season": 2026,
    "finished": 0,
    "latest": null,
@@ -136,7 +136,7 @@
    },
    "teams": []
   },
-  "F1": {
+  "I1": {
    "season": 2026,
    "finished": 0,
    "latest": null,
@@ -163,7 +163,7 @@
    },
    "teams": []
   },
-  "CHN": {
+  "F2": {
    "season": 2026,
    "finished": 0,
    "latest": null,
@@ -172,7 +172,7 @@
    },
    "teams": []
   },
-  "F2": {
+  "CHN": {
    "season": 2026,
    "finished": 0,
    "latest": null,
@@ -190,7 +190,7 @@
    },
    "teams": []
   },
-  "B1": {
+  "P1": {
    "season": 2026,
    "finished": 0,
    "latest": null,
@@ -199,7 +199,7 @@
    },
    "teams": []
   },
-  "P1": {
+  "B1": {
    "season": 2026,
    "finished": 0,
    "latest": null,

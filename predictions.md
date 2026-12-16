@@ -1,5 +1,5 @@
 # Football predictions — day by day
-_Updated Wed 16 Dec 2026 02:00 (Africa/Douala time). Bankroll for stakes: 100.00_
+_Updated Wed 16 Dec 2026 05:00 (Africa/Douala time). Bankroll for stakes: 100.00_
 
 ## 🟢 Safe goals picks — Under 4.5 / 5.5 / 6.5 85%+, Over 0.5 / 1.5 98%+, BTTS 96%+
 
@@ -439,7 +439,7 @@ Results: **9 of 9 bets won** (100%) · ✅ checked bets: **8 of 8 won**
 
 ### Sunday 13 December
 
-Results: **56 of 61 bets won** (92%) · ✅ checked bets: **37 of 40 won**
+Results: **55 of 60 bets won** (92%) · ✅ checked bets: **37 of 40 won**
 
 - ✅ 07:00 · **Nagoya Grampus v Mito** — Over/Under (total goals) → Under 4.5 (92%) → ✅ WON 1-1
 - ✅ 15:00 · **Sunderland v Nott'm Forest** — Over/Under (total goals) → Under 4.5 (92%) → ✅ WON 2-2
@@ -472,7 +472,6 @@ Results: **56 of 61 bets won** (92%) · ✅ checked bets: **37 of 40 won**
 - ✅ 17:00 · **Fenerbahce v Trabzonspor** — Fenerbahce total goals → Over 0.5 (87%) → ✅ WON 3-1
 - ✅ 15:00 · **Arsenal v Bournemouth** — Over/Under (total goals) → Under 4.5 (87%) → ❌ LOST 4-1
 - ✅ 19:30 · **Werder Bremen v Leverkusen** — Over/Under (total goals) → Over 1.5 (87%) → ✅ WON 0-3
-- ⚠️ 05:00 · **Yokohama F. Marinos v V-Varen Nagasaki** — Over/Under (total goals) → Under 4.5 (86%) → ✅ WON 1-0
 - ✅ 13:30 · **Osnabruck v St Pauli** — Over/Under (total goals) → Under 4.5 (86%) → ✅ WON 0-0
 - ✅ 21:00 · **Real Madrid v Osasuna** — Over/Under (total goals) → Over 1.5 (86%) → ✅ WON 5-0
 - ⚠️ 06:00 · **Kyoto v Chiba** — Kyoto total goals → Over 0.5 (86%) → ✅ WON 1-3
