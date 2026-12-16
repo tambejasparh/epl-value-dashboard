@@ -1,15 +1,9 @@
 # Football predictions — day by day
-_Updated Wed 16 Dec 2026 16:54 (Africa/Douala time). Bankroll for stakes: 100.00_
+_Updated Wed 16 Dec 2026 20:14 (Africa/Douala time). Bankroll for stakes: 100.00_
 
 ## 🟢 Safe goals picks — Under 4.5 / 5.5 / 6.5 85%+, Over 0.5 / 1.5 98%+, BTTS 96%+
 
 _Safest first. 💚 = 1xBet pays at least the fair minimum._
-
-### Wednesday 16 December (1 matches)
-
-1. 18:00 · **Atromitos v AEK** (Greece - Super League) — Over/Under → Under 4.5 · 87%
-
-🎟️ One ticket with the top matches — 
 
 ### Thursday 17 December (18 matches)
 
@@ -171,13 +165,6 @@ _Safest first. 💚 = 1xBet pays at least the fair minimum._
 
 _Only 85%+ picks, backed by bookmaker odds (or 88%+ without), with no key player missing for the team you back. Skip a bet if your odds are lower than the number shown._
 
-### Wednesday 16 December
-
-1. 18:00 · **Atromitos v AEK** (Greece - Super League)  
-   ✅ **BET: Over/Under (total goals) → Under 4.5** — only if odds are **1.19+** (87% chance)
-
-🎟️ All 1 on one ticket: all 1 win about **87%** of the time (lose about 13%). Take it only if the ticket's total odds are at least **1.19**. In testing on 472 past match days, the top-1 ticket won on 89% of days - it still lost about 1 day in 9.
-
 ### Thursday 17 December
 
 1. 21:00 · **Nordsjælland v KuPS Kuopio** (UEFA Conference League)  
@@ -255,10 +242,6 @@ _Only 85%+ picks, backed by bookmaker odds (or 88%+ without), with no key player
 ## 📋 Every match: what to bet (whatever the odds)
 
 _✅ = passes all checks (same as 'Your bets'); ⚠️ = riskier._
-
-### Wednesday 16 December (1 matches)
-
-- ✅ 18:00 · **Atromitos v AEK** (Greece - Super League) — BET: Over/Under (total goals) → Under 4.5 · 87%
 
 ### Thursday 17 December (19 matches)
 
@@ -413,6 +396,7 @@ _✅ = passes all checks (same as 'Your bets'); ⚠️ = riskier._
 
 - ⚠️ 11:00 · **Kashima Antlers v Machida** — Over/Under (total goals) → Under 4.5 (87%) → ⏳ playing / waiting for result
 - ⚠️ 11:00 · **Gamba Osaka v Kashiwa Reysol** — Over/Under (total goals) → Under 4.5 (87%) → ⏳ playing / waiting for result
+- ✅ 18:00 · **Atromitos v AEK** — Over/Under (total goals) → Under 4.5 (87%) → ⏳ playing / waiting for result
 
 ### Tuesday 15 December
 
@@ -442,30 +426,12 @@ Results: **9 of 9 bets won** (100%) · ✅ checked bets: **8 of 8 won**
 
 ### Sunday 13 December
 
-Results: **22 of 23 bets won** (96%) · ✅ checked bets: **14 of 15 won**
+Results: **5 of 5 bets won** (100%) · ✅ checked bets: **4 of 4 won**
 
-- ✅ 17:30 · **Hoffenheim v Bayern Munich** — Bayern Munich total goals → Over 0.5 (91%) → ✅ WON 3-1
 - ✅ 21:00 · **Valladolid v Tenerife** — Over/Under (total goals) → Under 4.5 (91%) → ✅ WON 2-1
 - ✅ 21:30 · **Porto v Estrela** — Porto total goals → Over 0.5 (91%) → ✅ WON 3-2
-- ✅ 20:00 · **Ajax v Cambuur** — Over/Under (total goals) → Over 1.5 (89%) → ✅ WON 2-1
-- ✅ 18:30 · **Sociedad v Getafe** — Over/Under (total goals) → Under 4.5 (88%) → ✅ WON 2-0
-- ✅ 19:00 · **Guimaraes v Alverca** — Over/Under (total goals) → Under 4.5 (88%) → ✅ WON 2-1
-- ✅ 17:15 · **Avellino v Empoli** — Over/Under (total goals) → Under 4.5 (88%) → ❌ LOST 4-3
 - ✅ 20:45 · **Napoli v Milan** — Over/Under (total goals) → Under 4.5 (88%) → ✅ WON 1-1
-- ✅ 18:00 · **Parma v Fiorentina** — Over/Under (total goals) → Under 4.5 (87%) → ✅ WON 1-0
-- ✅ 17:00 · **Fenerbahce v Trabzonspor** — Fenerbahce total goals → Over 0.5 (87%) → ✅ WON 3-1
-- ✅ 19:30 · **Werder Bremen v Leverkusen** — Over/Under (total goals) → Over 1.5 (87%) → ✅ WON 0-3
 - ✅ 21:00 · **Real Madrid v Osasuna** — Over/Under (total goals) → Over 1.5 (86%) → ✅ WON 5-0
-- ✅ 18:30 · **Mechelen v St. Gilloise** — St. Gilloise total goals → Over 0.5 (86%) → ✅ WON 0-4
-- ✅ 18:30 · **PAOK v Panathinaikos** — Over/Under (total goals) → Under 4.5 (86%) → ✅ WON 1-2
-- ✅ 18:00 · **AEK v Volos NFC** — Double Chance → 12 (no draw) (85%) → ✅ WON 4-0
-- ⚠️ 19:30 · **Modena v Catanzaro** — Over/Under (total goals) → Under 4.5 (85%) → ✅ WON 1-0
-- ⚠️ 19:15 · **Gent v St Truiden** — Over/Under (total goals) → Under 4.5 (84%) → ✅ WON 2-2
-- ⚠️ 20:00 · **Crystal Palace v Man United** — Over/Under (total goals) → Over 1.5 (84%) → ✅ WON 2-1
-- ⚠️ 18:30 · **Mallorca v Burgos** — Over/Under (total goals) → Under 3.5 (84%) → ✅ WON 1-0
-- ⚠️ 17:15 · **Rennes v Monaco** — Over/Under (total goals) → Over 1.5 (83%) → ✅ WON 4-2
-- ⚠️ 17:30 · **Coventry v Aston Villa** — Aston Villa total goals → Over 0.5 (83%) → ✅ WON 0-6
-- ⚠️ 18:30 · **Cordoba v Castellon** — Over/Under (total goals) → Over 1.5 (82%) → ✅ WON 1-4
 - ⚠️ 20:45 · **Lyon v Marseille** — Lyon total goals → Over 0.5 (81%) → ✅ WON 1-2
 
 ## 📈 Live track record of best picks
@@ -556,12 +522,6 @@ No bets this week - the prices are fair. That is normal.
   📝 Open the 'Double chance' market and choose '1X' (Sp Lisbon or draw). You WIN if Sp Lisbon wins OR it is a draw. You LOSE only if Estoril wins. Only place it if your bookmaker's odds for this choice are 1.13 or higher.
 
 ## 📅 Every match, day by day
-
-### Wednesday 16 December (1 matches)
-
-| Time | Competition | Match | Advice | Stake | 🎯 Best pick | Predicted | H / D / A % | Over 0.5 / 1.5 / 2.5 / 3.5 / 4.5 / 5.5 / 6.5 % | Under 0.5 / 1.5 / 2.5 / 3.5 / 4.5 / 5.5 / 6.5 % |
-|---|---|---|---|---|---|---|---|---|---|
-| 18:00 | Greece - Super League | Atromitos v AEK | NO BET (model not profitable in this league) | - | ⭐⭐ Under 4.5 goals · 87% · bet at 1.19+ | 0-1 | 18 / 29 / 53 | 89 / 71 / 44 / 23 / 10 / 4 / 1 | 11 / 29 / 56 / 77 / 90 / 96 / 99 |
 
 ### Thursday 17 December (19 matches)
 
