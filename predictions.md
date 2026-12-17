@@ -1,5 +1,5 @@
 # Football predictions — day by day
-_Updated Thu 17 Dec 2026 00:23 (Africa/Douala time). Bankroll for stakes: 100.00_
+_Updated Thu 17 Dec 2026 12:33 (Africa/Douala time). Bankroll for stakes: 100.00_
 
 ## 🟢 Safe goals picks — Under 4.5 / 5.5 / 6.5 85%+, Over 0.5 / 1.5 98%+, BTTS 96%+
 
@@ -7,26 +7,26 @@ _Safest first. 💚 = 1xBet pays at least the fair minimum._
 
 ### Thursday 17 December (18 matches)
 
-1. 21:00 · **Nordsjælland v KuPS Kuopio** (UEFA Conference League) — Over/Under → Under 6.5 · 91%
-2. 21:00 · **Twente v Kairat Almaty** (UEFA Conference League) — Over/Under → Under 6.5 · 91%
-3. 21:00 · **Borac v Riga** (UEFA Conference League) — Over/Under → Under 5.5 · 91%
-4. 21:00 · **U. Craiova v Copenhagen** (UEFA Conference League) — Over/Under → Under 5.5 · 91%
-5. 21:00 · **Pafos v Hearts** (UEFA Conference League) — Over/Under → Under 5.5 · 91%
-6. 21:00 · **Panathinaikos v Brighton** (UEFA Conference League) — Over/Under → Under 5.5 · 91%
-7. 21:00 · **Gent v Brann** (UEFA Conference League) — Over/Under → Under 5.5 · 90%
+1. 21:00 · **Twente v Kairat Almaty** (UEFA Conference League) — Over/Under → Under 6.5 · 91%
+2. 21:00 · **U. Craiova v Copenhagen** (UEFA Conference League) — Over/Under → Under 5.5 · 91%
+3. 21:00 · **Nordsjælland v KuPS Kuopio** (UEFA Conference League) — Over/Under → Under 6.5 · 91%
+4. 21:00 · **Pafos v Hearts** (UEFA Conference League) — Over/Under → Under 5.5 · 91%
+5. 21:00 · **Borac v Riga** (UEFA Conference League) — Over/Under → Under 5.5 · 91%
+6. 21:00 · **Gent v Brann** (UEFA Conference League) — Over/Under → Under 5.5 · 91%
+7. 21:00 · **Panathinaikos v Brighton** (UEFA Conference League) — Over/Under → Under 5.5 · 90%
 8. 21:00 · **Midtjylland v Hajduk Split** (UEFA Conference League) — Over/Under → Under 5.5 · 90%
 9. 21:00 · **Braga v Egnatia** (UEFA Conference League) — Over/Under → Under 5.5 · 89%
 10. 21:00 · **Crvena Zvezda v Trabzonspor** (UEFA Conference League) — Over/Under → Under 5.5 · 89%
-11. 21:00 · **CSKA Sofia v Thun** (UEFA Conference League) — Over/Under → Under 5.5 · 89%
+11. 21:00 · **CSKA Sofia v Thun** (UEFA Conference League) — Over/Under → Under 5.5 · 88%
 12. 21:00 · **Inter Escaldes v Aarhus** (UEFA Conference League) — Over/Under → Under 5.5 · 88%
 13. 21:00 · **Ajax v Getafe** (UEFA Conference League) — Over/Under → Under 5.5 · 88%
 14. 21:00 · **Lugano v Sint-Truidense** (UEFA Conference League) — Over/Under → Under 5.5 · 88%
-15. 21:00 · **Jablonec v Iberia Tbilisi** (UEFA Conference League) — Over/Under → Under 4.5 · 86%
-16. 21:00 · **Crewe v Salford** (England - League Two) — Over/Under → Under 4.5 · 86%
-17. 21:00 · **Kauno Žalgiris v Freiburg** (UEFA Conference League) — Over/Under → Under 5.5 · 86%
+15. 21:00 · **Kauno Žalgiris v Freiburg** (UEFA Conference League) — Over/Under → Under 5.5 · 87%
+16. 21:00 · **Jablonec v Iberia Tbilisi** (UEFA Conference League) — Over/Under → Under 4.5 · 87%
+17. 21:00 · **Crewe v Salford** (England - League Two) — Over/Under → Under 4.5 · 86%
 18. 21:00 · **Atalanta v Mjällby** (UEFA Conference League) — Over/Under → Under 5.5 · 85%
 
-🎟️ One ticket with the top matches — top 2: 83% · top 3: 76% · top 5: 62% · top 8: 46% · top 10: 36%
+🎟️ One ticket with the top matches — top 2: 83% · top 3: 75% · top 5: 62% · top 8: 45% · top 10: 36%
 
 ### Friday 18 December (8 matches)
 
@@ -168,17 +168,17 @@ _Only 85%+ picks, backed by bookmaker odds (or 88%+ without), with no key player
 ### Thursday 17 December
 
 1. 21:00 · **Monaco v L. Red Imps** (UEFA Conference League)  
-   ✅ **BET: Over/Under (total goals) → Over 1.5** — only if odds are **1.13+** (92% chance)
+   ✅ **BET: Over/Under (total goals) → Over 1.5** — only if odds are **1.12+** (92% chance)
 2. 21:00 · **Nordsjælland v KuPS Kuopio** (UEFA Conference League)  
-   ✅ **BET: Double Chance → 1X (Nordsjælland or draw)** — only if odds are **1.13+** (91% chance)
+   ✅ **BET: Double Chance → 1X (Nordsjælland or draw)** — only if odds are **1.12+** (92% chance)
 3. 21:00 · **Kauno Žalgiris v Freiburg** (UEFA Conference League)  
-   ✅ **BET: Freiburg total goals → Over 0.5** — only if odds are **1.15+** (90% chance)
+   ✅ **BET: Double Chance → X2 (Freiburg or draw)** — only if odds are **1.14+** (90% chance)
 4. 21:00 · **Twente v Kairat Almaty** (UEFA Conference League)  
-   ✅ **BET: Twente total goals → Over 0.5** — only if odds are **1.15+** (89% chance)
+   ✅ **BET: Twente total goals → Over 0.5** — only if odds are **1.15+** (90% chance)
 5. 21:00 · **Atalanta v Mjällby** (UEFA Conference League)  
-   ✅ **BET: Atalanta total goals → Over 0.5** — only if odds are **1.16+** (89% chance)
+   ✅ **BET: Atalanta total goals → Over 0.5** — only if odds are **1.15+** (89% chance)
 
-🎟️ All 5 on one ticket: all 5 win about **60%** of the time (lose about 40%). Take it only if the ticket's total odds are at least **1.95**. A 2-pick ticket (#1 + #2) wins about 83%. In testing on 472 past match days, the top-5 ticket won on 67% of days - it still lost about 1 day in 3.
+🎟️ All 5 on one ticket: all 5 win about **61%** of the time (lose about 39%). Take it only if the ticket's total odds are at least **1.90**. A 2-pick ticket (#1 + #2) wins about 84%. In testing on 472 past match days, the top-5 ticket won on 67% of days - it still lost about 1 day in 3.
 
 ### Friday 18 December
 
@@ -246,23 +246,23 @@ _✅ = passes all checks (same as 'Your bets'); ⚠️ = riskier._
 ### Thursday 17 December (19 matches)
 
 - ✅ 21:00 · **Monaco v L. Red Imps** (UEFA Conference League) — BET: Over/Under (total goals) → Over 1.5 · 92%
-- ✅ 21:00 · **Nordsjælland v KuPS Kuopio** (UEFA Conference League) — BET: Double Chance → 1X (Nordsjælland or draw) · 91%
-- ✅ 21:00 · **Kauno Žalgiris v Freiburg** (UEFA Conference League) — BET: Freiburg total goals → Over 0.5 · 90%
-- ✅ 21:00 · **Twente v Kairat Almaty** (UEFA Conference League) — BET: Twente total goals → Over 0.5 · 89%
+- ✅ 21:00 · **Nordsjælland v KuPS Kuopio** (UEFA Conference League) — BET: Double Chance → 1X (Nordsjælland or draw) · 92%
+- ✅ 21:00 · **Kauno Žalgiris v Freiburg** (UEFA Conference League) — BET: Double Chance → X2 (Freiburg or draw) · 90%
+- ✅ 21:00 · **Twente v Kairat Almaty** (UEFA Conference League) — BET: Twente total goals → Over 0.5 · 90%
 - ✅ 21:00 · **Atalanta v Mjällby** (UEFA Conference League) — BET: Atalanta total goals → Over 0.5 · 89%
-- ✅ 21:00 · **Jablonec v Iberia Tbilisi** (UEFA Conference League) — BET: Over/Under (total goals) → Under 4.5 · 86%
-- ✅ 21:00 · **Braga v Egnatia** (UEFA Conference League) — BET: Double Chance → 1X (Braga or draw) · 86%
+- ✅ 21:00 · **Braga v Egnatia** (UEFA Conference League) — BET: Double Chance → 1X (Braga or draw) · 87%
+- ✅ 21:00 · **Jablonec v Iberia Tbilisi** (UEFA Conference League) — BET: Over/Under (total goals) → Under 4.5 · 87%
 - ✅ 21:00 · **Crewe v Salford** (England - League Two) — BET: Over/Under (total goals) → Under 4.5 · 86%
-- ✅ 21:00 · **Ajax v Getafe** (UEFA Conference League) — BET: Ajax total goals → Over 0.5 · 85%
-- ✅ 21:00 · **Inter Escaldes v Aarhus** (UEFA Conference League) — BET: Aarhus total goals → Over 0.5 · 85%
-- ⚠️ 21:00 · **Midtjylland v Hajduk Split** (UEFA Conference League) — BET: Midtjylland total goals → Over 0.5 · 84%
-- ⚠️ 21:00 · **Borac v Riga** (UEFA Conference League) — BET: Over/Under (total goals) → Under 4.5 · 84%
-- ⚠️ 21:00 · **Pafos v Hearts** (UEFA Conference League) — BET: Over/Under (total goals) → Under 4.5 · 83%
-- ⚠️ 21:00 · **CSKA Sofia v Thun** (UEFA Conference League) — BET: CSKA Sofia total goals → Over 0.5 · 83%
+- ✅ 21:00 · **Ajax v Getafe** (UEFA Conference League) — BET: Ajax total goals → Over 0.5 · 86%
+- ✅ 21:00 · **Inter Escaldes v Aarhus** (UEFA Conference League) — BET: Aarhus total goals → Over 0.5 · 86%
+- ⚠️ 21:00 · **Midtjylland v Hajduk Split** (UEFA Conference League) — BET: Midtjylland total goals → Over 0.5 · 85%
+- ⚠️ 21:00 · **CSKA Sofia v Thun** (UEFA Conference League) — BET: CSKA Sofia total goals → Over 0.5 · 84%
 - ⚠️ 21:00 · **U. Craiova v Copenhagen** (UEFA Conference League) — BET: Over/Under (total goals) → Under 4.5 · 83%
-- ⚠️ 21:00 · **Panathinaikos v Brighton** (UEFA Conference League) — BET: Over/Under (total goals) → Under 4.5 · 83%
-- ⚠️ 21:00 · **Gent v Brann** (UEFA Conference League) — BET: Over/Under (total goals) → Under 4.5 · 82%
-- ⚠️ 21:00 · **Crvena Zvezda v Trabzonspor** (UEFA Conference League) — BET: Over/Under (total goals) → Under 4.5 · 80%
+- ⚠️ 21:00 · **Pafos v Hearts** (UEFA Conference League) — BET: Over/Under (total goals) → Under 4.5 · 83%
+- ⚠️ 21:00 · **Borac v Riga** (UEFA Conference League) — BET: Over/Under (total goals) → Under 4.5 · 83%
+- ⚠️ 21:00 · **Gent v Brann** (UEFA Conference League) — BET: Over/Under (total goals) → Under 4.5 · 83%
+- ⚠️ 21:00 · **Panathinaikos v Brighton** (UEFA Conference League) — BET: Over/Under (total goals) → Under 4.5 · 82%
+- ⚠️ 21:00 · **Crvena Zvezda v Trabzonspor** (UEFA Conference League) — BET: Over/Under (total goals) → Under 4.5 · 79%
 - ⚠️ 21:00 · **Lugano v Sint-Truidense** (UEFA Conference League) — BET: Over/Under (total goals) → Over 1.5 · 79%
 
 ### Friday 18 December (8 matches)
@@ -444,16 +444,16 @@ No bets this week - the prices are fair. That is normal.
 ## 🎯 Strongest best picks (🔒 Banker + ⭐⭐⭐ Strong, same safety checks as 'Your bets'; won ~91% in testing)
 
 **Thursday 17 December**
-- 21:00 · **Monaco v L. Red Imps** (UEFA Conference League) — 🔒 Over 1.5 goals · 92% · bet at 1.13+  
-  📝 Open the 'Total goals' (Over/Under) market and choose 'Over 1.5'. You WIN if the match has 2 or more goals in total (both teams added together). You LOSE if it has 0 or 1 goal. Only place it if your bookmaker's odds for this choice are 1.13 or higher.
-- 21:00 · **Nordsjælland v KuPS Kuopio** (UEFA Conference League) — 🔒 Nordsjælland or draw · 91% · bet at 1.13+  
-  📝 Open the 'Double chance' market and choose '1X' (Nordsjælland or draw). You WIN if Nordsjælland wins OR it is a draw. You LOSE only if KuPS Kuopio wins. Only place it if your bookmaker's odds for this choice are 1.13 or higher.
-- 21:00 · **Kauno Žalgiris v Freiburg** (UEFA Conference League) — ⭐⭐⭐ Freiburg to score · 90% · bet at 1.15+  
-  📝 Open the 'Freiburg total goals' (team goals) market and choose 'Over 0.5' (some bookmakers call it 'Freiburg to score: Yes'). You WIN if Freiburg scores at least 1 goal - the final result does not matter. You LOSE only if Freiburg scores 0. Only place it if your bookmaker's odds for this choice are 1.15 or higher.
-- 21:00 · **Twente v Kairat Almaty** (UEFA Conference League) — ⭐⭐⭐ Twente to score · 89% · bet at 1.15+  
+- 21:00 · **Monaco v L. Red Imps** (UEFA Conference League) — 🔒 Over 1.5 goals · 92% · bet at 1.12+  
+  📝 Open the 'Total goals' (Over/Under) market and choose 'Over 1.5'. You WIN if the match has 2 or more goals in total (both teams added together). You LOSE if it has 0 or 1 goal. Only place it if your bookmaker's odds for this choice are 1.12 or higher.
+- 21:00 · **Nordsjælland v KuPS Kuopio** (UEFA Conference League) — 🔒 Nordsjælland or draw · 92% · bet at 1.12+  
+  📝 Open the 'Double chance' market and choose '1X' (Nordsjælland or draw). You WIN if Nordsjælland wins OR it is a draw. You LOSE only if KuPS Kuopio wins. Only place it if your bookmaker's odds for this choice are 1.12 or higher.
+- 21:00 · **Kauno Žalgiris v Freiburg** (UEFA Conference League) — 🔒 Freiburg or draw · 90% · bet at 1.14+  
+  📝 Open the 'Double chance' market and choose 'X2' (Freiburg or draw). You WIN if Freiburg wins OR it is a draw. You LOSE only if Kauno Žalgiris wins. Only place it if your bookmaker's odds for this choice are 1.14 or higher.
+- 21:00 · **Twente v Kairat Almaty** (UEFA Conference League) — ⭐⭐⭐ Twente to score · 90% · bet at 1.15+  
   📝 Open the 'Twente total goals' (team goals) market and choose 'Over 0.5' (some bookmakers call it 'Twente to score: Yes'). You WIN if Twente scores at least 1 goal - the final result does not matter. You LOSE only if Twente scores 0. Only place it if your bookmaker's odds for this choice are 1.15 or higher.
-- 21:00 · **Atalanta v Mjällby** (UEFA Conference League) — ⭐⭐⭐ Atalanta to score · 89% · bet at 1.16+  
-  📝 Open the 'Atalanta total goals' (team goals) market and choose 'Over 0.5' (some bookmakers call it 'Atalanta to score: Yes'). You WIN if Atalanta scores at least 1 goal - the final result does not matter. You LOSE only if Atalanta scores 0. Only place it if your bookmaker's odds for this choice are 1.16 or higher.
+- 21:00 · **Atalanta v Mjällby** (UEFA Conference League) — ⭐⭐⭐ Atalanta to score · 89% · bet at 1.15+  
+  📝 Open the 'Atalanta total goals' (team goals) market and choose 'Over 0.5' (some bookmakers call it 'Atalanta to score: Yes'). You WIN if Atalanta scores at least 1 goal - the final result does not matter. You LOSE only if Atalanta scores 0. Only place it if your bookmaker's odds for this choice are 1.15 or higher.
 
 **Friday 18 December**
 - 21:00 · **West Brom v Sheffield United** (England - Championship) — 🔒 Under 4.5 goals · 90% · bet at 1.14+  
@@ -518,24 +518,24 @@ No bets this week - the prices are fair. That is normal.
 | Time | Competition | Match | Advice | Stake | 🎯 Best pick | Predicted | H / D / A % | Over 0.5 / 1.5 / 2.5 / 3.5 / 4.5 / 5.5 / 6.5 % | Under 0.5 / 1.5 / 2.5 / 3.5 / 4.5 / 5.5 / 6.5 % |
 |---|---|---|---|---|---|---|---|---|---|
 | 21:00 | England - League Two | Crewe v Salford | NO BET (model not profitable in this league) | - | ⭐⭐ Under 4.5 goals · 86% · bet at 1.20+ | 0-1 | 35 / 27 / 37 | 92 / 72 / 46 / 25 / 11 / 4 / 1 | 8 / 28 / 54 / 75 / 89 / 96 / 99 |
-| 21:00 | UEFA Conference League | Twente v Kairat Almaty | Bookmakers: Twente 1.15 · draw 7.75 · Kairat Almaty 15.00. Model: back Twente only at 1.38+ | - | ⭐⭐⭐ Twente to score · 89% · bet at 1.15+ | 2-0 | 75 / 15 / 10 | 96 / 79 / 57 / 35 / 18 / 8 / 3 | 4 / 21 / 43 / 65 / 82 / 92 / 97 |
-| 21:00 | UEFA Conference League | Borac v Riga | Bookmakers: Borac 1.89 · draw 3.75 · Riga 3.75. Model: back Borac only at 1.75+ | - | ⭐ Under 4.5 goals · 84% · bet at 1.23+ | 1-0 | 59 / 23 / 18 | 91 / 66 / 41 / 20 / 8 / 3 / 1 | 9 / 34 / 59 / 80 / 92 / 97 / 99 |
-| 21:00 | UEFA Conference League | U. Craiova v Copenhagen | Bookmakers: U. Craiova 2.42 · draw 3.38 · Copenhagen 2.83. Model: back U. Craiova only at 2.36+ | - | ⭐ Under 4.5 goals · 83% · bet at 1.24+ | 1-0 | 44 / 23 / 33 | 95 / 77 / 54 / 32 / 16 / 7 / 3 | 5 / 23 / 46 / 68 / 84 / 93 / 97 |
-| 21:00 | UEFA Conference League | Braga v Egnatia | Bookmakers: Braga 1.21 · draw 6.30 · Egnatia 13.00. Model: back Braga only at 1.56+ | - | ⭐⭐ Braga or draw · 86% · bet at 1.19+ | 1-0 | 66 / 20 / 13 | 92 / 70 / 45 / 24 / 10 / 4 / 1 | 8 / 30 / 55 / 76 / 90 / 96 / 99 |
-| 21:00 | UEFA Conference League | Nordsjælland v KuPS Kuopio | Bookmakers: Nordsjælland 1.12 · draw 9.00 · KuPS Kuopio 18.10. Model: back Nordsjælland only at 1.28+ | - | 🔒 Nordsjælland or draw · 91% · bet at 1.13+ | 2-0 | 81 / 13 / 6 | 95 / 78 / 55 / 33 / 17 / 7 / 3 | 5 / 22 / 45 / 67 / 83 / 93 / 97 |
-| 21:00 | UEFA Conference League | Lugano v Sint-Truidense | Bookmakers: Lugano 2.12 · draw 3.75 · Sint-Truidense 3.12. Model: back Sint-Truidense only at 2.26+ | - | ⭐ Over 1.5 goals · 79% · bet at 1.31+ | 1-2 | 32 / 22 / 45 | 96 / 80 / 59 / 36 / 19 / 9 / 4 | 4 / 20 / 41 / 64 / 81 / 91 / 96 |
-| 21:00 | UEFA Conference League | Inter Escaldes v Aarhus | Bookmakers: Inter Escaldes 5.80 · draw 4.45 · Aarhus 1.50. Model: back Aarhus only at 1.57+ | - | ⭐⭐ Aarhus to score · 85% · bet at 1.21+ | 0-1 | 16 / 18 / 66 | 96 / 80 / 58 / 36 / 19 / 9 / 3 | 4 / 20 / 42 / 64 / 81 / 91 / 97 |
-| 21:00 | UEFA Conference League | Jablonec v Iberia Tbilisi | Bookmakers: Jablonec 1.43 · draw 4.65 · Iberia Tbilisi 7.00. Model: back Jablonec only at 1.87+ | - | ⭐⭐ Under 4.5 goals · 86% · bet at 1.19+ | 1-0 | 55 / 28 / 17 | 85 / 54 / 28 / 11 / 4 / 1 / 0 | 15 / 46 / 72 / 89 / 96 / 99 / 100 |
-| 21:00 | UEFA Conference League | Pafos v Hearts | Bookmakers: Pafos 2.30 · draw 3.75 · Hearts 2.81. Model: back Pafos only at 1.90+ | - | ⭐ Under 4.5 goals · 83% · bet at 1.24+ | 1-0 | 54 / 25 / 21 | 91 / 66 / 40 / 20 / 8 / 3 / 1 | 9 / 34 / 60 / 80 / 92 / 97 / 99 |
-| 21:00 | UEFA Conference League | CSKA Sofia v Thun | Bookmakers: CSKA Sofia 1.68 · draw 4.06 · Thun 4.66. Model: back CSKA Sofia only at 1.72+ | - | ⭐ CSKA Sofia to score · 83% · bet at 1.24+ | 1-0 | 60 / 20 / 20 | 95 / 78 / 56 / 34 / 17 / 8 / 3 | 5 / 22 / 44 / 66 / 83 / 92 / 97 |
-| 21:00 | UEFA Conference League | Gent v Brann | Bookmakers: Gent 1.65 · draw 4.15 · Brann 4.65. Model: back Gent only at 2.32+ | - | ⭐ Under 4.5 goals · 82% · bet at 1.25+ | 1-0 | 44 / 26 / 30 | 91 / 67 / 42 / 21 / 9 / 3 / 1 | 9 / 33 / 58 / 79 / 91 / 97 / 99 |
-| 21:00 | UEFA Conference League | Crvena Zvezda v Trabzonspor | Bookmakers: Crvena Zvezda 2.21 · draw 3.55 · Trabzonspor 3.00. Model: back Trabzonspor only at 2.31+ | - | ⭐ Under 4.5 goals · 80% · bet at 1.29+ | 0-1 | 33 / 23 / 45 | 96 / 78 / 56 / 34 / 17 / 8 / 3 | 4 / 22 / 44 / 66 / 83 / 92 / 97 |
-| 21:00 | UEFA Conference League | Midtjylland v Hajduk Split | Bookmakers: Midtjylland 1.55 · draw 4.30 · Hajduk Split 5.60. Model: back Midtjylland only at 1.48+ | - | ⭐ Midtjylland to score · 84% · bet at 1.22+ | 1-0 | 70 / 18 / 12 | 94 / 75 / 51 / 29 / 14 / 6 / 2 | 6 / 25 / 49 / 71 / 86 / 94 / 98 |
-| 21:00 | UEFA Conference League | Monaco v L. Red Imps | Bookmakers: Monaco 1.03 · draw 17.00 · L. Red Imps 46.00. Model: back Monaco only at 1.08+ | - | 🔒 Over 1.5 goals · 92% · bet at 1.13+ | 4-0 | 95 / 3 / 1 | 100 / 97 / 90 / 77 / 61 / 43 / 28 | 0 / 3 / 10 / 23 / 39 / 57 / 72 |
-| 21:00 | UEFA Conference League | Ajax v Getafe | Bookmakers: Ajax 1.43 · draw 4.70 · Getafe 6.83. Model: back Ajax only at 1.64+ | - | ⭐⭐ Ajax to score · 85% · bet at 1.21+ | 1-0 | 63 / 19 / 18 | 96 / 80 / 58 / 36 / 19 / 9 / 3 | 4 / 20 / 42 / 64 / 81 / 91 / 97 |
-| 21:00 | UEFA Conference League | Atalanta v Mjällby | Bookmakers: Atalanta 1.18 · draw 7.30 · Mjällby 13.25. Model: back Atalanta only at 1.39+ | - | ⭐⭐⭐ Atalanta to score · 89% · bet at 1.16+ | 2-0 | 74 / 16 / 10 | 95 / 79 / 57 / 34 / 18 / 8 / 3 | 5 / 21 / 43 / 66 / 82 / 92 / 97 |
-| 21:00 | UEFA Conference League | Kauno Žalgiris v Freiburg | Bookmakers: Kauno Žalgiris 12.00 · draw 6.37 · Freiburg 1.22. Model: back Freiburg only at 1.26+ | - | ⭐⭐⭐ Freiburg to score · 90% · bet at 1.15+ | 0-2 | 7 / 12 / 82 | 97 / 85 / 67 / 45 / 26 / 13 / 6 | 3 / 15 / 33 / 55 / 74 / 87 / 94 |
-| 21:00 | UEFA Conference League | Panathinaikos v Brighton | Bookmakers: Panathinaikos 4.20 · draw 3.70 · Brighton 1.85. Model: back Brighton only at 1.73+ | - | ⭐ Under 4.5 goals · 83% · bet at 1.25+ | 0-1 | 20 / 21 / 60 | 95 / 76 / 53 / 31 / 15 / 6 / 2 | 5 / 24 / 47 / 69 / 85 / 94 / 98 |
+| 21:00 | UEFA Conference League | Twente v Kairat Almaty | Bookmakers: Twente 1.14 · draw 8.75 · Kairat Almaty 16.00. Model: back Twente only at 1.38+ | - | ⭐⭐⭐ Twente to score · 90% · bet at 1.15+ | 2-0 | 75 / 15 / 10 | 96 / 79 / 57 / 35 / 18 / 8 / 3 | 4 / 21 / 43 / 65 / 82 / 92 / 97 |
+| 21:00 | UEFA Conference League | Borac v Riga | Bookmakers: Borac 1.90 · draw 3.78 · Riga 3.75. Model: back Borac only at 1.75+ | - | ⭐ Under 4.5 goals · 83% · bet at 1.24+ | 1-0 | 59 / 23 / 18 | 91 / 66 / 41 / 20 / 8 / 3 / 1 | 9 / 34 / 59 / 80 / 92 / 97 / 99 |
+| 21:00 | UEFA Conference League | U. Craiova v Copenhagen | Bookmakers: U. Craiova 2.38 · draw 3.36 · Copenhagen 2.94. Model: back U. Craiova only at 2.36+ | - | ⭐ Under 4.5 goals · 83% · bet at 1.24+ | 1-0 | 44 / 23 / 33 | 95 / 77 / 54 / 32 / 16 / 7 / 3 | 5 / 23 / 46 / 68 / 84 / 93 / 97 |
+| 21:00 | UEFA Conference League | Braga v Egnatia | Bookmakers: Braga 1.20 · draw 6.58 · Egnatia 13.75. Model: back Braga only at 1.56+ | - | ⭐⭐ Braga or draw · 87% · bet at 1.19+ | 1-0 | 66 / 20 / 13 | 92 / 70 / 45 / 24 / 10 / 4 / 1 | 8 / 30 / 55 / 76 / 90 / 96 / 99 |
+| 21:00 | UEFA Conference League | Nordsjælland v KuPS Kuopio | Bookmakers: Nordsjælland 1.09 · draw 10.50 · KuPS Kuopio 22.53. Model: back Nordsjælland only at 1.28+ | - | 🔒 Nordsjælland or draw · 92% · bet at 1.12+ | 2-0 | 81 / 13 / 6 | 95 / 78 / 55 / 33 / 17 / 7 / 3 | 5 / 22 / 45 / 67 / 83 / 93 / 97 |
+| 21:00 | UEFA Conference League | Lugano v Sint-Truidense | Bookmakers: Lugano 2.22 · draw 3.73 · Sint-Truidense 3.00. Model: back Sint-Truidense only at 2.26+ | - | ⭐ Over 1.5 goals · 79% · bet at 1.31+ | 1-2 | 32 / 22 / 45 | 96 / 80 / 59 / 36 / 19 / 9 / 4 | 4 / 20 / 41 / 64 / 81 / 91 / 96 |
+| 21:00 | UEFA Conference League | Inter Escaldes v Aarhus | Bookmakers: Inter Escaldes 6.30 · draw 4.70 · Aarhus 1.45. Model: back Aarhus only at 1.57+ | - | ⭐⭐ Aarhus to score · 86% · bet at 1.20+ | 0-1 | 16 / 18 / 66 | 96 / 80 / 58 / 36 / 19 / 9 / 3 | 4 / 20 / 42 / 64 / 81 / 91 / 97 |
+| 21:00 | UEFA Conference League | Jablonec v Iberia Tbilisi | Bookmakers: Jablonec 1.41 · draw 4.67 · Iberia Tbilisi 7.21. Model: back Jablonec only at 1.87+ | - | ⭐⭐ Under 4.5 goals · 87% · bet at 1.19+ | 1-0 | 55 / 28 / 17 | 85 / 54 / 28 / 11 / 4 / 1 / 0 | 15 / 46 / 72 / 89 / 96 / 99 / 100 |
+| 21:00 | UEFA Conference League | Pafos v Hearts | Bookmakers: Pafos 2.46 · draw 3.75 · Hearts 2.61. Model: back Pafos only at 1.90+ | - | ⭐ Under 4.5 goals · 83% · bet at 1.24+ | 1-0 | 54 / 25 / 21 | 91 / 66 / 40 / 20 / 8 / 3 / 1 | 9 / 34 / 60 / 80 / 92 / 97 / 99 |
+| 21:00 | UEFA Conference League | CSKA Sofia v Thun | Bookmakers: CSKA Sofia 1.65 · draw 4.15 · Thun 4.75. Model: back CSKA Sofia only at 1.72+ | - | ⭐ CSKA Sofia to score · 84% · bet at 1.23+ | 1-0 | 60 / 20 / 20 | 95 / 78 / 56 / 34 / 17 / 8 / 3 | 5 / 22 / 44 / 66 / 83 / 92 / 97 |
+| 21:00 | UEFA Conference League | Gent v Brann | Bookmakers: Gent 1.78 · draw 3.89 · Brann 4.24. Model: back Gent only at 2.32+ | - | ⭐ Under 4.5 goals · 83% · bet at 1.24+ | 1-0 | 44 / 26 / 30 | 91 / 67 / 42 / 21 / 9 / 3 / 1 | 9 / 33 / 58 / 79 / 91 / 97 / 99 |
+| 21:00 | UEFA Conference League | Crvena Zvezda v Trabzonspor | Bookmakers: Crvena Zvezda 1.92 · draw 3.75 · Trabzonspor 3.60. Model: back Trabzonspor only at 2.31+ | - | ⭐ Under 4.5 goals · 79% · bet at 1.30+ | 0-1 | 33 / 23 / 45 | 96 / 78 / 56 / 34 / 17 / 8 / 3 | 4 / 22 / 44 / 66 / 83 / 92 / 97 |
+| 21:00 | UEFA Conference League | Midtjylland v Hajduk Split | Bookmakers: Midtjylland 1.46 · draw 4.50 · Hajduk Split 6.48. Model: back Midtjylland only at 1.48+ | - | ⭐ Midtjylland to score · 85% · bet at 1.21+ | 1-0 | 70 / 18 / 12 | 94 / 75 / 51 / 29 / 14 / 6 / 2 | 6 / 25 / 49 / 71 / 86 / 94 / 98 |
+| 21:00 | UEFA Conference League | Monaco v L. Red Imps | Bookmakers: Monaco 1.03 · draw 19.00 · L. Red Imps 48.00. Model: back Monaco only at 1.08+ | - | 🔒 Over 1.5 goals · 92% · bet at 1.12+ | 4-0 | 95 / 3 / 1 | 100 / 97 / 90 / 77 / 61 / 43 / 28 | 0 / 3 / 10 / 23 / 39 / 57 / 72 |
+| 21:00 | UEFA Conference League | Ajax v Getafe | Bookmakers: Ajax 1.43 · draw 4.90 · Getafe 6.85. Model: back Ajax only at 1.64+ | - | ⭐⭐ Ajax to score · 86% · bet at 1.20+ | 1-0 | 63 / 19 / 18 | 96 / 80 / 58 / 36 / 19 / 9 / 3 | 4 / 20 / 42 / 64 / 81 / 91 / 97 |
+| 21:00 | UEFA Conference League | Atalanta v Mjällby | Bookmakers: Atalanta 1.15 · draw 8.10 · Mjällby 16.50. Model: back Atalanta only at 1.39+ | - | ⭐⭐⭐ Atalanta to score · 89% · bet at 1.15+ | 2-0 | 74 / 16 / 10 | 95 / 79 / 57 / 34 / 18 / 8 / 3 | 5 / 21 / 43 / 66 / 82 / 92 / 97 |
+| 21:00 | UEFA Conference League | Kauno Žalgiris v Freiburg | Bookmakers: Kauno Žalgiris 17.00 · draw 6.50 · Freiburg 1.18. Model: back Freiburg only at 1.26+ | - | 🔒 Freiburg or draw · 90% · bet at 1.14+ | 0-2 | 7 / 12 / 82 | 97 / 85 / 67 / 45 / 26 / 13 / 6 | 3 / 15 / 33 / 55 / 74 / 87 / 94 |
+| 21:00 | UEFA Conference League | Panathinaikos v Brighton | Bookmakers: Panathinaikos 4.10 · draw 3.70 · Brighton 1.88. Model: back Brighton only at 1.73+ | - | ⭐ Under 4.5 goals · 82% · bet at 1.25+ | 0-1 | 20 / 21 / 60 | 95 / 76 / 53 / 31 / 15 / 6 / 2 | 5 / 24 / 47 / 69 / 85 / 94 / 98 |
 
 ### Friday 18 December (8 matches)
 

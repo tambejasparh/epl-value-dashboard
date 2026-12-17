@@ -1,5 +1,5 @@
 {
- "time": "2026-12-16 23:23 UTC",
+ "time": "2026-12-17 11:33 UTC",
  "key_present": true,
  "active": [
   "soccer_uefa_champs_league",
@@ -10,5 +10,7 @@
  "with_matches_soon": [
   "soccer_uefa_europa_conference_league"
  ],
- "result": "odds still fresh (1.9 h old) - no credits spent"
+ "credits_remaining": "468",
+ "matches_with_odds": 18,
+ "result": "saved odds for 18 matches"
 }
