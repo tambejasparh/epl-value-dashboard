@@ -1,23 +1,9 @@
 # Football predictions — day by day
-_Updated Fri 18 Dec 2026 18:59 (Africa/Douala time). Bankroll for stakes: 100.00_
+_Updated Fri 18 Dec 2026 22:02 (Africa/Douala time). Bankroll for stakes: 100.00_
 
 ## 🟢 Safe goals picks — Under 4.5 / 5.5 / 6.5 85%+, Over 0.5 / 1.5 98%+, BTTS 96%+
 
 _Safest first. 💚 = 1xBet pays at least the fair minimum._
-
-### Friday 18 December (9 matches)
-
-1. 20:45 · **Cambridge v Stevenage** (England - League One) — Over/Under → Under 4.5 · 92%
-2. 20:00 · **Telstar v Willem II** (Netherlands - Eredivisie) — Over/Under → Under 5.5 · 92%
-3. 21:00 · **West Brom v Sheffield United** (England - Championship) — Over/Under → Under 4.5 · 90%
-4. 20:30 · **Queens Park v Raith Rvs** (Scotland - Championship) — Over/Under → Under 4.5 · 90%
-5. 20:45 · **Lecce v Inter** (Italy - Serie A) — Over/Under → Under 5.5 · 89%
-6. 20:30 · **Bayern Munich v Werder Bremen** (Germany - Bundesliga) — Over/Under → Under 6.5 · 88%
-7. 20:30 · **Verona v Cremonese** (Italy - Serie B) — Over/Under → Under 4.5 · 86%
-8. 20:45 · **Fylde v Southend** (England - National League) — Over/Under → Under 5.5 · 86%
-9. 20:45 · **Antwerp v Oud-Heverlee Leuven** (Belgium - Pro League) — Over/Under → Under 4.5 · 85%
-
-🎟️ One ticket with the top matches — top 2: 84% · top 3: 76% · top 5: 61% · top 8: 39%
 
 ### Saturday 19 December (116 matches)
 
@@ -220,21 +206,6 @@ _Safest first. 💚 = 1xBet pays at least the fair minimum._
 
 _Only 85%+ picks, backed by bookmaker odds (or 88%+ without), with no key player missing for the team you back. Skip a bet if your odds are lower than the number shown._
 
-### Friday 18 December
-
-1. 20:45 · **Cambridge v Stevenage** (England - League One)  
-   ✅ **BET: Over/Under (total goals) → Under 4.5** — only if odds are **1.12+** (92% chance)
-2. 20:30 · **Bayern Munich v Werder Bremen** (Germany - Bundesliga)  
-   ✅ **BET: Over/Under (total goals) → Over 1.5** — only if odds are **1.12+** (92% chance)
-3. 20:45 · **Lecce v Inter** (Italy - Serie A)  
-   ✅ **BET: Inter total goals → Over 0.5** — only if odds are **1.14+** (91% chance)
-4. 21:00 · **West Brom v Sheffield United** (England - Championship)  
-   ✅ **BET: Over/Under (total goals) → Under 4.5** — only if odds are **1.14+** (90% chance)
-5. 20:30 · **Queens Park v Raith Rvs** (Scotland - Championship)  
-   ✅ **BET: Over/Under (total goals) → Under 4.5** — only if odds are **1.14+** (90% chance)
-
-🎟️ All 5 on one ticket: all 5 win about **62%** of the time (lose about 38%). Take it only if the ticket's total odds are at least **1.87**. A 2-pick ticket (#1 + #2) wins about 84%. In testing on 472 past match days, the top-5 ticket won on 67% of days - it still lost about 1 day in 3.
-
 ### Saturday 19 December
 
 1. 14:00 · **Sabadell v Las Palmas** (Spain - Segunda Division)  
@@ -288,18 +259,6 @@ _Only 85%+ picks, backed by bookmaker odds (or 88%+ without), with no key player
 ## 📋 Every match: what to bet (whatever the odds)
 
 _✅ = passes all checks (same as 'Your bets'); ⚠️ = riskier._
-
-### Friday 18 December (9 matches)
-
-- ✅ 20:45 · **Cambridge v Stevenage** (England - League One) — BET: Over/Under (total goals) → Under 4.5 · 92%
-- ✅ 20:30 · **Bayern Munich v Werder Bremen** (Germany - Bundesliga) — BET: Over/Under (total goals) → Over 1.5 · 92%
-- ✅ 20:45 · **Lecce v Inter** (Italy - Serie A) — BET: Inter total goals → Over 0.5 · 91%
-- ✅ 21:00 · **West Brom v Sheffield United** (England - Championship) — BET: Over/Under (total goals) → Under 4.5 · 90%
-- ✅ 20:30 · **Queens Park v Raith Rvs** (Scotland - Championship) — BET: Over/Under (total goals) → Under 4.5 · 90%
-- ✅ 20:45 · **Fylde v Southend** (England - National League) — BET: Over/Under (total goals) → Over 1.5 · 86%
-- ✅ 20:30 · **Verona v Cremonese** (Italy - Serie B) — BET: Over/Under (total goals) → Under 4.5 · 86%
-- ✅ 20:00 · **Telstar v Willem II** (Netherlands - Eredivisie) — BET: Telstar total goals → Over 0.5 · 86%
-- ✅ 20:45 · **Antwerp v Oud-Heverlee Leuven** (Belgium - Pro League) — BET: Over/Under (total goals) → Under 4.5 · 85%
 
 ### Saturday 19 December (116 matches)
 
@@ -496,8 +455,17 @@ _✅ = passes all checks (same as 'Your bets'); ⚠️ = riskier._
 
 ⏳ No finished results for this day yet.
 
+- ✅ 20:45 · **Cambridge v Stevenage** — Over/Under (total goals) → Under 4.5 (92%) → ⏳ playing / waiting for result
+- ✅ 20:30 · **Bayern Munich v Werder Bremen** — Over/Under (total goals) → Over 1.5 (92%) → ⏳ playing / waiting for result
+- ✅ 20:45 · **Lecce v Inter** — Inter total goals → Over 0.5 (91%) → ⏳ playing / waiting for result
+- ✅ 21:00 · **West Brom v Sheffield United** — Over/Under (total goals) → Under 4.5 (90%) → ⏳ playing / waiting for result
+- ✅ 20:30 · **Queens Park v Raith Rvs** — Over/Under (total goals) → Under 4.5 (90%) → ⏳ playing / waiting for result
 - ✅ 18:30 · **Frosinone v Lazio** — Over/Under (total goals) → Over 1.5 (88%) → ⏳ playing / waiting for result
 - ✅ 18:00 · **Kasimpasa v Fenerbahce** — Fenerbahce total goals → Over 0.5 (87%) → ⏳ playing / waiting for result
+- ✅ 20:45 · **Fylde v Southend** — Over/Under (total goals) → Over 1.5 (86%) → ⏳ playing / waiting for result
+- ✅ 20:30 · **Verona v Cremonese** — Over/Under (total goals) → Under 4.5 (86%) → ⏳ playing / waiting for result
+- ✅ 20:00 · **Telstar v Willem II** — Telstar total goals → Over 0.5 (86%) → ⏳ playing / waiting for result
+- ✅ 20:45 · **Antwerp v Oud-Heverlee Leuven** — Over/Under (total goals) → Under 4.5 (85%) → ⏳ playing / waiting for result
 - ⚠️ 18:30 · **Nurnberg v Osnabruck** — Nurnberg total goals → Over 0.5 (84%) → ⏳ playing / waiting for result
 - ⚠️ 18:30 · **Cottbus v Holstein Kiel** — Over/Under (total goals) → Over 1.5 (83%) → ⏳ playing / waiting for result
 - ⚠️ 18:00 · **Amedspor v Goztep** — Over/Under (total goals) → Under 4.5 (82%) → ⏳ playing / waiting for result
@@ -534,18 +502,6 @@ Results: **3 of 3 bets won** (100%) · ✅ checked bets: **1 of 1 won**
 - ⚠️ 11:00 · **Gamba Osaka v Kashiwa Reysol** — Over/Under (total goals) → Under 4.5 (87%) → ✅ WON 1-0
 - ✅ 18:00 · **Atromitos v AEK** — Over/Under (total goals) → Under 4.5 (87%) → ✅ WON 0-3
 
-### Tuesday 15 December
-
-Results: **6 of 7 bets won** (86%) · ✅ checked bets: **3 of 4 won**
-
-- ✅ 20:45 · **Colchester v Port Vale** — Over/Under (total goals) → Under 4.5 (90%) → ✅ WON 2-1
-- ✅ 20:45 · **Peterboro v Notts County** — Over/Under (total goals) → Under 4.5 (89%) → ❌ LOST 1-4
-- ✅ 20:45 · **Dunfermline v Morton** — Double Chance → 1X (Dunfermline or draw) (87%) → ✅ WON 1-0
-- ✅ 20:45 · **Spartans v Dumbarton** — Spartans total goals → Over 0.5 (86%) → ✅ WON 3-2
-- ⚠️ 20:45 · **Barnsley v Milton Keynes Dons** — Over/Under (total goals) → Over 1.5 (84%) → ✅ WON 1-1
-- ⚠️ 20:45 · **Doncaster v Oxford** — Over/Under (total goals) → Under 4.5 (83%) → ✅ WON 1-0
-- ⚠️ 20:45 · **Cove Rangers v East Kilbride** — Over/Under (total goals) → Under 4.5 (83%) → ✅ WON 1-2
-
 ## 📈 Live track record of best picks
 
 **1850 of 2141 best picks won (86%)** · ✅ 'Your bets' (passed all checks): 560/637 (88%) · 🔒+⭐⭐⭐ picks: 584/653 (89%) · 218 waiting for results
@@ -574,18 +530,6 @@ Banker 248/277 (90%) · Strong 336/376 (89%) · Good 635/726 (87%) · Fair 631/7
 - 21:00 · Chelsea v Aston Villa (England - Premier League) — **Away Win @ 3.40 (Bet365, edge +4.1%)** — stake 0.4% = 0.43
 
 ## 🎯 Strongest best picks (🔒 Banker + ⭐⭐⭐ Strong, same safety checks as 'Your bets'; won ~91% in testing)
-
-**Friday 18 December**
-- 20:45 · **Cambridge v Stevenage** (England - League One) — 🔒 Under 4.5 goals · 92% · bet at 1.12+  
-  📝 Open the 'Total goals' (Over/Under) market and choose 'Under 4.5'. You WIN if the match has 0, 1, 2, 3 or 4 goals in total (both teams added together). You LOSE if it has 5 or more goals. Only place it if your bookmaker's odds for this choice are 1.12 or higher.
-- 20:30 · **Bayern Munich v Werder Bremen** (Germany - Bundesliga) — 🔒 Over 1.5 goals · 92% · bet at 1.12+  
-  📝 Open the 'Total goals' (Over/Under) market and choose 'Over 1.5'. You WIN if the match has 2 or more goals in total (both teams added together). You LOSE if it has 0 or 1 goal. Only place it if your bookmaker's odds for this choice are 1.12 or higher.
-- 20:45 · **Lecce v Inter** (Italy - Serie A) — 🔒 Inter to score · 91% · bet at 1.14+  
-  📝 Open the 'Inter total goals' (team goals) market and choose 'Over 0.5' (some bookmakers call it 'Inter to score: Yes'). You WIN if Inter scores at least 1 goal - the final result does not matter. You LOSE only if Inter scores 0. Only place it if your bookmaker's odds for this choice are 1.14 or higher.
-- 21:00 · **West Brom v Sheffield United** (England - Championship) — 🔒 Under 4.5 goals · 90% · bet at 1.14+  
-  📝 Open the 'Total goals' (Over/Under) market and choose 'Under 4.5'. You WIN if the match has 0, 1, 2, 3 or 4 goals in total (both teams added together). You LOSE if it has 5 or more goals. Only place it if your bookmaker's odds for this choice are 1.14 or higher.
-- 20:30 · **Queens Park v Raith Rvs** (Scotland - Championship) — 🔒 Under 4.5 goals · 90% · bet at 1.14+  
-  📝 Open the 'Total goals' (Over/Under) market and choose 'Under 4.5'. You WIN if the match has 0, 1, 2, 3 or 4 goals in total (both teams added together). You LOSE if it has 5 or more goals. Only place it if your bookmaker's odds for this choice are 1.14 or higher.
 
 **Saturday 19 December**
 - 14:00 · **Sabadell v Las Palmas** (Spain - Segunda Division) — 🔒 Under 4.5 goals · 92% · bet at 1.12+  
@@ -628,20 +572,6 @@ Banker 248/277 (90%) · Strong 336/376 (89%) · Good 635/726 (87%) · Fair 631/7
   📝 Open the 'Double chance' market and choose '1X' (Sp Lisbon or draw). You WIN if Sp Lisbon wins OR it is a draw. You LOSE only if Estoril wins. Only place it if your bookmaker's odds for this choice are 1.13 or higher.
 
 ## 📅 Every match, day by day
-
-### Friday 18 December (9 matches)
-
-| Time | Competition | Match | Advice | Stake | 🎯 Best pick | Predicted | H / D / A % | Over 0.5 / 1.5 / 2.5 / 3.5 / 4.5 / 5.5 / 6.5 % | Under 0.5 / 1.5 / 2.5 / 3.5 / 4.5 / 5.5 / 6.5 % |
-|---|---|---|---|---|---|---|---|---|---|
-| 20:00 | Netherlands - Eredivisie | Telstar v Willem II | NO BET (model not profitable in this league) | - | ⭐⭐ Telstar to score · 86% · bet at 1.20+ | 2-1 | 57 / 23 / 20 | 95 / 81 / 59 / 37 / 20 / 9 / 4 | 5 / 19 / 41 / 63 / 80 / 91 / 96 |
-| 20:30 | Germany - Bundesliga | Bayern Munich v Werder Bremen | NO BET (model not profitable in this league) | - | 🔒 Over 1.5 goals · 92% · bet at 1.12+ | 3-0 | 82 / 12 / 7 | 98 / 92 / 78 / 59 / 40 / 24 / 12 | 2 / 8 / 22 / 41 / 60 / 76 / 88 |
-| 20:30 | Italy - Serie B | Verona v Cremonese | NO BET (model not profitable in this league) | - | ⭐⭐ Under 4.5 goals · 86% · bet at 1.20+ | 2-1 | 44 / 27 / 29 | 93 / 77 / 52 / 30 / 14 / 6 / 2 | 7 / 23 / 48 / 70 / 86 / 94 / 98 |
-| 20:30 | Scotland - Championship | Queens Park v Raith Rvs | NO BET (model not profitable in this league) | - | 🔒 Under 4.5 goals · 90% · bet at 1.14+ | 0-1 | 24 / 30 / 45 | 89 / 70 / 43 / 22 / 9 / 3 / 1 | 11 / 30 / 57 / 78 / 91 / 97 / 99 |
-| 20:45 | Belgium - Pro League | Antwerp v Oud-Heverlee Leuven | NO BET (model not profitable in this league) | - | ⭐⭐ Under 4.5 goals · 85% · bet at 1.21+ | 1-0 | 48 / 25 / 27 | 93 / 76 / 51 / 29 / 14 / 6 / 2 | 7 / 24 / 49 / 71 / 86 / 94 / 98 |
-| 20:45 | England - League One | Cambridge v Stevenage | NO BET (model not profitable in this league) | - | 🔒 Under 4.5 goals · 92% · bet at 1.12+ | 0-1 | 33 / 30 / 37 | 88 / 64 / 37 / 17 / 7 / 2 / 1 | 12 / 36 / 63 / 83 / 93 / 98 / 99 |
-| 20:45 | England - National League | Fylde v Southend | NO BET (model not profitable in this league) | - | ⭐⭐ Over 1.5 goals · 86% · bet at 1.20+ | 1-2 | 27 / 22 / 51 | 96 / 84 / 63 / 41 / 23 / 11 / 5 | 4 / 16 / 37 / 59 / 77 / 89 / 95 |
-| 20:45 | Italy - Serie A | Lecce v Inter | NO BET (model not profitable in this league) | - | 🔒 Inter to score · 91% · bet at 1.14+ | 0-2 | 13 / 18 / 69 | 96 / 81 / 60 / 37 / 20 / 9 / 4 | 4 / 19 / 40 / 63 / 80 / 91 / 96 |
-| 21:00 | England - Championship | West Brom v Sheffield United | NO BET (price is fair) | - | 🔒 Under 4.5 goals · 90% · bet at 1.14+ | 1-0 | 44 / 28 / 28 | 91 / 70 / 44 / 23 / 10 / 4 / 1 | 9 / 30 / 56 / 77 / 90 / 96 / 99 |
 
 ### Saturday 19 December (116 matches)
 
