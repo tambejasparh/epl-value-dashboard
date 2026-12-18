@@ -1,28 +1,23 @@
 # Football predictions — day by day
-_Updated Fri 18 Dec 2026 16:30 (Africa/Douala time). Bankroll for stakes: 100.00_
+_Updated Fri 18 Dec 2026 18:59 (Africa/Douala time). Bankroll for stakes: 100.00_
 
 ## 🟢 Safe goals picks — Under 4.5 / 5.5 / 6.5 85%+, Over 0.5 / 1.5 98%+, BTTS 96%+
 
 _Safest first. 💚 = 1xBet pays at least the fair minimum._
 
-### Friday 18 December (14 matches)
+### Friday 18 December (9 matches)
 
-1. 18:30 · **Frosinone v Lazio** (Italy - Serie A) — Over/Under → Under 6.5 · 92%
-2. 18:00 · **Amedspor v Goztep** (Turkey - Super Lig) — Over/Under → Under 5.5 · 92%
-3. 20:45 · **Cambridge v Stevenage** (England - League One) — Over/Under → Under 4.5 · 92%
-4. 20:00 · **Telstar v Willem II** (Netherlands - Eredivisie) — Over/Under → Under 5.5 · 92%
-5. 18:30 · **Nurnberg v Osnabruck** (Germany - 2. Bundesliga) — Over/Under → Under 5.5 · 92%
-6. 21:00 · **West Brom v Sheffield United** (England - Championship) — Over/Under → Under 4.5 · 90%
-7. 18:00 · **Kasimpasa v Fenerbahce** (Turkey - Super Lig) — Over/Under → Under 5.5 · 90%
-8. 20:30 · **Queens Park v Raith Rvs** (Scotland - Championship) — Over/Under → Under 4.5 · 90%
-9. 18:30 · **Cottbus v Holstein Kiel** (Germany - 2. Bundesliga) — Over/Under → Under 5.5 · 90%
-10. 20:45 · **Lecce v Inter** (Italy - Serie A) — Over/Under → Under 5.5 · 89%
-11. 20:30 · **Bayern Munich v Werder Bremen** (Germany - Bundesliga) — Over/Under → Under 6.5 · 88%
-12. 20:30 · **Verona v Cremonese** (Italy - Serie B) — Over/Under → Under 4.5 · 86%
-13. 20:45 · **Fylde v Southend** (England - National League) — Over/Under → Under 5.5 · 86%
-14. 20:45 · **Antwerp v Oud-Heverlee Leuven** (Belgium - Pro League) — Over/Under → Under 4.5 · 85%
+1. 20:45 · **Cambridge v Stevenage** (England - League One) — Over/Under → Under 4.5 · 92%
+2. 20:00 · **Telstar v Willem II** (Netherlands - Eredivisie) — Over/Under → Under 5.5 · 92%
+3. 21:00 · **West Brom v Sheffield United** (England - Championship) — Over/Under → Under 4.5 · 90%
+4. 20:30 · **Queens Park v Raith Rvs** (Scotland - Championship) — Over/Under → Under 4.5 · 90%
+5. 20:45 · **Lecce v Inter** (Italy - Serie A) — Over/Under → Under 5.5 · 89%
+6. 20:30 · **Bayern Munich v Werder Bremen** (Germany - Bundesliga) — Over/Under → Under 6.5 · 88%
+7. 20:30 · **Verona v Cremonese** (Italy - Serie B) — Over/Under → Under 4.5 · 86%
+8. 20:45 · **Fylde v Southend** (England - National League) — Over/Under → Under 5.5 · 86%
+9. 20:45 · **Antwerp v Oud-Heverlee Leuven** (Belgium - Pro League) — Over/Under → Under 4.5 · 85%
 
-🎟️ One ticket with the top matches — top 2: 85% · top 3: 78% · top 5: 65% · top 8: 48% · top 10: 38%
+🎟️ One ticket with the top matches — top 2: 84% · top 3: 76% · top 5: 61% · top 8: 39%
 
 ### Saturday 19 December (116 matches)
 
@@ -294,22 +289,17 @@ _Only 85%+ picks, backed by bookmaker odds (or 88%+ without), with no key player
 
 _✅ = passes all checks (same as 'Your bets'); ⚠️ = riskier._
 
-### Friday 18 December (14 matches)
+### Friday 18 December (9 matches)
 
 - ✅ 20:45 · **Cambridge v Stevenage** (England - League One) — BET: Over/Under (total goals) → Under 4.5 · 92%
 - ✅ 20:30 · **Bayern Munich v Werder Bremen** (Germany - Bundesliga) — BET: Over/Under (total goals) → Over 1.5 · 92%
 - ✅ 20:45 · **Lecce v Inter** (Italy - Serie A) — BET: Inter total goals → Over 0.5 · 91%
 - ✅ 21:00 · **West Brom v Sheffield United** (England - Championship) — BET: Over/Under (total goals) → Under 4.5 · 90%
 - ✅ 20:30 · **Queens Park v Raith Rvs** (Scotland - Championship) — BET: Over/Under (total goals) → Under 4.5 · 90%
-- ✅ 18:30 · **Frosinone v Lazio** (Italy - Serie A) — BET: Over/Under (total goals) → Over 1.5 · 88%
-- ✅ 18:00 · **Kasimpasa v Fenerbahce** (Turkey - Super Lig) — BET: Fenerbahce total goals → Over 0.5 · 87%
 - ✅ 20:45 · **Fylde v Southend** (England - National League) — BET: Over/Under (total goals) → Over 1.5 · 86%
 - ✅ 20:30 · **Verona v Cremonese** (Italy - Serie B) — BET: Over/Under (total goals) → Under 4.5 · 86%
 - ✅ 20:00 · **Telstar v Willem II** (Netherlands - Eredivisie) — BET: Telstar total goals → Over 0.5 · 86%
 - ✅ 20:45 · **Antwerp v Oud-Heverlee Leuven** (Belgium - Pro League) — BET: Over/Under (total goals) → Under 4.5 · 85%
-- ⚠️ 18:30 · **Nurnberg v Osnabruck** (Germany - 2. Bundesliga) — BET: Nurnberg total goals → Over 0.5 · 84%
-- ⚠️ 18:30 · **Cottbus v Holstein Kiel** (Germany - 2. Bundesliga) — BET: Over/Under (total goals) → Over 1.5 · 83%
-- ⚠️ 18:00 · **Amedspor v Goztep** (Turkey - Super Lig) — BET: Over/Under (total goals) → Under 4.5 · 82%
 
 ### Saturday 19 December (116 matches)
 
@@ -502,6 +492,16 @@ _✅ = passes all checks (same as 'Your bets'); ⚠️ = riskier._
 
 ## 🧾 Results of the last days (bets given before kick-off)
 
+### Friday 18 December
+
+⏳ No finished results for this day yet.
+
+- ✅ 18:30 · **Frosinone v Lazio** — Over/Under (total goals) → Over 1.5 (88%) → ⏳ playing / waiting for result
+- ✅ 18:00 · **Kasimpasa v Fenerbahce** — Fenerbahce total goals → Over 0.5 (87%) → ⏳ playing / waiting for result
+- ⚠️ 18:30 · **Nurnberg v Osnabruck** — Nurnberg total goals → Over 0.5 (84%) → ⏳ playing / waiting for result
+- ⚠️ 18:30 · **Cottbus v Holstein Kiel** — Over/Under (total goals) → Over 1.5 (83%) → ⏳ playing / waiting for result
+- ⚠️ 18:00 · **Amedspor v Goztep** — Over/Under (total goals) → Under 4.5 (82%) → ⏳ playing / waiting for result
+
 ### Thursday 17 December
 
 Results: **16 of 19 bets won** (84%) · ✅ checked bets: **9 of 10 won**
@@ -629,15 +629,10 @@ Banker 248/277 (90%) · Strong 336/376 (89%) · Good 635/726 (87%) · Fair 631/7
 
 ## 📅 Every match, day by day
 
-### Friday 18 December (14 matches)
+### Friday 18 December (9 matches)
 
 | Time | Competition | Match | Advice | Stake | 🎯 Best pick | Predicted | H / D / A % | Over 0.5 / 1.5 / 2.5 / 3.5 / 4.5 / 5.5 / 6.5 % | Under 0.5 / 1.5 / 2.5 / 3.5 / 4.5 / 5.5 / 6.5 % |
 |---|---|---|---|---|---|---|---|---|---|
-| 18:00 | Turkey - Super Lig | Amedspor v Goztep | NO BET (model not profitable in this league) | - | ⭐ Under 4.5 goals · 82% · bet at 1.25+ | 2-1 | 56 / 23 / 21 | 95 / 83 / 61 / 39 / 21 / 10 / 4 | 5 / 17 / 39 / 61 / 79 / 90 / 96 |
-| 18:00 | Turkey - Super Lig | Kasimpasa v Fenerbahce | NO BET (model not profitable in this league) | - | ⭐⭐ Fenerbahce to score · 87% · bet at 1.18+ | 1-2 | 23 / 24 / 53 | 94 / 81 / 59 / 36 / 19 / 9 / 4 | 6 / 19 / 41 / 64 / 81 / 91 / 96 |
-| 18:30 | Germany - 2. Bundesliga | Nurnberg v Osnabruck | NO BET (model not profitable in this league) | - | ⭐ Nurnberg to score · 84% · bet at 1.23+ | 2-1 | 51 / 25 / 24 | 94 / 79 / 55 / 33 / 17 / 7 / 3 | 6 / 21 / 45 / 67 / 83 / 93 / 97 |
-| 18:30 | Germany - 2. Bundesliga | Cottbus v Holstein Kiel | NO BET (model not profitable in this league) | - | ⭐ Over 1.5 goals · 83% · bet at 1.24+ | 1-2 | 35 / 25 / 40 | 95 / 83 / 61 / 38 / 21 / 10 / 4 | 5 / 17 / 39 / 62 / 79 / 90 / 96 |
-| 18:30 | Italy - Serie A | Frosinone v Lazio | NO BET (model not profitable in this league) | - | ⭐⭐ Over 1.5 goals · 88% · bet at 1.17+ | 2-1 | 40 / 21 / 39 | 98 / 89 / 72 / 51 / 32 / 18 / 9 | 2 / 11 / 28 / 49 / 68 / 82 / 91 |
 | 20:00 | Netherlands - Eredivisie | Telstar v Willem II | NO BET (model not profitable in this league) | - | ⭐⭐ Telstar to score · 86% · bet at 1.20+ | 2-1 | 57 / 23 / 20 | 95 / 81 / 59 / 37 / 20 / 9 / 4 | 5 / 19 / 41 / 63 / 80 / 91 / 96 |
 | 20:30 | Germany - Bundesliga | Bayern Munich v Werder Bremen | NO BET (model not profitable in this league) | - | 🔒 Over 1.5 goals · 92% · bet at 1.12+ | 3-0 | 82 / 12 / 7 | 98 / 92 / 78 / 59 / 40 / 24 / 12 | 2 / 8 / 22 / 41 / 60 / 76 / 88 |
 | 20:30 | Italy - Serie B | Verona v Cremonese | NO BET (model not profitable in this league) | - | ⭐⭐ Under 4.5 goals · 86% · bet at 1.20+ | 2-1 | 44 / 27 / 29 | 93 / 77 / 52 / 30 / 14 / 6 / 2 | 7 / 23 / 48 / 70 / 86 / 94 / 98 |
