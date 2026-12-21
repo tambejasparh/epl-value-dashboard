@@ -1,20 +1,19 @@
 # Football predictions — day by day
-_Updated Mon 21 Dec 2026 13:50 (Africa/Douala time). Bankroll for stakes: 100.00_
+_Updated Mon 21 Dec 2026 19:25 (Africa/Douala time). Bankroll for stakes: 100.00_
 
 ## 🟢 Safe goals picks — Under 4.5 / 5.5 / 6.5 85%+, Over 0.5 / 1.5 98%+, BTTS 96%+
 
 _Safest first. 💚 = 1xBet pays at least the fair minimum._
 
-### Monday 21 December (6 matches)
+### Monday 21 December (5 matches)
 
 1. 21:00 · **Ath Bilbao v Betis** (Spain - La Liga) — Over/Under → Under 5.5 · 93%
 2. 19:45 · **Rio Ave v Benfica** (Portugal - Primeira Liga) — Over/Under → Under 6.5 · 92%
 3. 21:00 · **Chelsea v Aston Villa** (England - Premier League) — Over/Under → Under 5.5 · 90%
 4. 21:45 · **Famalicao v Porto** (Portugal - Primeira Liga) — Over/Under → Under 4.5 · 87%
-5. 18:00 · **Trabzonspor v Kocaelispor** (Turkey - Super Lig) — Over/Under → Under 4.5 · 86%
-6. 20:30 · **Celta B v Eldense** (Spain - Segunda Division) — Over/Under → Under 4.5 · 85%
+5. 20:30 · **Celta B v Eldense** (Spain - Segunda Division) — Over/Under → Under 4.5 · 85%
 
-🎟️ One ticket with the top matches — top 2: 85% · top 3: 77% · top 5: 58%
+🎟️ One ticket with the top matches — top 2: 85% · top 3: 77% · top 5: 57%
 
 ### Tuesday 22 December (3 matches)
 
@@ -87,6 +86,12 @@ _Safest first. 💚 = 1xBet pays at least the fair minimum._
 
 🎟️ One ticket with the top matches — top 2: 86% · top 3: 79% · top 5: 61%
 
+### Monday 28 December (1 matches)
+
+1. 19:00 · **Maritimo v Sp Braga** (Portugal - Primeira Liga) — Over/Under → Under 4.5 · 85%
+
+🎟️ One ticket with the top matches — 
+
 ## ✅ Your bets for each day (already checked - just place them)
 
 _Only 85%+ picks, backed by bookmaker odds (or 88%+ without), with no key player missing for the team you back. Skip a bet if your odds are lower than the number shown._
@@ -97,12 +102,10 @@ _Only 85%+ picks, backed by bookmaker odds (or 88%+ without), with no key player
    ✅ **BET: Double Chance → 12 (no draw)** — only if odds are **1.17+** (88% chance)
 2. 21:45 · **Famalicao v Porto** (Portugal - Primeira Liga)  
    ✅ **BET: Over/Under (total goals) → Under 4.5** — only if odds are **1.18+** (87% chance)
-3. 18:00 · **Trabzonspor v Kocaelispor** (Turkey - Super Lig)  
-   ✅ **BET: Over/Under (total goals) → Under 4.5** — only if odds are **1.19+** (86% chance)
-4. 20:30 · **Celta B v Eldense** (Spain - Segunda Division)  
+3. 20:30 · **Celta B v Eldense** (Spain - Segunda Division)  
    ✅ **BET: Over/Under (total goals) → Under 4.5** — only if odds are **1.20+** (85% chance)
 
-🎟️ All 4 on one ticket: all 4 win about **57%** of the time (lose about 43%). Take it only if the ticket's total odds are at least **1.98**. A 2-pick ticket (#1 + #2) wins about 77%. In testing on 472 past match days, the top-4 ticket won on 72% of days - it still lost about 1 day in 4.
+🎟️ All 3 on one ticket: all 3 win about **66%** of the time (lose about 34%). Take it only if the ticket's total odds are at least **1.66**. A 2-pick ticket (#1 + #2) wins about 77%. In testing on 472 past match days, the top-3 ticket won on 79% of days - it still lost about 1 day in 5.
 
 ### Tuesday 22 December
 
@@ -130,11 +133,10 @@ _Only 85%+ picks, backed by bookmaker odds (or 88%+ without), with no key player
 
 _✅ = passes all checks (same as 'Your bets'); ⚠️ = riskier._
 
-### Monday 21 December (6 matches)
+### Monday 21 December (5 matches)
 
 - ✅ 19:45 · **Rio Ave v Benfica** (Portugal - Primeira Liga) — BET: Double Chance → 12 (no draw) · 88%
 - ✅ 21:45 · **Famalicao v Porto** (Portugal - Primeira Liga) — BET: Over/Under (total goals) → Under 4.5 · 87%
-- ✅ 18:00 · **Trabzonspor v Kocaelispor** (Turkey - Super Lig) — BET: Over/Under (total goals) → Under 4.5 · 86%
 - ✅ 20:30 · **Celta B v Eldense** (Spain - Segunda Division) — BET: Over/Under (total goals) → Under 4.5 · 85%
 - ⚠️ 21:00 · **Chelsea v Aston Villa** (England - Premier League) — BET: Over/Under (total goals) → Over 1.5 · 83%
 - ⚠️ 21:00 · **Ath Bilbao v Betis** (Spain - La Liga) — BET: Over/Under (total goals) → Under 4.5 · 83%
@@ -204,7 +206,17 @@ _✅ = passes all checks (same as 'Your bets'); ⚠️ = riskier._
 - ⚠️ 17:30 · **Man United v Nott'm Forest** (England - Premier League) — BET: Over/Under (total goals) → Under 4.5 · 82%
 - ⚠️ 16:30 · **Santa Clara v Estrela** (Portugal - Primeira Liga) — BET: Over/Under (total goals) → Under 3.5 · 81%
 
+### Monday 28 December (1 matches)
+
+- ⚠️ 19:00 · **Maritimo v Sp Braga** (Portugal - Primeira Liga) — BET: Over/Under (total goals) → Under 4.5 · 85%
+
 ## 🧾 Results of the last days (bets given before kick-off)
+
+### Monday 21 December
+
+⏳ No finished results for this day yet.
+
+- ✅ 18:00 · **Trabzonspor v Kocaelispor** — Over/Under (total goals) → Under 4.5 (86%) → ⏳ playing / waiting for result
 
 ### Sunday 20 December
 
@@ -386,26 +398,21 @@ Results: **55 of 61 bets won** (90%) · ✅ checked bets: **30 of 33 won** · 55
 
 ### Friday 18 December
 
-Results: **7 of 8 bets won** (88%) · ✅ checked bets: **6 of 7 won** · 6 still waiting
+Results: **5 of 5 bets won** (100%) · ✅ checked bets: **5 of 5 won** · 4 still waiting
 
 - ✅ 20:45 · **Cambridge v Stevenage** — Over/Under (total goals) → Under 4.5 (92%) → ✅ WON 1-0
 - ✅ 20:30 · **Bayern Munich v Werder Bremen** — Over/Under (total goals) → Over 1.5 (92%) → ✅ WON 2-0
 - ✅ 20:45 · **Lecce v Inter** — Inter total goals → Over 0.5 (91%) → ✅ WON 1-5
 - ✅ 21:00 · **West Brom v Sheffield United** — Over/Under (total goals) → Under 4.5 (90%) → ✅ WON 2-0
 - ✅ 20:30 · **Queens Park v Raith Rvs** — Over/Under (total goals) → Under 4.5 (90%) → ⏳ playing / waiting for result
-- ✅ 18:30 · **Frosinone v Lazio** — Over/Under (total goals) → Over 1.5 (88%) → ✅ WON 2-6
-- ✅ 18:00 · **Kasimpasa v Fenerbahce** — Fenerbahce total goals → Over 0.5 (87%) → ❌ LOST 0-0
 - ✅ 20:45 · **Fylde v Southend** — Over/Under (total goals) → Over 1.5 (86%) → ⏳ playing / waiting for result
 - ✅ 20:30 · **Verona v Cremonese** — Over/Under (total goals) → Under 4.5 (86%) → ⏳ playing / waiting for result
 - ✅ 20:00 · **Telstar v Willem II** — Telstar total goals → Over 0.5 (86%) → ✅ WON 2-0
 - ✅ 20:45 · **Antwerp v Oud-Heverlee Leuven** — Over/Under (total goals) → Under 4.5 (85%) → ⏳ playing / waiting for result
-- ⚠️ 18:30 · **Nurnberg v Osnabruck** — Nurnberg total goals → Over 0.5 (84%) → ⏳ playing / waiting for result
-- ⚠️ 18:30 · **Cottbus v Holstein Kiel** — Over/Under (total goals) → Over 1.5 (83%) → ⏳ playing / waiting for result
-- ⚠️ 18:00 · **Amedspor v Goztep** — Over/Under (total goals) → Under 4.5 (82%) → ✅ WON 3-0
 
 ## 📈 Live track record of best picks
 
-**1912 of 2210 best picks won (87%)** · ✅ 'Your bets' (passed all checks): 596/677 (88%) · 🔒+⭐⭐⭐ picks: 601/672 (89%) · 202 waiting for results
+**1912 of 2210 best picks won (87%)** · ✅ 'Your bets' (passed all checks): 596/677 (88%) · 🔒+⭐⭐⭐ picks: 601/672 (89%) · 203 waiting for results
 Banker 257/286 (90%) · Strong 344/386 (89%) · Good 654/747 (88%) · Fair 657/791 (83%)
 
 **🛡️ Rules for low-odds betting (read every time)**
@@ -447,11 +454,10 @@ Banker 257/286 (90%) · Strong 344/386 (89%) · Good 654/747 (88%) · Fair 657/7
 
 ## 📅 Every match, day by day
 
-### Monday 21 December (6 matches)
+### Monday 21 December (5 matches)
 
 | Time | Competition | Match | Advice | Stake | 🎯 Best pick | Predicted | H / D / A % | Over 0.5 / 1.5 / 2.5 / 3.5 / 4.5 / 5.5 / 6.5 % | Under 0.5 / 1.5 / 2.5 / 3.5 / 4.5 / 5.5 / 6.5 % |
 |---|---|---|---|---|---|---|---|---|---|
-| 18:00 | Turkey - Super Lig | Trabzonspor v Kocaelispor | NO BET (model not profitable in this league) | - | ⭐⭐ Under 4.5 goals · 86% · bet at 1.19+ | 1-0 | 51 / 29 / 20 | 89 / 67 / 40 / 19 / 8 / 3 / 1 | 11 / 33 / 60 / 81 / 92 / 97 / 99 |
 | 19:45 | Portugal - Primeira Liga | Rio Ave v Benfica | NO BET (model not profitable in this league) | - | ⭐⭐ Rio Ave or Benfica (no draw) · 88% · bet at 1.17+ | 0-2 | 10 / 14 / 76 | 97 / 86 / 67 / 46 / 27 / 14 / 6 | 3 / 14 / 33 / 54 / 73 / 86 / 94 |
 | 20:30 | Spain - Segunda Division | Celta B v Eldense | NO BET (model not profitable in this league) | - | ⭐⭐ Under 4.5 goals · 85% · bet at 1.20+ | 2-1 | 43 / 25 / 32 | 94 / 78 / 54 / 32 / 16 / 7 / 3 | 6 / 22 / 46 / 68 / 84 / 93 / 97 |
 | 21:00 | England - Premier League | Chelsea v Aston Villa | **BET Away Win @ 3.40 (Bet365, edge +4.2%)** | 0.4% = 0.44 | ⭐ Over 1.5 goals · 83% · bet at 1.24+ | 2-1 | 44 / 25 / 31 | 95 / 84 / 62 / 39 / 22 / 10 / 4 | 5 / 16 / 38 / 61 / 78 / 90 / 96 |
@@ -528,6 +534,12 @@ Banker 257/286 (90%) · Strong 344/386 (89%) · Good 654/747 (88%) · Fair 657/7
 | 16:30 | Portugal - Primeira Liga | Santa Clara v Estrela | NO BET (model not profitable in this league) | - | ⭐ Under 3.5 goals · 81% · bet at 1.27+ | 1-0 | 49 / 26 / 25 | 90 / 65 / 39 / 19 / 8 / 3 / 1 | 10 / 35 / 61 / 81 / 92 / 97 / 99 |
 | 17:30 | England - Premier League | Man United v Nott'm Forest | Odds not out yet: back Man United only at 2.35+ (re-check when odds appear) | - | ⭐ Under 4.5 goals · 82% · bet at 1.26+ | 2-1 | 44 / 26 / 30 | 94 / 81 / 57 / 35 / 18 / 8 / 3 | 6 / 19 / 43 / 65 / 82 / 92 / 97 |
 | 20:00 | England - Premier League | Crystal Palace v Arsenal | Odds not out yet: back Arsenal only at 1.80+ (re-check when odds appear) | - | ⭐⭐ Under 4.5 goals · 87% · bet at 1.18+ | 0-1 | 17 / 25 / 57 | 92 / 75 / 49 / 27 / 13 / 5 / 2 | 8 / 25 / 51 / 73 / 87 / 95 / 98 |
+
+### Monday 28 December (1 matches)
+
+| Time | Competition | Match | Advice | Stake | 🎯 Best pick | Predicted | H / D / A % | Over 0.5 / 1.5 / 2.5 / 3.5 / 4.5 / 5.5 / 6.5 % | Under 0.5 / 1.5 / 2.5 / 3.5 / 4.5 / 5.5 / 6.5 % |
+|---|---|---|---|---|---|---|---|---|---|
+| 19:00 | Portugal - Primeira Liga | Maritimo v Sp Braga | NO BET (model not profitable in this league) | - | ⭐⭐ Under 4.5 goals · 85% · bet at 1.21+ | 0-1 | 21 / 22 / 57 | 94 / 76 / 52 / 30 / 15 / 6 / 2 | 6 / 24 / 48 / 70 / 85 / 94 / 98 |
 
 ## ☑️ Before you place any bet
 1. Your bookmaker's odds must be **at least** the price shown (for 🏆 games: at least the 'back only at' price). Lower odds = skip the bet.
