@@ -1,5 +1,5 @@
 # Football predictions — day by day
-_Updated Tue 22 Dec 2026 22:52 (Africa/Douala time). Bankroll for stakes: 100.00_
+_Updated Wed 23 Dec 2026 13:07 (Africa/Douala time). Bankroll for stakes: 100.00_
 
 ## 🟢 Safe goals picks — Under 4.5 / 5.5 / 6.5 85%+, Over 0.5 / 1.5 98%+, BTTS 96%+
 
@@ -338,7 +338,7 @@ Results: **5 of 6 bets won** (83%) · ✅ checked bets: **3 of 4 won**
 
 ### Sunday 20 December
 
-Results: **49 of 52 bets won** (94%) · ✅ checked bets: **37 of 39 won**
+Results: **44 of 47 bets won** (94%) · ✅ checked bets: **33 of 35 won**
 
 - ✅ 16:30 · **Panathinaikos v Iraklis** — Panathinaikos total goals → Over 0.5 (92%) → ✅ WON 3-1
 - ✅ 21:30 · **Santa Clara v Guimaraes** — Over/Under (total goals) → Under 4.5 (92%) → ✅ WON 1-1
@@ -350,10 +350,8 @@ Results: **49 of 52 bets won** (94%) · ✅ checked bets: **37 of 39 won**
 - ✅ 16:30 · **Nacional v Moreirense** — Over/Under (total goals) → Under 4.5 (90%) → ✅ WON 1-1
 - ✅ 17:00 · **Besiktas v Rizespor** — Besiktas total goals → Over 0.5 (90%) → ✅ WON 3-0
 - ✅ 15:00 · **Torino v Cagliari** — Over/Under (total goals) → Under 4.5 (90%) → ✅ WON 1-0
-- ✅ 12:15 · **Nijmegen v Den Haag** — Nijmegen total goals → Over 0.5 (90%) → ✅ WON 3-0
 - ✅ 16:00 · **St Truiden v Kortrijk** — St Truiden total goals → Over 0.5 (89%) → ✅ WON 5-1
 - ✅ 18:30 · **Sp Gijon v Leganes** — Over/Under (total goals) → Under 4.5 (89%) → ✅ WON 3-0
-- ✅ 13:00 · **Aberdeen v Celtic** — Celtic total goals → Over 0.5 (89%) → ✅ WON 0-3
 - ✅ 14:00 · **Colchester v Fleetwood Town** — Over/Under (total goals) → Under 4.5 (89%) → ✅ WON 0-1
 - ✅ 20:00 · **PSV Eindhoven v Zwolle** — Double Chance → 12 (no draw) (89%) → ✅ WON 1-0
 - ✅ 15:00 · **Nott'm Forest v Everton** — Over/Under (total goals) → Under 4.5 (89%) → ✅ WON 2-1
@@ -362,7 +360,6 @@ Results: **49 of 52 bets won** (94%) · ✅ checked bets: **37 of 39 won**
 - ✅ 17:00 · **Carlisle v Aldershot** — Double Chance → 1X (Carlisle or draw) (88%) → ✅ WON 3-2
 - ✅ 16:45 · **Go Ahead Eagles v Ajax** — Ajax total goals → Over 0.5 (88%) → ❌ LOST 0-0
 - ✅ 14:30 · **Cambuur v Groningen** — Over/Under (total goals) → Over 1.5 (88%) → ✅ WON 1-2
-- ✅ 12:30 · **Fiorentina v Bologna** — Over/Under (total goals) → Under 4.5 (88%) → ✅ WON 1-3
 - ✅ 18:30 · **Aris v AEK** — Over/Under (total goals) → Under 4.5 (88%) → ✅ WON 0-0
 - ✅ 14:00 · **Vallecano v Malaga** — Vallecano total goals → Over 0.5 (87%) → ✅ WON 3-2
 - ✅ 19:00 · **Estrela v Maritimo** — Over/Under (total goals) → Under 4.5 (87%) → ✅ WON 1-1
@@ -372,14 +369,12 @@ Results: **49 of 52 bets won** (94%) · ✅ checked bets: **37 of 39 won**
 - ✅ 17:15 · **Palermo v Virtus Entella** — Over/Under (total goals) → Under 4.5 (86%) → ❌ LOST 5-0
 - ✅ 13:30 · **Heidenheim v Braunschweig** — Heidenheim total goals → Over 0.5 (86%) → ✅ WON 3-2
 - ✅ 16:00 · **Olympiakos v Panetolikos** — Double Chance → 12 (no draw) (86%) → ✅ WON 4-0
-- ✅ 13:00 · **Halifax v Solihull** — Halifax total goals → Over 0.5 (86%) → ✅ WON 2-1
 - ✅ 15:00 · **Catanzaro v Arezzo** — Over/Under (total goals) → Under 4.5 (86%) → ✅ WON 1-1
 - ✅ 15:00 · **Venezia v Monza** — Over/Under (total goals) → Under 4.5 (86%) → ✅ WON 1-2
 - ✅ 15:30 · **Rangers v Hearts** — Rangers total goals → Over 0.5 (86%) → ✅ WON 4-1
 - ✅ 18:30 · **Andorra v Cadiz** — Over/Under (total goals) → Under 4.5 (86%) → ✅ WON 1-0
 - ✅ 21:00 · **Castellon v Granada** — Castellon total goals → Over 0.5 (85%) → ✅ WON 1-0
 - ✅ 14:30 · **Feyenoord v Twente** — Over/Under (total goals) → Over 1.5 (85%) → ✅ WON 1-4
-- ⚠️ 11:30 · **Genclerbirligi v Corum** — Over/Under (total goals) → Under 4.5 (85%) → ✅ WON 2-1
 - ⚠️ 15:30 · **Freiburg v Stuttgart** — Over/Under (total goals) → Over 1.5 (84%) → ✅ WON 2-1
 - ⚠️ 13:30 · **Darmstadt v Greuther Furth** — Over/Under (total goals) → Under 4.5 (84%) → ✅ WON 2-0
 - ⚠️ 17:30 · **Union Berlin v Hoffenheim** — Hoffenheim total goals → Over 0.5 (84%) → ✅ WON 1-5

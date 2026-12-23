@@ -1,5 +1,4 @@
 Date,HomeTeam,AwayTeam,FTHG,FTAG,Tournament,Neutral
-2014-12-25,Uzbekistan,Iraq,1,0,Friendly,True
 2014-12-27,Qatar,Estonia,3,0,Friendly,False
 2014-12-28,Uzbekistan,Iraq,0,0,Friendly,True
 2014-12-28,Basque Country,Catalonia,1,1,Friendly,False
@@ -15,40 +14,40 @@ Date,HomeTeam,AwayTeam,FTHG,FTAG,Tournament,Neutral
 2015-01-07,Cameroon,DR Congo,1,1,Friendly,False
 2015-01-09,Australia,Kuwait,4,1,AFC Asian Cup,False
 2015-01-09,Senegal,Gabon,1,0,Friendly,True
+2015-01-10,Uzbekistan,North Korea,1,0,AFC Asian Cup,True
 2015-01-10,Burkina Faso,Eswatini,5,1,Friendly,True
 2015-01-10,Cameroon,South Africa,1,1,Friendly,True
 2015-01-10,Cape Verde,Congo,3,2,Friendly,True
 2015-01-10,South Korea,Oman,1,0,AFC Asian Cup,True
 2015-01-10,Saudi Arabia,China,0,1,AFC Asian Cup,True
-2015-01-10,Uzbekistan,North Korea,1,0,AFC Asian Cup,True
 2015-01-11,United Arab Emirates,Qatar,4,1,AFC Asian Cup,True
 2015-01-11,Tunisia,Algeria,1,1,Friendly,False
-2015-01-11,Nigeria,Ivory Coast,0,1,Friendly,True
 2015-01-11,Iran,Bahrain,2,0,AFC Asian Cup,True
+2015-01-11,Nigeria,Ivory Coast,0,1,Friendly,True
 2015-01-12,Japan,Palestine,4,0,AFC Asian Cup,True
 2015-01-12,Jordan,Iraq,0,1,AFC Asian Cup,True
 2015-01-13,Australia,Oman,4,0,AFC Asian Cup,False
 2015-01-13,Botswana,Burkina Faso,0,2,Friendly,True
 2015-01-13,Kuwait,South Korea,0,1,AFC Asian Cup,True
 2015-01-13,Senegal,Guinea,5,2,Friendly,True
+2015-01-14,Mali,South Africa,0,3,Friendly,True
 2015-01-14,China,Uzbekistan,2,1,AFC Asian Cup,True
 2015-01-14,North Korea,Saudi Arabia,1,4,AFC Asian Cup,True
-2015-01-14,Mali,South Africa,0,3,Friendly,True
 2015-01-15,Sweden,Ivory Coast,2,0,Friendly,True
-2015-01-15,Qatar,Iran,0,1,AFC Asian Cup,True
 2015-01-15,Bahrain,United Arab Emirates,1,2,AFC Asian Cup,True
+2015-01-15,Qatar,Iran,0,1,AFC Asian Cup,True
 2015-01-16,Canada,Iceland,1,2,Friendly,True
 2015-01-16,Iraq,Japan,0,1,AFC Asian Cup,True
 2015-01-16,Palestine,Jordan,1,5,AFC Asian Cup,True
+2015-01-17,Oman,Kuwait,1,0,AFC Asian Cup,True
 2015-01-17,Australia,South Korea,0,1,AFC Asian Cup,False
 2015-01-17,Burkina Faso,Gabon,0,2,African Cup of Nations,True
 2015-01-17,Equatorial Guinea,Congo,1,1,African Cup of Nations,False
-2015-01-17,Oman,Kuwait,1,0,AFC Asian Cup,True
 2015-01-17,Yemen,Nigeria,0,2,Friendly,True
 2015-01-18,Zambia,DR Congo,1,1,African Cup of Nations,True
 2015-01-18,Uzbekistan,Saudi Arabia,3,1,AFC Asian Cup,True
-2015-01-18,China,North Korea,2,1,AFC Asian Cup,True
 2015-01-18,Tunisia,Cape Verde,1,1,African Cup of Nations,True
+2015-01-18,China,North Korea,2,1,AFC Asian Cup,True
 2015-01-19,Algeria,South Africa,3,1,African Cup of Nations,True
 2015-01-19,Canada,Iceland,1,1,Friendly,True
 2015-01-19,Finland,Sweden,1,0,Friendly,True
@@ -68,8 +67,8 @@ Date,HomeTeam,AwayTeam,FTHG,FTAG,Tournament,Neutral
 2015-01-22,Zambia,Tunisia,1,2,African Cup of Nations,True
 2015-01-23,Ghana,Algeria,1,0,African Cup of Nations,True
 2015-01-23,Iran,Iraq,3,3,AFC Asian Cup,True
-2015-01-23,South Africa,Senegal,1,1,African Cup of Nations,True
 2015-01-23,Japan,United Arab Emirates,1,1,AFC Asian Cup,True
+2015-01-23,South Africa,Senegal,1,1,African Cup of Nations,True
 2015-01-24,Ivory Coast,Mali,1,1,African Cup of Nations,True
 2015-01-24,Cameroon,Guinea,1,1,African Cup of Nations,True
 2015-01-25,Congo,Burkina Faso,2,1,African Cup of Nations,True
@@ -80,18 +79,18 @@ Date,HomeTeam,AwayTeam,FTHG,FTAG,Tournament,Neutral
 2015-01-27,Australia,United Arab Emirates,2,0,AFC Asian Cup,False
 2015-01-27,Senegal,Algeria,0,2,African Cup of Nations,True
 2015-01-27,South Africa,Ghana,1,2,African Cup of Nations,True
+2015-01-28,Chile,United States,3,2,Friendly,False
 2015-01-28,Guinea,Mali,1,1,African Cup of Nations,True
 2015-01-28,Cameroon,Ivory Coast,0,1,African Cup of Nations,True
-2015-01-28,Chile,United States,3,2,Friendly,False
 2015-01-30,Curaçao,Aruba,0,0,ABCS Tournament,True
 2015-01-30,Iraq,United Arab Emirates,2,3,AFC Asian Cup,True
 2015-01-30,Suriname,Bonaire,3,0,ABCS Tournament,False
-2015-01-31,Equatorial Guinea,Tunisia,2,1,African Cup of Nations,False
 2015-01-31,Australia,South Korea,2,1,AFC Asian Cup,False
 2015-01-31,Congo,DR Congo,2,4,African Cup of Nations,True
-2015-02-01,Ghana,Guinea,3,0,African Cup of Nations,True
+2015-01-31,Equatorial Guinea,Tunisia,2,1,African Cup of Nations,False
 2015-02-01,Ivory Coast,Algeria,3,1,African Cup of Nations,True
 2015-02-01,Curaçao,Bonaire,4,1,ABCS Tournament,True
+2015-02-01,Ghana,Guinea,3,0,African Cup of Nations,True
 2015-02-01,Suriname,Aruba,1,0,ABCS Tournament,False
 2015-02-02,Bangladesh,Sri Lanka,1,0,Bangabandhu Cup,False
 2015-02-04,DR Congo,Ivory Coast,1,3,African Cup of Nations,True
@@ -188,14 +187,14 @@ Date,HomeTeam,AwayTeam,FTHG,FTAG,Tournament,Neutral
 2015-03-29,Ivory Coast,Equatorial Guinea,1,1,Friendly,False
 2015-03-29,South Africa,Nigeria,1,1,Friendly,False
 2015-03-29,Republic of Ireland,Poland,1,1,UEFA Euro qualification,False
-2015-03-29,Brazil,Chile,1,0,Friendly,True
+2015-03-29,Dominica,British Virgin Islands,0,0,FIFA World Cup qualification,False
 2015-03-29,Honduras,French Guiana,3,0,Gold Cup qualification,False
 2015-03-29,Albania,Armenia,2,1,UEFA Euro qualification,False
 2015-03-29,Anguilla,Nicaragua,0,3,FIFA World Cup qualification,False
 2015-03-29,Bermuda,Bahamas,3,0,FIFA World Cup qualification,False
 2015-03-29,Botswana,Mozambique,1,2,Friendly,False
 2015-03-29,Hungary,Greece,0,0,UEFA Euro qualification,False
-2015-03-29,Dominica,British Virgin Islands,0,0,FIFA World Cup qualification,False
+2015-03-29,Brazil,Chile,1,0,Friendly,True
 2015-03-29,France,Denmark,2,0,Friendly,False
 2015-03-29,Georgia,Germany,0,2,UEFA Euro qualification,False
 2015-03-29,Guyana,Grenada,0,3,Friendly,False
@@ -226,7 +225,6 @@ Date,HomeTeam,AwayTeam,FTHG,FTAG,Tournament,Neutral
 2015-03-31,South Korea,New Zealand,1,0,Friendly,False
 2015-03-31,Japan,Uzbekistan,5,1,Friendly,False
 2015-03-31,Italy,England,1,1,Friendly,False
-2015-03-31,Israel,Belgium,0,1,UEFA Euro qualification,False
 2015-03-31,Iraq,DR Congo,1,0,Friendly,True
 2015-03-31,Ghana,Mali,1,1,Friendly,True
 2015-03-31,Estonia,Iceland,1,1,Friendly,False
@@ -234,6 +232,7 @@ Date,HomeTeam,AwayTeam,FTHG,FTAG,Tournament,Neutral
 2015-03-31,Austria,Bosnia and Herzegovina,1,1,Friendly,False
 2015-03-31,Argentina,Ecuador,2,1,Friendly,True
 2015-03-31,Luxembourg,Turkey,1,2,Friendly,False
+2015-03-31,Israel,Belgium,0,1,UEFA Euro qualification,False
 2015-04-15,United States,Mexico,2,0,Friendly,False
 2015-05-05,Abkhazia,Luhansk PR,1,0,Friendly,False
 2015-05-10,Zambia,Malawi,2,0,Friendly,False
@@ -247,37 +246,37 @@ Date,HomeTeam,AwayTeam,FTHG,FTAG,Tournament,Neutral
 2015-05-16,Lesotho,South Africa,1,1,Friendly,False
 2015-05-16,Saint Lucia,Grenada,0,2,Windward Islands Tournament,False
 2015-05-16,Guernsey,Jersey,2,3,Muratti Vase,False
-2015-05-17,Vietnam,North Korea,1,1,Friendly,False
 2015-05-17,Zimbabwe,Mauritius,2,0,COSAFA Cup,True
 2015-05-17,Namibia,Seychelles,0,0,COSAFA Cup,True
+2015-05-17,Vietnam,North Korea,1,1,Friendly,False
 2015-05-18,Lesotho,Madagascar,1,2,COSAFA Cup,True
 2015-05-18,Tanzania,Eswatini,0,1,COSAFA Cup,True
 2015-05-19,Namibia,Mauritius,2,0,COSAFA Cup,True
 2015-05-19,Seychelles,Zimbabwe,0,1,COSAFA Cup,True
+2015-05-20,Thailand,North Korea,0,1,Friendly,False
 2015-05-20,Lesotho,Eswatini,0,2,COSAFA Cup,True
 2015-05-20,Madagascar,Tanzania,2,0,COSAFA Cup,True
-2015-05-20,Thailand,North Korea,0,1,Friendly,False
-2015-05-21,Namibia,Zimbabwe,4,1,COSAFA Cup,True
 2015-05-21,Seychelles,Mauritius,0,1,COSAFA Cup,True
+2015-05-21,Namibia,Zimbabwe,4,1,COSAFA Cup,True
 2015-05-22,Lesotho,Tanzania,1,0,COSAFA Cup,True
 2015-05-22,Madagascar,Eswatini,1,1,COSAFA Cup,True
-2015-05-24,Zambia,Namibia,0,0,COSAFA Cup,True
-2015-05-24,Thailand,Vietnam,1,0,FIFA World Cup qualification,False
 2015-05-24,Lebanon,Syria,2,2,Friendly,False
 2015-05-24,South Africa,Botswana,0,0,COSAFA Cup,False
+2015-05-24,Thailand,Vietnam,1,0,FIFA World Cup qualification,False
+2015-05-24,Zambia,Namibia,0,0,COSAFA Cup,True
 2015-05-25,Ghana,Madagascar,1,2,COSAFA Cup,True
 2015-05-25,Mozambique,Malawi,2,2,COSAFA Cup,True
-2015-05-27,South Africa,Malawi,0,0,COSAFA Cup,False
 2015-05-27,Zambia,Ghana,3,0,COSAFA Cup,True
+2015-05-27,South Africa,Malawi,0,0,COSAFA Cup,False
 2015-05-28,Botswana,Mozambique,1,2,COSAFA Cup,True
 2015-05-28,Namibia,Madagascar,3,2,COSAFA Cup,True
 2015-05-29,Laos,Afghanistan,0,2,Friendly,False
 2015-05-29,Zambia,Malawi,0,1,COSAFA Cup,True
 2015-05-29,Corsica,Burkina Faso,1,0,Friendly,False
-2015-05-30,Ellan Vannin,Panjab,8,1,Niamh Challenge Cup,False
+2015-05-30,Mexico,Guatemala,3,0,Friendly,False
 2015-05-30,Alderney,Felvidék,1,2,Niamh Challenge Cup,True
 2015-05-30,Namibia,Mozambique,2,0,COSAFA Cup,True
-2015-05-30,Mexico,Guatemala,3,0,Friendly,False
+2015-05-30,Ellan Vannin,Panjab,8,1,Niamh Challenge Cup,False
 2015-05-30,Madagascar,Botswana,2,1,COSAFA Cup,True
 2015-05-30,Bangladesh,Singapore,1,2,Friendly,False
 2015-05-30,Jordan,Lebanon,0,0,Friendly,False
@@ -367,13 +366,13 @@ Date,HomeTeam,AwayTeam,FTHG,FTAG,Tournament,Neutral
 2015-06-12,Wales,Belgium,1,0,UEFA Euro qualification,False
 2015-06-12,Norway,Azerbaijan,0,0,UEFA Euro qualification,False
 2015-06-12,Mexico,Bolivia,0,0,Copa América,True
-2015-06-12,Guinea,Eswatini,1,2,African Cup of Nations qualification,True
+2015-06-12,Iceland,Czech Republic,2,1,UEFA Euro qualification,False
 2015-06-12,Latvia,Netherlands,0,2,UEFA Euro qualification,False
 2015-06-12,Andorra,Cyprus,1,3,UEFA Euro qualification,False
 2015-06-12,Bosnia and Herzegovina,Israel,3,1,UEFA Euro qualification,False
 2015-06-12,Croatia,Italy,1,1,UEFA Euro qualification,False
 2015-06-12,Malta,Bulgaria,0,1,UEFA Euro qualification,False
-2015-06-12,Iceland,Czech Republic,2,1,UEFA Euro qualification,False
+2015-06-12,Guinea,Eswatini,1,2,African Cup of Nations qualification,True
 2015-06-12,Kazakhstan,Turkey,0,1,UEFA Euro qualification,False
 2015-06-13,Zambia,Guinea-Bissau,0,0,African Cup of Nations qualification,False
 2015-06-13,Uruguay,Jamaica,1,0,Copa América,True
@@ -398,8 +397,8 @@ Date,HomeTeam,AwayTeam,FTHG,FTAG,Tournament,Neutral
 2015-06-13,Finland,Hungary,0,1,UEFA Euro qualification,False
 2015-06-14,Niger,Namibia,1,0,African Cup of Nations qualification,False
 2015-06-14,Russia,Austria,0,1,UEFA Euro qualification,False
+2015-06-14,Slovakia,North Macedonia,2,1,UEFA Euro qualification,False
 2015-06-14,Slovenia,England,2,3,UEFA Euro qualification,False
-2015-06-14,Sudan,Sierra Leone,1,0,African Cup of Nations qualification,False
 2015-06-14,Sweden,Montenegro,3,1,UEFA Euro qualification,False
 2015-06-14,Antigua and Barbuda,Saint Lucia,4,1,FIFA World Cup qualification,False
 2015-06-14,Ukraine,Luxembourg,3,0,UEFA Euro qualification,False
@@ -409,14 +408,14 @@ Date,HomeTeam,AwayTeam,FTHG,FTAG,Tournament,Neutral
 2015-06-14,Mozambique,Rwanda,0,1,African Cup of Nations qualification,False
 2015-06-14,Togo,Liberia,2,1,African Cup of Nations qualification,False
 2015-06-14,Lithuania,Switzerland,1,2,UEFA Euro qualification,False
-2015-06-14,Slovakia,North Macedonia,2,1,UEFA Euro qualification,False
+2015-06-14,Sudan,Sierra Leone,1,0,African Cup of Nations qualification,False
 2015-06-14,Ghana,Mauritius,7,1,African Cup of Nations qualification,False
 2015-06-14,Gabon,Ivory Coast,0,0,Friendly,False
 2015-06-14,Estonia,San Marino,2,0,UEFA Euro qualification,False
 2015-06-14,Equatorial Guinea,Benin,1,1,African Cup of Nations qualification,False
-2015-06-14,Liechtenstein,Moldova,1,1,UEFA Euro qualification,False
 2015-06-14,Egypt,Tanzania,3,0,African Cup of Nations qualification,False
 2015-06-14,Cuba,Curaçao,1,1,FIFA World Cup qualification,False
+2015-06-14,Liechtenstein,Moldova,1,1,UEFA Euro qualification,False
 2015-06-14,DR Congo,Madagascar,2,1,African Cup of Nations qualification,False
 2015-06-14,Congo,Kenya,1,1,African Cup of Nations qualification,False
 2015-06-14,Colombia,Venezuela,0,1,Copa América,True
@@ -433,102 +432,102 @@ Date,HomeTeam,AwayTeam,FTHG,FTAG,Tournament,Neutral
 2015-06-16,Yemen,Philippines,0,2,FIFA World Cup qualification,True
 2015-06-16,Turkmenistan,Iran,1,1,FIFA World Cup qualification,False
 2015-06-16,Suriname,Nicaragua,1,3,FIFA World Cup qualification,False
-2015-06-16,Taiwan,Thailand,0,2,FIFA World Cup qualification,False
 2015-06-16,South Africa,Angola,2,1,Friendly,False
 2015-06-16,Poland,Greece,0,0,Friendly,False
+2015-06-16,Taiwan,Thailand,0,2,FIFA World Cup qualification,False
 2015-06-16,Paraguay,Jamaica,1,0,Copa América,True
 2015-06-16,Malaysia,Palestine,0,6,FIFA World Cup qualification,False
 2015-06-16,Kyrgyzstan,Australia,1,2,FIFA World Cup qualification,False
-2015-06-16,Timor-Leste,United Arab Emirates,0,3,FIFA World Cup qualification,True
-2015-06-16,Jordan,Trinidad and Tobago,3,0,Friendly,False
-2015-06-16,Japan,Singapore,0,0,FIFA World Cup qualification,False
-2015-06-16,Italy,Portugal,0,1,Friendly,True
-2015-06-16,Hong Kong,Maldives,2,0,FIFA World Cup qualification,False
 2015-06-16,Guam,India,2,1,FIFA World Cup qualification,False
-2015-06-16,Grenada,Puerto Rico,2,0,FIFA World Cup qualification,False
-2015-06-16,Cambodia,Afghanistan,0,1,FIFA World Cup qualification,False
-2015-06-16,Myanmar,South Korea,0,2,FIFA World Cup qualification,True
-2015-06-16,Bhutan,China,0,6,FIFA World Cup qualification,False
-2015-06-16,Bangladesh,Tajikistan,1,1,FIFA World Cup qualification,False
+2015-06-16,Jordan,Trinidad and Tobago,3,0,Friendly,False
 2015-06-16,Argentina,Uruguay,1,0,Copa América,True
 2015-06-16,North Korea,Uzbekistan,4,2,FIFA World Cup qualification,False
-2015-06-17,Padania,Romani people,3,2,CONIFA European Football Cup,True
+2015-06-16,Bhutan,China,0,6,FIFA World Cup qualification,False
+2015-06-16,Myanmar,South Korea,0,2,FIFA World Cup qualification,True
+2015-06-16,Cambodia,Afghanistan,0,1,FIFA World Cup qualification,False
+2015-06-16,Bangladesh,Tajikistan,1,1,FIFA World Cup qualification,False
+2015-06-16,Grenada,Puerto Rico,2,0,FIFA World Cup qualification,False
+2015-06-16,Hong Kong,Maldives,2,0,FIFA World Cup qualification,False
+2015-06-16,Italy,Portugal,0,1,Friendly,True
+2015-06-16,Japan,Singapore,0,0,FIFA World Cup qualification,False
+2015-06-16,Timor-Leste,United Arab Emirates,0,3,FIFA World Cup qualification,True
 2015-06-17,Brazil,Colombia,0,1,Copa América,True
 2015-06-17,Székely Land,County of Nice,2,3,CONIFA European Football Cup,False
+2015-06-17,Padania,Romani people,3,2,CONIFA European Football Cup,True
+2015-06-18,Peru,Venezuela,1,0,Copa América,True
 2015-06-18,Székely Land,Felvidék,1,3,CONIFA European Football Cup,False
 2015-06-18,Romani people,Ellan Vannin,1,3,CONIFA European Football Cup,True
-2015-06-18,Peru,Venezuela,1,0,Copa América,True
+2015-06-19,Padania,Ellan Vannin,1,0,CONIFA European Football Cup,True
+2015-06-19,Székely Land,Romani people,2,4,CONIFA European Football Cup,False
 2015-06-19,Felvidék,County of Nice,1,4,CONIFA European Football Cup,True
 2015-06-19,Chile,Bolivia,5,0,Copa América,False
 2015-06-19,Mexico,Ecuador,1,2,Copa América,True
-2015-06-19,Padania,Ellan Vannin,1,0,CONIFA European Football Cup,True
-2015-06-19,Székely Land,Romani people,2,4,CONIFA European Football Cup,False
 2015-06-20,Argentina,Jamaica,1,0,Copa América,True
 2015-06-20,Uruguay,Paraguay,1,1,Copa América,True
 2015-06-20,County of Nice,Ellan Vannin,3,1,CONIFA European Football Cup,True
 2015-06-20,Padania,Felvidék,5,0,CONIFA European Football Cup,True
 2015-06-21,County of Nice,Padania,1,4,CONIFA European Football Cup,True
 2015-06-21,Ellan Vannin,Felvidék,1,1,CONIFA European Football Cup,True
-2015-06-21,Colombia,Peru,0,0,Copa América,True
 2015-06-21,Brazil,Venezuela,2,1,Copa América,True
+2015-06-21,Colombia,Peru,0,0,Copa América,True
 2015-06-24,Chile,Uruguay,1,0,Copa América,False
 2015-06-25,Bolivia,Peru,1,3,Copa América,True
 2015-06-26,Argentina,Colombia,0,0,Copa América,True
 2015-06-27,Brazil,Paraguay,1,1,Copa América,True
 2015-06-27,Mexico,Costa Rica,2,2,Friendly,True
-2015-06-28,Jersey,Alderney,6,0,Island Games,False
-2015-06-28,Western Isles,Isle of Man,0,9,Island Games,True
 2015-06-28,Shetland,Isle of Wight,0,0,Island Games,True
+2015-06-28,Western Isles,Isle of Man,0,9,Island Games,True
 2015-06-28,Falkland Islands,Hitra,2,1,Island Games,True
-2015-06-28,Ynys Môn,Guernsey,2,5,Island Games,True
+2015-06-28,Jersey,Alderney,6,0,Island Games,False
 2015-06-28,Gibraltar,Gotland,2,1,Island Games,True
 2015-06-28,Saare County,Åland Islands,1,2,Island Games,True
 2015-06-28,Greenland,Menorca,2,2,Island Games,True
+2015-06-28,Ynys Môn,Guernsey,2,5,Island Games,True
 2015-06-29,Hitra,Shetland,1,4,Island Games,True
+2015-06-29,Isle of Wight,Falkland Islands,3,0,Island Games,True
 2015-06-29,Gibraltar,Ynys Môn,1,1,Island Games,True
 2015-06-29,Guernsey,Gotland,3,0,Island Games,True
 2015-06-29,Menorca,Saare County,3,0,Island Games,True
-2015-06-29,Isle of Wight,Falkland Islands,3,0,Island Games,True
+2015-06-29,Åland Islands,Greenland,0,2,Island Games,True
 2015-06-29,Jersey,Western Isles,3,0,Island Games,False
 2015-06-29,Isle of Man,Alderney,7,0,Island Games,True
 2015-06-29,Chile,Peru,2,1,Copa América,False
-2015-06-29,Åland Islands,Greenland,0,2,Island Games,True
-2015-06-30,Jersey,Isle of Man,1,2,Island Games,False
-2015-06-30,Argentina,Paraguay,6,1,Copa América,True
-2015-06-30,Åland Islands,Menorca,1,3,Island Games,True
-2015-06-30,Greenland,Saare County,2,1,Island Games,True
-2015-06-30,Gotland,Ynys Môn,2,3,Island Games,True
-2015-06-30,Gibraltar,Guernsey,0,4,Island Games,True
-2015-06-30,Isle of Wight,Hitra,3,1,Island Games,True
-2015-06-30,Falkland Islands,Shetland,0,5,Island Games,True
 2015-06-30,Alderney,Western Isles,2,3,Island Games,True
+2015-06-30,Jersey,Isle of Man,1,2,Island Games,False
+2015-06-30,Falkland Islands,Shetland,0,5,Island Games,True
+2015-06-30,Isle of Wight,Hitra,3,1,Island Games,True
+2015-06-30,Argentina,Paraguay,6,1,Copa América,True
+2015-06-30,Gotland,Ynys Môn,2,3,Island Games,True
+2015-06-30,Greenland,Saare County,2,1,Island Games,True
+2015-06-30,Åland Islands,Menorca,1,3,Island Games,True
+2015-06-30,Gibraltar,Guernsey,0,4,Island Games,True
 2015-07-01,Honduras,Mexico,0,0,Friendly,True
-2015-07-02,Hitra,Alderney,5,1,Island Games,True
-2015-07-02,Gotland,Saare County,2,3,Island Games,True
-2015-07-02,Falkland Islands,Western Isles,1,2,Island Games,True
-2015-07-02,Gibraltar,Åland Islands,0,0,Island Games,True
-2015-07-02,Jersey,Ynys Môn,1,0,Island Games,False
 2015-07-02,Isle of Wight,Greenland,1,2,Island Games,True
 2015-07-02,Menorca,Guernsey,1,2,Island Games,True
 2015-07-02,Shetland,Isle of Man,1,3,Island Games,True
+2015-07-02,Jersey,Ynys Môn,1,0,Island Games,False
+2015-07-02,Gotland,Saare County,2,3,Island Games,True
+2015-07-02,Falkland Islands,Western Isles,1,2,Island Games,True
+2015-07-02,Gibraltar,Åland Islands,0,0,Island Games,True
+2015-07-02,Hitra,Alderney,5,1,Island Games,True
 2015-07-03,Peru,Paraguay,2,0,Copa América,True
 2015-07-03,Menorca,Shetland,1,0,Island Games,True
 2015-07-03,Guernsey,Isle of Man,3,0,Island Games,True
 2015-07-04,Chile,Argentina,0,0,Copa América,False
 2015-07-06,Malawi,Uganda,1,0,Friendly,False
-2015-07-07,Panama,Haiti,1,1,Gold Cup,True
 2015-07-07,United States,Honduras,2,1,Gold Cup,False
-2015-07-08,Costa Rica,Jamaica,2,2,Gold Cup,True
+2015-07-07,Panama,Haiti,1,1,Gold Cup,True
 2015-07-08,El Salvador,Canada,0,0,Gold Cup,True
+2015-07-08,Costa Rica,Jamaica,2,2,Gold Cup,True
 2015-07-09,Mexico,Cuba,6,0,Gold Cup,True
 2015-07-09,Trinidad and Tobago,Guatemala,3,1,Gold Cup,True
 2015-07-09,Luhansk PR,Donetsk PR,3,1,Friendly,False
 2015-07-10,Honduras,Panama,1,1,Gold Cup,True
 2015-07-10,United States,Haiti,1,0,Gold Cup,False
-2015-07-11,Jamaica,Canada,1,0,Gold Cup,True
 2015-07-11,Costa Rica,El Salvador,1,1,Gold Cup,True
-2015-07-12,Guatemala,Mexico,0,0,Gold Cup,True
+2015-07-11,Jamaica,Canada,1,0,Gold Cup,True
 2015-07-12,Trinidad and Tobago,Cuba,2,0,Gold Cup,True
+2015-07-12,Guatemala,Mexico,0,0,Gold Cup,True
 2015-07-13,Honduras,Haiti,0,1,Gold Cup,True
 2015-07-13,United States,Panama,1,1,Gold Cup,False
 2015-07-14,Canada,Costa Rica,0,0,Gold Cup,False
@@ -546,8 +545,8 @@ Date,HomeTeam,AwayTeam,FTHG,FTAG,Tournament,Neutral
 2015-07-31,Seychelles,Madagascar,3,0,Indian Ocean Island Games,True
 2015-07-31,Maldives,Mayotte,1,3,Indian Ocean Island Games,True
 2015-07-31,Réunion,Mauritius,1,0,Indian Ocean Island Games,False
-2015-08-02,Comoros,Mauritius,0,3,Indian Ocean Island Games,True
 2015-08-02,Mayotte,Madagascar,1,1,Indian Ocean Island Games,True
+2015-08-02,Comoros,Mauritius,0,3,Indian Ocean Island Games,True
 2015-08-02,Seychelles,Maldives,1,2,Indian Ocean Island Games,True
 2015-08-02,China,South Korea,0,2,EAFF Championship,False
 2015-08-02,North Korea,Japan,2,1,EAFF Championship,True
@@ -1105,14 +1104,14 @@ Date,HomeTeam,AwayTeam,FTHG,FTAG,Tournament,Neutral
 2016-03-24,Madagascar,Central African Republic,1,1,African Cup of Nations qualification,False
 2016-03-24,Syria,Cambodia,6,0,FIFA World Cup qualification,True
 2016-03-24,South Korea,Lebanon,1,0,FIFA World Cup qualification,False
-2016-03-24,Czech Republic,Scotland,0,1,Friendly,False
+2016-03-24,Comoros,Botswana,1,0,African Cup of Nations qualification,False
 2016-03-24,Japan,Afghanistan,5,0,FIFA World Cup qualification,False
 2016-03-24,Australia,Tajikistan,7,0,FIFA World Cup qualification,False
 2016-03-24,Bahrain,Yemen,3,0,FIFA World Cup qualification,False
 2016-03-24,Chile,Argentina,1,2,FIFA World Cup qualification,False
 2016-03-24,China,Maldives,4,0,FIFA World Cup qualification,False
-2016-03-24,Comoros,Botswana,1,0,African Cup of Nations qualification,False
 2016-03-24,Jordan,Bangladesh,8,0,FIFA World Cup qualification,False
+2016-03-24,Czech Republic,Scotland,0,1,Friendly,False
 2016-03-24,Djibouti,Liberia,0,1,African Cup of Nations qualification,False
 2016-03-24,Bolivia,Colombia,2,3,FIFA World Cup qualification,False
 2016-03-24,Estonia,Norway,0,0,Friendly,False
@@ -1284,18 +1283,18 @@ Date,HomeTeam,AwayTeam,FTHG,FTAG,Tournament,Neutral
 2016-05-29,Romania,Ukraine,3,4,Friendly,True
 2016-05-29,Turkey,Montenegro,1,0,Friendly,False
 2016-05-29,Portugal,Norway,3,0,Friendly,False
-2016-05-29,Sápmi,Somaliland,5,0,CONIFA World Football Cup,True
 2016-05-29,Iraqi Kurdistan,Székely Land,3,0,CONIFA World Football Cup,True
+2016-05-29,Sápmi,Somaliland,5,0,CONIFA World Football Cup,True
 2016-05-29,Padania,Northern Cyprus,1,2,CONIFA World Football Cup,True
 2016-05-29,Abkhazia,Chagos Islands,9,0,CONIFA World Football Cup,False
 2016-05-29,Papua New Guinea,New Caledonia,1,1,Oceania Nations Cup,False
-2016-05-29,Bosnia and Herzegovina,Spain,1,3,Friendly,True
+2016-05-29,Azerbaijan,North Macedonia,1,3,Friendly,True
 2016-05-29,Laos,Nepal,1,1,Friendly,False
 2016-05-29,Kenya,Tanzania,1,1,Friendly,False
 2016-05-29,Italy,Scotland,1,0,Friendly,True
 2016-05-29,Germany,Slovakia,1,3,Friendly,False
 2016-05-29,Cambodia,Timor-Leste,3,0,Friendly,False
-2016-05-29,Azerbaijan,North Macedonia,1,3,Friendly,True
+2016-05-29,Bosnia and Herzegovina,Spain,1,3,Friendly,True
 2016-05-29,Albania,Qatar,3,1,Friendly,True
 2016-05-29,Lithuania,Estonia,2,0,Baltic Cup,False
 2016-05-30,Sápmi,Panjab,0,1,CONIFA World Football Cup,True
@@ -1369,8 +1368,8 @@ Date,HomeTeam,AwayTeam,FTHG,FTAG,Tournament,Neutral
 2016-06-04,Rwanda,Mozambique,2,3,African Cup of Nations qualification,False
 2016-06-04,Namibia,Niger,1,0,African Cup of Nations qualification,False
 2016-06-04,Guinea-Bissau,Zambia,3,2,African Cup of Nations qualification,False
-2016-06-04,Sápmi,Western Armenia,3,0,CONIFA World Football Cup,True
 2016-06-04,Slovakia,Northern Ireland,0,0,Friendly,False
+2016-06-04,Sápmi,Western Armenia,3,0,CONIFA World Football Cup,True
 2016-06-04,São Tomé and Príncipe,Cape Verde,1,2,African Cup of Nations qualification,False
 2016-06-04,Padania,Panjab,1,0,CONIFA World Football Cup,True
 2016-06-04,Tanzania,Egypt,0,2,African Cup of Nations qualification,False
@@ -1380,7 +1379,7 @@ Date,HomeTeam,AwayTeam,FTHG,FTAG,Tournament,Neutral
 2016-06-04,New Zealand,Solomon Islands,1,0,Oceania Nations Cup,True
 2016-06-04,South Sudan,Mali,0,3,African Cup of Nations qualification,False
 2016-06-04,Ivory Coast,Gabon,2,1,Friendly,False
-2016-06-04,Fiji,Vanuatu,2,3,Oceania Nations Cup,True
+2016-06-04,Estonia,Latvia,0,0,Baltic Cup,False
 2016-06-04,Guadeloupe,Dominica,2,1,CFU Caribbean Cup qualification,False
 2016-06-04,Australia,Greece,1,0,Friendly,False
 2016-06-04,Austria,Netherlands,0,2,Friendly,False
@@ -1389,7 +1388,7 @@ Date,HomeTeam,AwayTeam,FTHG,FTAG,Tournament,Neutral
 2016-06-04,Brazil,Ecuador,0,0,Copa América,True
 2016-06-04,Haiti,Peru,0,1,Copa América,True
 2016-06-04,Croatia,San Marino,10,0,Friendly,False
-2016-06-04,Estonia,Latvia,0,0,Baltic Cup,False
+2016-06-04,Fiji,Vanuatu,2,3,Oceania Nations Cup,True
 2016-06-04,France,Scotland,3,0,Friendly,False
 2016-06-04,Gambia,South Africa,0,4,African Cup of Nations qualification,False
 2016-06-04,Germany,Hungary,2,0,Friendly,False
@@ -1440,67 +1439,67 @@ Date,HomeTeam,AwayTeam,FTHG,FTAG,Tournament,Neutral
 2016-06-07,Bangladesh,Tajikistan,0,1,AFC Asian Cup qualification,False
 2016-06-07,Australia,Greece,1,2,Friendly,False
 2016-06-07,Curaçao,United States Virgin Islands,7,0,CFU Caribbean Cup qualification,False
+2016-06-08,Papua New Guinea,Solomon Islands,2,1,Oceania Nations Cup,False
+2016-06-08,New Zealand,New Caledonia,1,0,Oceania Nations Cup,True
+2016-06-08,Portugal,Estonia,7,0,Friendly,False
 2016-06-08,Brazil,Haiti,7,1,Copa América,True
 2016-06-08,Ecuador,Peru,2,2,Copa América,True
-2016-06-08,New Zealand,New Caledonia,1,0,Oceania Nations Cup,True
-2016-06-08,Papua New Guinea,Solomon Islands,2,1,Oceania Nations Cup,False
-2016-06-08,Portugal,Estonia,7,0,Friendly,False
-2016-06-09,Uruguay,Venezuela,0,1,Copa América,True
 2016-06-09,Mexico,Jamaica,2,0,Copa América,True
+2016-06-09,Uruguay,Venezuela,0,1,Copa América,True
 2016-06-10,Argentina,Panama,5,0,Copa América,True
 2016-06-10,Chile,Bolivia,2,1,Copa América,True
 2016-06-10,France,Romania,2,1,UEFA Euro,False
+2016-06-11,Wales,Slovakia,2,1,UEFA Euro,True
 2016-06-11,Albania,Switzerland,0,1,UEFA Euro,True
 2016-06-11,Colombia,Costa Rica,2,3,Copa América,True
 2016-06-11,England,Russia,1,1,UEFA Euro,True
 2016-06-11,Papua New Guinea,New Zealand,0,0,Oceania Nations Cup,False
 2016-06-11,Seychelles,Madagascar,0,1,COSAFA Cup,True
 2016-06-11,United States,Paraguay,1,0,Copa América,False
-2016-06-11,Wales,Slovakia,2,1,UEFA Euro,True
 2016-06-11,Zimbabwe,Eswatini,2,2,COSAFA Cup,True
 2016-06-12,Poland,Northern Ireland,1,0,UEFA Euro,True
-2016-06-12,Malawi,Angola,3,0,COSAFA Cup,True
 2016-06-12,Turkey,Croatia,0,1,UEFA Euro,True
+2016-06-12,Malawi,Angola,3,0,COSAFA Cup,True
 2016-06-12,Lesotho,Mauritius,3,0,COSAFA Cup,True
 2016-06-12,Germany,Ukraine,2,0,UEFA Euro,True
 2016-06-12,Ecuador,Haiti,4,0,Copa América,True
 2016-06-12,Brazil,Peru,0,1,Copa América,True
 2016-06-12,Benin,Equatorial Guinea,2,1,African Cup of Nations qualification,False
-2016-06-13,Belgium,Italy,0,2,UEFA Euro,True
-2016-06-13,Republic of Ireland,Sweden,1,1,UEFA Euro,True
-2016-06-13,Madagascar,Zimbabwe,0,0,COSAFA Cup,True
-2016-06-13,Mexico,Venezuela,1,1,Copa América,True
-2016-06-13,Spain,Czech Republic,1,0,UEFA Euro,True
-2016-06-13,Eswatini,Seychelles,4,0,COSAFA Cup,True
 2016-06-13,Uruguay,Jamaica,3,0,Copa América,True
-2016-06-14,Portugal,Iceland,1,1,UEFA Euro,True
-2016-06-14,Mauritius,Malawi,0,1,COSAFA Cup,True
-2016-06-14,Chile,Panama,4,2,Copa América,True
-2016-06-14,Argentina,Bolivia,3,0,Copa América,True
+2016-06-13,Spain,Czech Republic,1,0,UEFA Euro,True
+2016-06-13,Mexico,Venezuela,1,1,Copa América,True
+2016-06-13,Eswatini,Seychelles,4,0,COSAFA Cup,True
+2016-06-13,Republic of Ireland,Sweden,1,1,UEFA Euro,True
+2016-06-13,Belgium,Italy,0,2,UEFA Euro,True
+2016-06-13,Madagascar,Zimbabwe,0,0,COSAFA Cup,True
 2016-06-14,Angola,Lesotho,0,2,COSAFA Cup,True
+2016-06-14,Argentina,Bolivia,3,0,Copa América,True
 2016-06-14,Austria,Hungary,0,2,UEFA Euro,True
+2016-06-14,Chile,Panama,4,2,Copa América,True
+2016-06-14,Mauritius,Malawi,0,1,COSAFA Cup,True
+2016-06-14,Portugal,Iceland,1,1,UEFA Euro,True
+2016-06-15,Eswatini,Madagascar,1,0,COSAFA Cup,True
+2016-06-15,Russia,Slovakia,1,2,UEFA Euro,True
+2016-06-15,Zimbabwe,Seychelles,5,0,COSAFA Cup,True
 2016-06-15,France,Albania,2,0,UEFA Euro,False
 2016-06-15,Romania,Switzerland,1,1,UEFA Euro,True
-2016-06-15,Russia,Slovakia,1,2,UEFA Euro,True
-2016-06-15,Eswatini,Madagascar,1,0,COSAFA Cup,True
-2016-06-15,Zimbabwe,Seychelles,5,0,COSAFA Cup,True
-2016-06-16,Ukraine,Northern Ireland,0,2,UEFA Euro,True
-2016-06-16,United States,Ecuador,2,1,Copa América,False
-2016-06-16,Malawi,Lesotho,0,1,COSAFA Cup,True
 2016-06-16,Angola,Mauritius,0,2,COSAFA Cup,True
 2016-06-16,England,Wales,2,1,UEFA Euro,True
 2016-06-16,Germany,Poland,0,0,UEFA Euro,True
-2016-06-17,Czech Republic,Croatia,2,2,UEFA Euro,True
-2016-06-17,Italy,Sweden,1,0,UEFA Euro,True
+2016-06-16,Malawi,Lesotho,0,1,COSAFA Cup,True
+2016-06-16,Ukraine,Northern Ireland,0,2,UEFA Euro,True
+2016-06-16,United States,Ecuador,2,1,Copa América,False
 2016-06-17,Peru,Colombia,0,0,Copa América,True
 2016-06-17,Spain,Turkey,3,0,UEFA Euro,True
-2016-06-18,South Africa,Lesotho,1,1,COSAFA Cup,True
-2016-06-18,Portugal,Austria,0,0,UEFA Euro,True
-2016-06-18,Namibia,Botswana,1,1,COSAFA Cup,False
-2016-06-18,Iceland,Hungary,1,1,UEFA Euro,True
-2016-06-18,Belgium,Republic of Ireland,3,0,UEFA Euro,True
+2016-06-17,Czech Republic,Croatia,2,2,UEFA Euro,True
+2016-06-17,Italy,Sweden,1,0,UEFA Euro,True
 2016-06-18,Argentina,Venezuela,4,1,Copa América,True
+2016-06-18,Belgium,Republic of Ireland,3,0,UEFA Euro,True
+2016-06-18,Iceland,Hungary,1,1,UEFA Euro,True
 2016-06-18,Mexico,Chile,0,7,Copa América,True
+2016-06-18,Namibia,Botswana,1,1,COSAFA Cup,False
+2016-06-18,Portugal,Austria,0,0,UEFA Euro,True
+2016-06-18,South Africa,Lesotho,1,1,COSAFA Cup,True
 2016-06-19,Romania,Albania,0,1,UEFA Euro,True
 2016-06-19,DR Congo,Mozambique,1,0,COSAFA Cup,True
 2016-06-19,France,Switzerland,0,0,UEFA Euro,False
@@ -1515,34 +1514,34 @@ Date,HomeTeam,AwayTeam,FTHG,FTAG,Tournament,Neutral
 2016-06-21,Northern Ireland,Germany,0,1,UEFA Euro,True
 2016-06-21,Ukraine,Poland,0,1,UEFA Euro,True
 2016-06-21,United States,Argentina,0,4,Copa América,False
-2016-06-22,Colombia,Chile,0,2,Copa América,True
+2016-06-22,Italy,Republic of Ireland,0,1,UEFA Euro,True
+2016-06-22,Sweden,Belgium,0,1,UEFA Euro,True
 2016-06-22,South Africa,Eswatini,5,1,COSAFA Cup,True
 2016-06-22,New Caledonia,Malaysia,1,2,Friendly,False
-2016-06-22,Italy,Republic of Ireland,0,1,UEFA Euro,True
-2016-06-22,Botswana,DR Congo,0,0,COSAFA Cup,True
+2016-06-22,Colombia,Chile,0,2,Copa América,True
 2016-06-22,Hungary,Portugal,3,3,UEFA Euro,True
-2016-06-22,Sweden,Belgium,0,1,UEFA Euro,True
+2016-06-22,Botswana,DR Congo,0,0,COSAFA Cup,True
 2016-06-22,Iceland,Austria,2,1,UEFA Euro,True
 2016-06-24,Namibia,Zambia,1,0,COSAFA Cup,False
-2016-06-25,Wales,Northern Ireland,1,0,UEFA Euro,True
-2016-06-25,Switzerland,Poland,1,1,UEFA Euro,True
 2016-06-25,United States,Colombia,0,1,Copa América,False
+2016-06-25,Switzerland,Poland,1,1,UEFA Euro,True
+2016-06-25,Wales,Northern Ireland,1,0,UEFA Euro,True
 2016-06-25,South Africa,Botswana,3,2,COSAFA Cup,True
-2016-06-25,Eswatini,DR Congo,1,0,COSAFA Cup,True
 2016-06-25,Croatia,Portugal,0,1,UEFA Euro,True
+2016-06-25,Eswatini,DR Congo,1,0,COSAFA Cup,True
+2016-06-26,Hungary,Belgium,0,4,UEFA Euro,True
+2016-06-26,Germany,Slovakia,3,0,UEFA Euro,True
 2016-06-26,Argentina,Chile,0,0,Copa América,True
 2016-06-26,Fiji,Malaysia,1,1,Friendly,False
 2016-06-26,France,Republic of Ireland,2,1,UEFA Euro,False
-2016-06-26,Germany,Slovakia,3,0,UEFA Euro,True
-2016-06-26,Hungary,Belgium,0,4,UEFA Euro,True
 2016-06-27,England,Iceland,1,2,UEFA Euro,True
 2016-06-27,Italy,Spain,2,0,UEFA Euro,True
-2016-06-30,Poland,Portugal,1,1,UEFA Euro,True
 2016-06-30,Macau,Mongolia,2,2,EAFF Championship,True
+2016-06-30,Poland,Portugal,1,1,UEFA Euro,True
 2016-07-01,Wales,Belgium,3,1,UEFA Euro,True
-2016-07-02,Germany,Italy,1,1,UEFA Euro,True
 2016-07-02,Mongolia,Taiwan,0,2,EAFF Championship,True
 2016-07-02,Northern Mariana Islands,Macau,1,3,EAFF Championship,True
+2016-07-02,Germany,Italy,1,1,UEFA Euro,True
 2016-07-03,France,Iceland,5,2,UEFA Euro,False
 2016-07-04,Northern Mariana Islands,Mongolia,0,8,EAFF Championship,True
 2016-07-06,Portugal,Wales,2,0,UEFA Euro,True
@@ -1550,8 +1549,8 @@ Date,HomeTeam,AwayTeam,FTHG,FTAG,Tournament,Neutral
 2016-07-10,France,Portugal,0,1,UEFA Euro,False
 2016-07-24,Uzbekistan,Iraq,2,1,Friendly,False
 2016-07-28,Cambodia,Singapore,2,1,Friendly,False
-2016-08-01,Délvidék,Székely Land,3,1,Hungary Heritage Cup,True
 2016-08-01,Felvidék,Kárpátalja,1,1,Hungary Heritage Cup,True
+2016-08-01,Délvidék,Székely Land,3,1,Hungary Heritage Cup,True
 2016-08-03,Délvidék,Felvidék,1,2,Hungary Heritage Cup,True
 2016-08-08,Qatar,Iraq,2,1,Friendly,False
 2016-08-08,Oman,Turkmenistan,1,0,Friendly,False
@@ -1568,28 +1567,28 @@ Date,HomeTeam,AwayTeam,FTHG,FTAG,Tournament,Neutral
 2016-08-27,Tajikistan,Syria,0,0,Friendly,False
 2016-08-28,Dominican Republic,Puerto Rico,5,0,Friendly,False
 2016-08-28,Chagos Islands,Tamil Eelam,1,5,World Unity Cup,True
+2016-08-30,Egypt,Guinea,1,1,Friendly,False
 2016-08-30,Kyrgyzstan,Kazakhstan,2,0,Friendly,False
 2016-08-30,Uganda,Kenya,0,0,Friendly,False
-2016-08-30,Egypt,Guinea,1,1,Friendly,False
 2016-08-31,Turkey,Russia,0,0,Friendly,False
-2016-08-31,Norway,Belarus,0,1,Friendly,False
+2016-08-31,Lebanon,Jordan,1,1,Friendly,False
 2016-08-31,Republic of Ireland,Oman,4,0,Friendly,False
 2016-08-31,Germany,Finland,2,0,Friendly,False
-2016-08-31,Lebanon,Jordan,1,1,Friendly,False
+2016-08-31,Norway,Belarus,0,1,Friendly,False
 2016-08-31,Denmark,Liechtenstein,5,0,Friendly,False
 2016-08-31,Czech Republic,Armenia,3,0,Friendly,False
 2016-08-31,Albania,Morocco,0,0,Friendly,False
 2016-08-31,Estonia,Malta,1,1,Friendly,False
-2016-09-01,Japan,United Arab Emirates,1,2,FIFA World Cup qualification,False
+2016-09-01,Uzbekistan,Syria,1,0,FIFA World Cup qualification,False
 2016-09-01,Saudi Arabia,Thailand,1,0,FIFA World Cup qualification,False
 2016-09-01,Portugal,Gibraltar,5,0,Friendly,False
 2016-09-01,Paraguay,Chile,2,1,FIFA World Cup qualification,False
 2016-09-01,Netherlands,Greece,1,2,Friendly,False
 2016-09-01,Maldives,Bangladesh,5,0,Friendly,False
 2016-09-01,South Korea,China,3,2,FIFA World Cup qualification,False
+2016-09-01,Japan,United Arab Emirates,1,2,FIFA World Cup qualification,False
 2016-09-01,Italy,France,1,3,Friendly,False
-2016-09-01,Uzbekistan,Syria,1,0,FIFA World Cup qualification,False
-2016-09-01,Hong Kong,Cambodia,4,2,Friendly,False
+2016-09-01,Iran,Qatar,2,0,FIFA World Cup qualification,False
 2016-09-01,Ecuador,Brazil,0,3,FIFA World Cup qualification,False
 2016-09-01,Colombia,Venezuela,2,0,FIFA World Cup qualification,False
 2016-09-01,Bolivia,Peru,0,3,FIFA World Cup qualification,False
@@ -1597,16 +1596,16 @@ Date,HomeTeam,AwayTeam,FTHG,FTAG,Tournament,Neutral
 2016-09-01,Bahrain,Singapore,3,1,Friendly,False
 2016-09-01,Australia,Iraq,2,0,FIFA World Cup qualification,False
 2016-09-01,Argentina,Uruguay,1,0,FIFA World Cup qualification,False
-2016-09-01,Iran,Qatar,2,0,FIFA World Cup qualification,False
+2016-09-01,Hong Kong,Cambodia,4,2,Friendly,False
+2016-09-02,Saint Vincent and the Grenadines,United States,0,6,FIFA World Cup qualification,False
 2016-09-02,Trinidad and Tobago,Guatemala,2,2,FIFA World Cup qualification,False
 2016-09-02,Sudan,Gabon,1,2,Friendly,False
-2016-09-02,Saint Vincent and the Grenadines,United States,0,6,FIFA World Cup qualification,False
 2016-09-02,South Africa,Mauritania,1,1,African Cup of Nations qualification,False
-2016-09-02,Haiti,Costa Rica,0,1,FIFA World Cup qualification,False
-2016-09-02,Latvia,Luxembourg,3,1,Friendly,False
 2016-09-02,Honduras,Canada,2,1,FIFA World Cup qualification,False
-2016-09-02,El Salvador,Mexico,1,3,FIFA World Cup qualification,False
+2016-09-02,Latvia,Luxembourg,3,1,Friendly,False
 2016-09-02,Panama,Jamaica,2,0,FIFA World Cup qualification,False
+2016-09-02,Haiti,Costa Rica,0,1,FIFA World Cup qualification,False
+2016-09-02,El Salvador,Mexico,1,3,FIFA World Cup qualification,False
 2016-09-03,Senegal,Namibia,2,0,African Cup of Nations qualification,False
 2016-09-03,Mozambique,Mauritius,1,0,African Cup of Nations qualification,False
 2016-09-03,Ivory Coast,Sierra Leone,1,1,African Cup of Nations qualification,False
@@ -1617,39 +1616,39 @@ Date,HomeTeam,AwayTeam,FTHG,FTAG,Tournament,Neutral
 2016-09-03,Cameroon,Gambia,2,0,African Cup of Nations qualification,False
 2016-09-03,Angola,Madagascar,1,1,African Cup of Nations qualification,False
 2016-09-03,Ghana,Rwanda,1,1,African Cup of Nations qualification,False
-2016-09-04,Morocco,São Tomé and Príncipe,2,0,African Cup of Nations qualification,False
-2016-09-04,Tunisia,Liberia,4,1,African Cup of Nations qualification,False
-2016-09-04,Togo,Djibouti,5,0,African Cup of Nations qualification,False
-2016-09-04,Slovakia,England,0,1,FIFA World Cup qualification,False
-2016-09-04,San Marino,Azerbaijan,0,1,FIFA World Cup qualification,False
-2016-09-04,Romania,Montenegro,1,1,FIFA World Cup qualification,False
-2016-09-04,Uganda,Comoros,1,0,African Cup of Nations qualification,False
-2016-09-04,Norway,Germany,0,3,FIFA World Cup qualification,False
-2016-09-04,Malta,Scotland,1,5,FIFA World Cup qualification,False
 2016-09-04,Niger,Burundi,3,1,African Cup of Nations qualification,False
+2016-09-04,Malta,Scotland,1,5,FIFA World Cup qualification,False
+2016-09-04,Zambia,Kenya,1,1,African Cup of Nations qualification,False
+2016-09-04,Norway,Germany,0,3,FIFA World Cup qualification,False
+2016-09-04,Romania,Montenegro,1,1,FIFA World Cup qualification,False
+2016-09-04,Slovakia,England,0,1,FIFA World Cup qualification,False
+2016-09-04,Togo,Djibouti,5,0,African Cup of Nations qualification,False
+2016-09-04,Tunisia,Liberia,4,1,African Cup of Nations qualification,False
+2016-09-04,Uganda,Comoros,1,0,African Cup of Nations qualification,False
+2016-09-04,Morocco,São Tomé and Príncipe,2,0,African Cup of Nations qualification,False
+2016-09-04,San Marino,Azerbaijan,0,1,FIFA World Cup qualification,False
 2016-09-04,Mali,Benin,5,2,African Cup of Nations qualification,False
-2016-09-04,Czech Republic,Northern Ireland,0,0,FIFA World Cup qualification,False
+2016-09-04,Equatorial Guinea,South Sudan,4,0,African Cup of Nations qualification,False
 2016-09-04,Lithuania,Slovenia,2,2,FIFA World Cup qualification,False
 2016-09-04,Kazakhstan,Poland,2,2,FIFA World Cup qualification,False
 2016-09-04,Guinea,Zimbabwe,1,0,African Cup of Nations qualification,False
-2016-09-04,Equatorial Guinea,South Sudan,4,0,African Cup of Nations qualification,False
 2016-09-04,Denmark,Armenia,1,0,FIFA World Cup qualification,False
+2016-09-04,Czech Republic,Northern Ireland,0,0,FIFA World Cup qualification,False
 2016-09-04,DR Congo,Central African Republic,4,1,African Cup of Nations qualification,False
 2016-09-04,Congo,Guinea-Bissau,1,0,African Cup of Nations qualification,False
 2016-09-04,Burkina Faso,Botswana,2,1,African Cup of Nations qualification,False
 2016-09-04,Bahrain,Jordan,0,0,Friendly,False
 2016-09-04,Algeria,Lesotho,6,0,African Cup of Nations qualification,False
-2016-09-04,Zambia,Kenya,1,1,African Cup of Nations qualification,False
 2016-09-04,Malawi,Eswatini,1,0,African Cup of Nations qualification,False
-2016-09-05,Spain,Liechtenstein,8,0,FIFA World Cup qualification,False
 2016-09-05,Serbia,Republic of Ireland,2,2,FIFA World Cup qualification,False
 2016-09-05,Wales,Moldova,4,0,FIFA World Cup qualification,False
 2016-09-05,Ukraine,Iceland,1,1,FIFA World Cup qualification,False
+2016-09-05,Spain,Liechtenstein,8,0,FIFA World Cup qualification,False
 2016-09-05,Lebanon,Afghanistan,2,0,Friendly,False
-2016-09-05,Georgia,Austria,1,2,FIFA World Cup qualification,False
-2016-09-05,Israel,Italy,1,3,FIFA World Cup qualification,False
-2016-09-05,Finland,Kosovo,1,1,FIFA World Cup qualification,False
 2016-09-05,Croatia,Turkey,1,1,FIFA World Cup qualification,False
+2016-09-05,Georgia,Austria,1,2,FIFA World Cup qualification,False
+2016-09-05,Finland,Kosovo,1,1,FIFA World Cup qualification,False
+2016-09-05,Israel,Italy,1,3,FIFA World Cup qualification,False
 2016-09-05,Albania,North Macedonia,2,1,FIFA World Cup qualification,False
 2016-09-06,Mexico,Honduras,0,0,FIFA World Cup qualification,False
 2016-09-06,Palestine,Tajikistan,1,1,Friendly,False
@@ -1666,92 +1665,92 @@ Date,HomeTeam,AwayTeam,FTHG,FTAG,Tournament,Neutral
 2016-09-06,Venezuela,Argentina,2,2,FIFA World Cup qualification,False
 2016-09-06,Guatemala,Saint Vincent and the Grenadines,9,3,FIFA World Cup qualification,False
 2016-09-06,Syria,South Korea,0,0,FIFA World Cup qualification,True
-2016-09-06,Jamaica,Haiti,0,2,FIFA World Cup qualification,False
+2016-09-06,Kyrgyzstan,Philippines,1,2,Friendly,False
 2016-09-06,South Africa,Egypt,1,0,Friendly,False
-2016-09-06,Bulgaria,Luxembourg,4,3,FIFA World Cup qualification,False
-2016-09-06,Andorra,Latvia,0,1,FIFA World Cup qualification,False
+2016-09-06,Iraq,Saudi Arabia,1,2,FIFA World Cup qualification,True
 2016-09-06,Bangladesh,Bhutan,0,0,AFC Asian Cup qualification,False
 2016-09-06,Belarus,France,0,0,FIFA World Cup qualification,False
 2016-09-06,Bosnia and Herzegovina,Estonia,5,0,FIFA World Cup qualification,False
 2016-09-06,Brazil,Colombia,2,1,FIFA World Cup qualification,False
-2016-09-06,Iraq,Saudi Arabia,1,2,FIFA World Cup qualification,True
+2016-09-06,Bulgaria,Luxembourg,4,3,FIFA World Cup qualification,False
 2016-09-06,Cameroon,Gabon,2,1,Friendly,False
 2016-09-06,Canada,El Salvador,3,1,FIFA World Cup qualification,False
-2016-09-06,Kyrgyzstan,Philippines,1,2,Friendly,False
+2016-09-06,Chile,Bolivia,3,0,FIFA World Cup qualification,False
+2016-09-06,Jamaica,Haiti,0,2,FIFA World Cup qualification,False
 2016-09-06,China,Iran,0,0,FIFA World Cup qualification,False
 2016-09-06,Costa Rica,Panama,3,1,FIFA World Cup qualification,False
 2016-09-06,Cyprus,Belgium,0,3,FIFA World Cup qualification,False
 2016-09-06,Faroe Islands,Hungary,0,0,FIFA World Cup qualification,False
 2016-09-06,Gibraltar,Greece,1,4,FIFA World Cup qualification,True
 2016-09-06,Indonesia,Malaysia,3,0,Friendly,False
-2016-09-06,Chile,Bolivia,3,0,FIFA World Cup qualification,False
+2016-09-06,Andorra,Latvia,0,1,FIFA World Cup qualification,False
 2016-09-29,Qatar,Serbia,3,0,Friendly,False
 2016-09-30,Botswana,Angola,1,1,Friendly,False
 2016-10-04,DR Congo,Kenya,0,1,Friendly,False
 2016-10-04,Togo,Uganda,1,0,Friendly,False
-2016-10-05,Trinidad and Tobago,Dominican Republic,4,0,CFU Caribbean Cup qualification,False
-2016-10-05,Tajikistan,Palestine,3,3,Friendly,False
-2016-10-05,Solomon Islands,New Caledonia,0,3,Friendly,False
 2016-10-05,Curaçao,Antigua and Barbuda,3,0,CFU Caribbean Cup qualification,False
-2016-10-06,North Macedonia,Israel,1,2,FIFA World Cup qualification,False
-2016-10-06,Vietnam,North Korea,5,2,Friendly,False
-2016-10-06,Uzbekistan,Iran,0,1,FIFA World Cup qualification,False
+2016-10-05,Solomon Islands,New Caledonia,0,3,Friendly,False
+2016-10-05,Tajikistan,Palestine,3,3,Friendly,False
+2016-10-05,Trinidad and Tobago,Dominican Republic,4,0,CFU Caribbean Cup qualification,False
+2016-10-06,Mauritania,Canada,0,4,Friendly,True
+2016-10-06,Moldova,Serbia,0,3,FIFA World Cup qualification,False
+2016-10-06,Paraguay,Colombia,0,1,FIFA World Cup qualification,False
+2016-10-06,Peru,Argentina,2,2,FIFA World Cup qualification,False
+2016-10-06,Saudi Arabia,Australia,2,2,FIFA World Cup qualification,False
 2016-10-06,Uruguay,Venezuela,3,0,FIFA World Cup qualification,False
 2016-10-06,United Arab Emirates,Thailand,3,1,FIFA World Cup qualification,False
+2016-10-06,North Macedonia,Israel,1,2,FIFA World Cup qualification,False
+2016-10-06,Uzbekistan,Iran,0,1,FIFA World Cup qualification,False
+2016-10-06,Vietnam,North Korea,5,2,Friendly,False
 2016-10-06,Turkey,Ukraine,2,2,FIFA World Cup qualification,False
-2016-10-06,Saudi Arabia,Australia,2,2,FIFA World Cup qualification,False
-2016-10-06,Peru,Argentina,2,2,FIFA World Cup qualification,False
-2016-10-06,Paraguay,Colombia,0,1,FIFA World Cup qualification,False
-2016-10-06,Moldova,Serbia,0,3,FIFA World Cup qualification,False
-2016-10-06,Mauritania,Canada,0,4,Friendly,True
 2016-10-06,Liechtenstein,Albania,0,2,FIFA World Cup qualification,False
-2016-10-06,Brazil,Bolivia,5,0,FIFA World Cup qualification,False
-2016-10-06,Kosovo,Croatia,0,6,FIFA World Cup qualification,True
-2016-10-06,Kyrgyzstan,Lebanon,0,0,Friendly,False
 2016-10-06,Austria,Wales,2,2,FIFA World Cup qualification,False
+2016-10-06,Kosovo,Croatia,0,6,FIFA World Cup qualification,True
+2016-10-06,Brazil,Bolivia,5,0,FIFA World Cup qualification,False
 2016-10-06,China,Syria,0,1,FIFA World Cup qualification,False
 2016-10-06,Ecuador,Chile,3,0,FIFA World Cup qualification,False
+2016-10-06,Iceland,Finland,3,2,FIFA World Cup qualification,False
 2016-10-06,Cambodia,Hong Kong,0,2,Friendly,False
-2016-10-06,Republic of Ireland,Georgia,1,0,FIFA World Cup qualification,False
 2016-10-06,Italy,Spain,1,1,FIFA World Cup qualification,False
 2016-10-06,Japan,Iraq,2,1,FIFA World Cup qualification,False
 2016-10-06,South Korea,Qatar,3,2,FIFA World Cup qualification,False
-2016-10-06,Iceland,Finland,3,2,FIFA World Cup qualification,False
-2016-10-07,Luxembourg,Sweden,0,1,FIFA World Cup qualification,False
+2016-10-06,Republic of Ireland,Georgia,1,0,FIFA World Cup qualification,False
+2016-10-06,Kyrgyzstan,Lebanon,0,0,Friendly,False
+2016-10-07,Latvia,Faroe Islands,0,2,FIFA World Cup qualification,False
 2016-10-07,Singapore,Malaysia,0,0,Friendly,False
 2016-10-07,Portugal,Andorra,6,0,FIFA World Cup qualification,False
 2016-10-07,Philippines,Bahrain,1,3,Friendly,False
 2016-10-07,Oman,Jordan,1,1,Friendly,False
 2016-10-07,Netherlands,Belarus,4,1,FIFA World Cup qualification,False
-2016-10-07,Latvia,Faroe Islands,0,2,FIFA World Cup qualification,False
-2016-10-07,France,Bulgaria,4,1,FIFA World Cup qualification,False
-2016-10-07,Greece,Cyprus,2,0,FIFA World Cup qualification,False
+2016-10-07,Luxembourg,Sweden,0,1,FIFA World Cup qualification,False
+2016-10-07,Hungary,Switzerland,2,3,FIFA World Cup qualification,False
 2016-10-07,Ghana,Uganda,0,0,FIFA World Cup qualification,False
+2016-10-07,France,Bulgaria,4,1,FIFA World Cup qualification,False
 2016-10-07,Estonia,Gibraltar,4,0,FIFA World Cup qualification,False
 2016-10-07,Cuba,United States,0,2,Friendly,False
 2016-10-07,Belgium,Bosnia and Herzegovina,4,0,FIFA World Cup qualification,False
-2016-10-07,Hungary,Switzerland,2,3,FIFA World Cup qualification,False
-2016-10-08,Northern Ireland,San Marino,4,0,FIFA World Cup qualification,False
-2016-10-08,Poland,Denmark,3,2,FIFA World Cup qualification,False
-2016-10-08,Scotland,Lithuania,1,1,FIFA World Cup qualification,False
-2016-10-08,Senegal,Cape Verde,2,0,FIFA World Cup qualification,False
-2016-10-08,Dominican Republic,Martinique,1,2,CFU Caribbean Cup qualification,False
-2016-10-08,Solomon Islands,New Caledonia,0,1,Friendly,False
-2016-10-08,Suriname,Guyana,3,2,CFU Caribbean Cup qualification,False
-2016-10-08,Taiwan,Timor-Leste,2,1,AFC Asian Cup qualification,False
+2016-10-07,Greece,Cyprus,2,0,FIFA World Cup qualification,False
 2016-10-08,Montenegro,Kazakhstan,5,0,FIFA World Cup qualification,False
+2016-10-08,Suriname,Guyana,3,2,CFU Caribbean Cup qualification,False
+2016-10-08,Solomon Islands,New Caledonia,0,1,Friendly,False
 2016-10-08,Slovenia,Slovakia,1,0,FIFA World Cup qualification,False
+2016-10-08,Senegal,Cape Verde,2,0,FIFA World Cup qualification,False
+2016-10-08,Taiwan,Timor-Leste,2,1,AFC Asian Cup qualification,False
+2016-10-08,Scotland,Lithuania,1,1,FIFA World Cup qualification,False
+2016-10-08,Poland,Denmark,3,2,FIFA World Cup qualification,False
+2016-10-08,Northern Ireland,San Marino,4,0,FIFA World Cup qualification,False
 2016-10-08,Mexico,New Zealand,2,1,Friendly,True
-2016-10-08,Burkina Faso,South Africa,1,1,FIFA World Cup qualification,False
+2016-10-08,DR Congo,Libya,4,0,FIFA World Cup qualification,False
 2016-10-08,Germany,Czech Republic,3,0,FIFA World Cup qualification,False
+2016-10-08,Ivory Coast,Mali,3,1,FIFA World Cup qualification,False
 2016-10-08,Azerbaijan,Norway,1,0,FIFA World Cup qualification,False
 2016-10-08,Belize,Honduras,1,2,Friendly,False
-2016-10-08,Ivory Coast,Mali,3,1,FIFA World Cup qualification,False
+2016-10-08,Burkina Faso,South Africa,1,1,FIFA World Cup qualification,False
 2016-10-08,Armenia,Romania,0,5,FIFA World Cup qualification,False
 2016-10-08,England,Malta,2,0,FIFA World Cup qualification,False
 2016-10-08,French Guiana,Saint Kitts and Nevis,1,0,CFU Caribbean Cup qualification,False
 2016-10-08,Gabon,Morocco,0,0,FIFA World Cup qualification,False
-2016-10-08,DR Congo,Libya,4,0,FIFA World Cup qualification,False
+2016-10-08,Dominican Republic,Martinique,1,2,CFU Caribbean Cup qualification,False
 2016-10-09,Moldova,Republic of Ireland,1,3,FIFA World Cup qualification,False
 2016-10-09,Wales,Georgia,1,1,FIFA World Cup qualification,False
 2016-10-09,Ukraine,Kosovo,3,0,FIFA World Cup qualification,True
@@ -1798,12 +1797,12 @@ Date,HomeTeam,AwayTeam,FTHG,FTAG,Tournament,Neutral
 2016-10-11,Bolivia,Ecuador,2,2,FIFA World Cup qualification,False
 2016-10-11,Laos,Maldives,1,1,AFC Asian Cup qualification,False
 2016-10-11,Lebanon,Equatorial Guinea,1,1,Friendly,False
-2016-10-11,Argentina,Paraguay,0,1,FIFA World Cup qualification,False
+2016-10-11,Australia,Japan,1,1,FIFA World Cup qualification,False
 2016-10-11,Chile,Peru,2,1,FIFA World Cup qualification,False
 2016-10-11,Colombia,Uruguay,2,2,FIFA World Cup qualification,False
 2016-10-11,Czech Republic,Azerbaijan,0,0,FIFA World Cup qualification,False
 2016-10-11,Denmark,Montenegro,0,1,FIFA World Cup qualification,False
-2016-10-11,Australia,Japan,1,1,FIFA World Cup qualification,False
+2016-10-11,Argentina,Paraguay,0,1,FIFA World Cup qualification,False
 2016-10-11,Hong Kong,Singapore,2,0,Friendly,False
 2016-10-11,Iran,South Korea,1,0,FIFA World Cup qualification,False
 2016-10-11,Iraq,Thailand,4,0,FIFA World Cup qualification,True
@@ -1812,45 +1811,45 @@ Date,HomeTeam,AwayTeam,FTHG,FTAG,Tournament,Neutral
 2016-10-11,Germany,Northern Ireland,2,0,FIFA World Cup qualification,False
 2016-10-15,Brunei,Timor-Leste,2,1,AFF Championship qualification,True
 2016-10-15,Cambodia,Laos,2,1,AFF Championship qualification,False
-2016-10-18,Cambodia,Brunei,3,0,AFF Championship qualification,False
 2016-10-18,Timor-Leste,Laos,1,2,AFF Championship qualification,True
+2016-10-18,Cambodia,Brunei,3,0,AFF Championship qualification,False
 2016-10-21,Cambodia,Timor-Leste,3,2,AFF Championship qualification,False
 2016-10-21,Laos,Brunei,4,3,AFF Championship qualification,True
 2016-11-02,Brunei,Timor-Leste,4,0,AFC Solidarity Cup,True
-2016-11-03,Sri Lanka,Laos,1,2,AFC Solidarity Cup,True
 2016-11-03,Macau,Mongolia,2,1,AFC Solidarity Cup,True
+2016-11-03,Sri Lanka,Laos,1,2,AFC Solidarity Cup,True
 2016-11-04,Myanmar,Indonesia,0,0,Friendly,False
-2016-11-05,Zimbabwe,Zambia,1,0,Friendly,False
 2016-11-05,Timor-Leste,Nepal,0,0,AFC Solidarity Cup,True
-2016-11-06,North Korea,Taiwan,2,0,EAFF Championship,True
+2016-11-05,Zimbabwe,Zambia,1,0,Friendly,False
 2016-11-06,Laos,Macau,1,4,AFC Solidarity Cup,True
+2016-11-06,North Korea,Taiwan,2,0,EAFF Championship,True
+2016-11-06,Mongolia,Sri Lanka,2,0,AFC Solidarity Cup,True
 2016-11-06,Hong Kong,Guam,3,2,EAFF Championship,False
 2016-11-06,Jordan,Iraq,0,0,Friendly,False
-2016-11-06,Mongolia,Sri Lanka,2,0,AFC Solidarity Cup,True
 2016-11-07,Tahiti,Solomon Islands,3,0,FIFA World Cup qualification,False
 2016-11-08,Nepal,Brunei,3,0,AFC Solidarity Cup,True
 2016-11-08,Uganda,Zambia,0,1,Friendly,False
 2016-11-08,Vietnam,Indonesia,3,2,Friendly,False
-2016-11-09,United Arab Emirates,Bahrain,2,0,Friendly,False
 2016-11-09,Tajikistan,Turkmenistan,3,0,Friendly,False
 2016-11-09,Syria,Singapore,2,0,Friendly,True
 2016-11-09,Sri Lanka,Macau,1,1,AFC Solidarity Cup,True
 2016-11-09,Philippines,Kyrgyzstan,1,0,Friendly,False
 2016-11-09,Netherlands,Belgium,1,1,Friendly,False
-2016-11-09,Mongolia,Laos,0,3,AFC Solidarity Cup,True
+2016-11-09,United Arab Emirates,Bahrain,2,0,Friendly,False
 2016-11-09,Hong Kong,Taiwan,4,2,EAFF Championship,False
 2016-11-09,Haiti,French Guiana,2,5,CFU Caribbean Cup qualification,False
 2016-11-09,Guam,North Korea,0,2,EAFF Championship,True
 2016-11-09,Greece,Belarus,0,1,Friendly,False
+2016-11-09,Mongolia,Laos,0,3,AFC Solidarity Cup,True
 2016-11-10,Venezuela,Bolivia,5,0,FIFA World Cup qualification,False
 2016-11-10,Uzbekistan,Jordan,1,0,Friendly,False
 2016-11-10,Uruguay,Ecuador,2,1,FIFA World Cup qualification,False
-2016-11-10,Qatar,Russia,2,1,Friendly,False
-2016-11-10,Colombia,Chile,0,0,FIFA World Cup qualification,False
-2016-11-10,Lebanon,Palestine,1,1,Friendly,False
-2016-11-10,Iran,Papua New Guinea,8,1,Friendly,True
-2016-11-10,Brazil,Argentina,3,0,FIFA World Cup qualification,False
 2016-11-10,Paraguay,Peru,1,4,FIFA World Cup qualification,False
+2016-11-10,Qatar,Russia,2,1,Friendly,False
+2016-11-10,Iran,Papua New Guinea,8,1,Friendly,True
+2016-11-10,Colombia,Chile,0,0,FIFA World Cup qualification,False
+2016-11-10,Brazil,Argentina,3,0,FIFA World Cup qualification,False
+2016-11-10,Lebanon,Palestine,1,1,Friendly,False
 2016-11-11,Northern Ireland,Azerbaijan,4,0,FIFA World Cup qualification,False
 2016-11-11,United States,Mexico,1,2,FIFA World Cup qualification,False
 2016-11-11,Trinidad and Tobago,Costa Rica,0,2,FIFA World Cup qualification,False
@@ -1859,14 +1858,14 @@ Date,HomeTeam,AwayTeam,FTHG,FTAG,Tournament,Neutral
 2016-11-11,San Marino,Germany,0,8,FIFA World Cup qualification,False
 2016-11-11,Romania,Poland,0,3,FIFA World Cup qualification,False
 2016-11-11,Malta,Slovenia,0,1,FIFA World Cup qualification,False
-2016-11-11,Czech Republic,Norway,2,1,FIFA World Cup qualification,False
+2016-11-11,Armenia,Montenegro,3,2,FIFA World Cup qualification,False
 2016-11-11,South Korea,Canada,2,0,Friendly,False
 2016-11-11,Japan,Oman,4,0,Kirin Challenge Cup,False
 2016-11-11,Honduras,Panama,0,1,FIFA World Cup qualification,False
 2016-11-11,France,Sweden,2,1,FIFA World Cup qualification,False
 2016-11-11,England,Scotland,3,0,FIFA World Cup qualification,False
 2016-11-11,Denmark,Kazakhstan,4,1,FIFA World Cup qualification,False
-2016-11-11,Armenia,Montenegro,3,2,FIFA World Cup qualification,False
+2016-11-11,Czech Republic,Norway,2,1,FIFA World Cup qualification,False
 2016-11-11,Libya,Tunisia,0,1,FIFA World Cup qualification,True
 2016-11-12,Nepal,Laos,2,2,AFC Solidarity Cup,True
 2016-11-12,New Zealand,New Caledonia,2,0,FIFA World Cup qualification,False
@@ -1878,9 +1877,9 @@ Date,HomeTeam,AwayTeam,FTHG,FTAG,Tournament,Neutral
 2016-11-12,Morocco,Ivory Coast,0,0,FIFA World Cup qualification,False
 2016-11-12,Turkey,Kosovo,2,0,FIFA World Cup qualification,False
 2016-11-12,Mali,Gabon,0,0,FIFA World Cup qualification,False
-2016-11-12,Kenya,Mozambique,1,0,Friendly,False
-2016-11-12,Liechtenstein,Italy,0,4,FIFA World Cup qualification,False
 2016-11-12,Hong Kong,North Korea,0,1,EAFF Championship,False
+2016-11-12,Liechtenstein,Italy,0,4,FIFA World Cup qualification,False
+2016-11-12,Kenya,Mozambique,1,0,Friendly,False
 2016-11-12,Georgia,Moldova,1,1,FIFA World Cup qualification,False
 2016-11-12,Croatia,Iceland,2,0,FIFA World Cup qualification,False
 2016-11-12,Cape Verde,Burkina Faso,0,2,FIFA World Cup qualification,False
@@ -1924,7 +1923,7 @@ Date,HomeTeam,AwayTeam,FTHG,FTAG,Tournament,Neutral
 2016-11-15,South Korea,Uzbekistan,2,1,FIFA World Cup qualification,False
 2016-11-15,Peru,Brazil,0,2,FIFA World Cup qualification,False
 2016-11-15,Kenya,Liberia,1,0,Friendly,False
-2016-11-15,Gabon,Comoros,1,1,Friendly,True
+2016-11-15,England,Spain,2,2,Friendly,False
 2016-11-15,Japan,Saudi Arabia,2,1,FIFA World Cup qualification,False
 2016-11-15,Argentina,Colombia,3,0,FIFA World Cup qualification,False
 2016-11-15,Austria,Slovakia,0,0,Friendly,False
@@ -1934,9 +1933,9 @@ Date,HomeTeam,AwayTeam,FTHG,FTAG,Tournament,Neutral
 2016-11-15,Costa Rica,United States,4,0,FIFA World Cup qualification,False
 2016-11-15,Chile,Uruguay,3,1,FIFA World Cup qualification,False
 2016-11-15,Ecuador,Venezuela,3,0,FIFA World Cup qualification,False
-2016-11-15,England,Spain,2,2,Friendly,False
-2016-11-15,France,Ivory Coast,0,0,Friendly,False
 2016-11-15,Jordan,Lebanon,0,0,Friendly,False
+2016-11-15,France,Ivory Coast,0,0,Friendly,False
+2016-11-15,Gabon,Comoros,1,1,Friendly,True
 2016-11-15,Honduras,Trinidad and Tobago,3,1,FIFA World Cup qualification,False
 2016-11-15,Italy,Germany,0,0,Friendly,False
 2016-11-15,Czech Republic,Denmark,1,1,Friendly,False
@@ -2011,9 +2010,9 @@ Date,HomeTeam,AwayTeam,FTHG,FTAG,Tournament,Neutral
 2017-01-22,Guinea-Bissau,Burkina Faso,0,2,African Cup of Nations,True
 2017-01-22,Panama,Costa Rica,1,0,UNCAF Cup,False
 2017-01-22,Gabon,Cameroon,0,0,African Cup of Nations,False
+2017-01-22,Belize,Honduras,0,1,UNCAF Cup,True
 2017-01-22,Bermuda,Canada,2,4,Friendly,False
 2017-01-22,El Salvador,Nicaragua,1,0,UNCAF Cup,True
-2017-01-22,Belize,Honduras,0,1,UNCAF Cup,True
 2017-01-23,Senegal,Algeria,2,2,African Cup of Nations,True
 2017-01-23,Uzbekistan,Georgia,2,2,Friendly,True
 2017-01-23,Zimbabwe,Tunisia,2,4,African Cup of Nations,True
@@ -2044,25 +2043,25 @@ Date,HomeTeam,AwayTeam,FTHG,FTAG,Tournament,Neutral
 2017-03-19,San Marino,Moldova,0,2,Friendly,False
 2017-03-21,Indonesia,Myanmar,1,3,Friendly,False
 2017-03-22,Vietnam,Taiwan,1,1,Friendly,False
+2017-03-22,Scotland,Canada,1,1,Friendly,False
 2017-03-22,São Tomé and Príncipe,Madagascar,0,1,African Cup of Nations qualification,False
 2017-03-22,Philippines,Malaysia,0,0,Friendly,False
 2017-03-22,Germany,England,1,0,Friendly,False
 2017-03-22,Yemen,Palestine,0,1,Friendly,True
 2017-03-22,Czech Republic,Lithuania,3,0,Friendly,False
-2017-03-22,Djibouti,South Sudan,2,0,African Cup of Nations qualification,False
-2017-03-22,Cambodia,India,2,3,Friendly,False
-2017-03-22,Scotland,Canada,1,1,Friendly,False
-2017-03-22,Curaçao,El Salvador,1,1,Friendly,False
 2017-03-22,Cyprus,Kazakhstan,3,1,Friendly,False
+2017-03-22,Curaçao,El Salvador,1,1,Friendly,False
+2017-03-22,Cambodia,India,2,3,Friendly,False
+2017-03-22,Djibouti,South Sudan,2,0,African Cup of Nations qualification,False
 2017-03-23,Venezuela,Peru,2,2,FIFA World Cup qualification,False
+2017-03-23,Uruguay,Brazil,1,4,FIFA World Cup qualification,False
 2017-03-23,United Arab Emirates,Japan,0,2,FIFA World Cup qualification,False
 2017-03-23,Thailand,Saudi Arabia,0,3,FIFA World Cup qualification,False
 2017-03-23,Syria,Uzbekistan,1,0,FIFA World Cup qualification,True
 2017-03-23,Qatar,Iran,0,1,FIFA World Cup qualification,False
-2017-03-23,Paraguay,Ecuador,2,1,FIFA World Cup qualification,False
 2017-03-23,Papua New Guinea,Tahiti,1,3,FIFA World Cup qualification,False
 2017-03-23,Nigeria,Senegal,1,1,Friendly,True
-2017-03-23,Uruguay,Brazil,1,4,FIFA World Cup qualification,False
+2017-03-23,Paraguay,Ecuador,2,1,FIFA World Cup qualification,False
 2017-03-23,Jordan,Hong Kong,4,0,Friendly,False
 2017-03-23,Iraq,Australia,1,1,FIFA World Cup qualification,True
 2017-03-23,Colombia,Bolivia,1,0,FIFA World Cup qualification,False
@@ -2071,54 +2070,54 @@ Date,HomeTeam,AwayTeam,FTHG,FTAG,Tournament,Neutral
 2017-03-23,Argentina,Chile,1,0,FIFA World Cup qualification,False
 2017-03-23,Afghanistan,Singapore,2,1,Friendly,True
 2017-03-23,Kenya,Uganda,1,1,Friendly,False
-2017-03-24,Mexico,Costa Rica,2,0,FIFA World Cup qualification,False
 2017-03-24,Morocco,Burkina Faso,2,0,Friendly,False
 2017-03-24,Russia,Ivory Coast,0,2,Friendly,False
+2017-03-24,Spain,Israel,4,1,FIFA World Cup qualification,False
+2017-03-24,Turkey,Finland,2,0,FIFA World Cup qualification,False
 2017-03-24,Tunisia,Cameroon,0,1,Friendly,False
+2017-03-24,United States,Honduras,6,0,FIFA World Cup qualification,False
+2017-03-24,Mexico,Costa Rica,2,0,FIFA World Cup qualification,False
 2017-03-24,Trinidad and Tobago,Panama,1,0,FIFA World Cup qualification,False
 2017-03-24,Mauritania,Benin,1,0,Friendly,False
-2017-03-24,Turkey,Finland,2,0,FIFA World Cup qualification,False
-2017-03-24,Spain,Israel,4,1,FIFA World Cup qualification,False
-2017-03-24,Liechtenstein,North Macedonia,0,3,FIFA World Cup qualification,False
-2017-03-24,Republic of Ireland,Wales,0,0,FIFA World Cup qualification,False
+2017-03-24,Comoros,Mauritius,2,0,African Cup of Nations qualification,False
+2017-03-24,Libya,Togo,0,0,Friendly,True
 2017-03-24,Kosovo,Iceland,1,2,FIFA World Cup qualification,True
 2017-03-24,Italy,Albania,2,0,FIFA World Cup qualification,False
+2017-03-24,Republic of Ireland,Wales,0,0,FIFA World Cup qualification,False
 2017-03-24,Guinea,Gabon,2,2,Friendly,True
 2017-03-24,Georgia,Serbia,1,3,FIFA World Cup qualification,False
 2017-03-24,Croatia,Ukraine,1,0,FIFA World Cup qualification,False
-2017-03-24,Comoros,Mauritius,2,0,African Cup of Nations qualification,False
-2017-03-24,United States,Honduras,6,0,FIFA World Cup qualification,False
-2017-03-24,Libya,Togo,0,0,Friendly,True
 2017-03-24,Austria,Moldova,2,0,FIFA World Cup qualification,False
-2017-03-25,South Africa,Guinea-Bissau,3,1,Friendly,False
-2017-03-25,Switzerland,Latvia,1,0,FIFA World Cup qualification,False
-2017-03-25,Alderney,Jersey,1,2,Muratti Vase,False
+2017-03-24,Liechtenstein,North Macedonia,0,3,FIFA World Cup qualification,False
 2017-03-25,Portugal,Hungary,3,0,FIFA World Cup qualification,False
 2017-03-25,Tanzania,Botswana,2,0,Friendly,False
-2017-03-25,Mozambique,Angola,2,0,Friendly,False
+2017-03-25,Alderney,Jersey,1,2,Muratti Vase,False
 2017-03-25,Sweden,Belarus,4,0,FIFA World Cup qualification,False
+2017-03-25,South Africa,Guinea-Bissau,3,1,Friendly,False
+2017-03-25,Mozambique,Angola,2,0,Friendly,False
+2017-03-25,Switzerland,Latvia,1,0,FIFA World Cup qualification,False
 2017-03-25,Fiji,New Zealand,0,2,FIFA World Cup qualification,False
 2017-03-25,Andorra,Faroe Islands,0,0,FIFA World Cup qualification,False
 2017-03-25,Belgium,Greece,1,1,FIFA World Cup qualification,False
-2017-03-25,Bosnia and Herzegovina,Gibraltar,5,0,FIFA World Cup qualification,False
 2017-03-25,Luxembourg,France,1,3,FIFA World Cup qualification,False
 2017-03-25,Bulgaria,Netherlands,2,0,FIFA World Cup qualification,False
 2017-03-25,Cyprus,Estonia,0,0,FIFA World Cup qualification,False
-2017-03-26,Armenia,Kazakhstan,2,0,FIFA World Cup qualification,False
-2017-03-26,Azerbaijan,Germany,1,4,FIFA World Cup qualification,False
-2017-03-26,Barbados,Martinique,2,1,Friendly,False
-2017-03-26,England,Lithuania,2,0,FIFA World Cup qualification,False
-2017-03-26,Kenya,DR Congo,2,1,Friendly,False
-2017-03-26,Madagascar,São Tomé and Príncipe,3,2,African Cup of Nations qualification,False
-2017-03-26,Malta,Slovakia,1,3,FIFA World Cup qualification,False
-2017-03-26,Montenegro,Poland,1,2,FIFA World Cup qualification,False
-2017-03-26,Northern Ireland,Norway,2,0,FIFA World Cup qualification,False
-2017-03-26,Romania,Denmark,0,0,FIFA World Cup qualification,False
-2017-03-26,San Marino,Czech Republic,0,6,FIFA World Cup qualification,False
+2017-03-25,Bosnia and Herzegovina,Gibraltar,5,0,FIFA World Cup qualification,False
 2017-03-26,Scotland,Slovenia,1,0,FIFA World Cup qualification,False
+2017-03-26,San Marino,Czech Republic,0,6,FIFA World Cup qualification,False
+2017-03-26,Romania,Denmark,0,0,FIFA World Cup qualification,False
+2017-03-26,Northern Ireland,Norway,2,0,FIFA World Cup qualification,False
+2017-03-26,Montenegro,Poland,1,2,FIFA World Cup qualification,False
+2017-03-26,Malta,Slovakia,1,3,FIFA World Cup qualification,False
+2017-03-26,Madagascar,São Tomé and Príncipe,3,2,African Cup of Nations qualification,False
+2017-03-26,Kenya,DR Congo,2,1,Friendly,False
+2017-03-26,England,Lithuania,2,0,FIFA World Cup qualification,False
+2017-03-26,Barbados,Martinique,2,1,Friendly,False
+2017-03-26,Azerbaijan,Germany,1,4,FIFA World Cup qualification,False
+2017-03-26,Armenia,Kazakhstan,2,0,FIFA World Cup qualification,False
 2017-03-26,Zimbabwe,Zambia,0,0,Friendly,False
-2017-03-27,Mauritania,Congo,2,1,Friendly,False
 2017-03-27,Turkey,Moldova,3,1,Friendly,False
+2017-03-27,Mauritania,Congo,2,1,Friendly,False
 2017-03-27,Central African Republic,Gambia,1,2,Friendly,True
 2017-03-27,Ivory Coast,Senegal,1,1,Friendly,True
 2017-03-28,Luxembourg,Cape Verde,0,2,Friendly,False
@@ -2131,7 +2130,7 @@ Date,HomeTeam,AwayTeam,FTHG,FTAG,Tournament,Neutral
 2017-03-28,New Zealand,Fiji,2,0,FIFA World Cup qualification,False
 2017-03-28,Oman,Bhutan,14,0,AFC Asian Cup qualification,False
 2017-03-28,Panama,United States,1,1,FIFA World Cup qualification,False
-2017-03-28,Peru,Uruguay,2,1,FIFA World Cup qualification,False
+2017-03-28,Philippines,Nepal,4,1,AFC Asian Cup qualification,False
 2017-03-28,Portugal,Sweden,2,3,Friendly,False
 2017-03-28,Russia,Belgium,3,3,Friendly,False
 2017-03-28,Saudi Arabia,Iraq,1,0,FIFA World Cup qualification,False
@@ -2139,13 +2138,12 @@ Date,HomeTeam,AwayTeam,FTHG,FTAG,Tournament,Neutral
 2017-03-28,South Sudan,Djibouti,6,0,African Cup of Nations qualification,False
 2017-03-28,Tanzania,Burundi,2,1,Friendly,False
 2017-03-28,Trinidad and Tobago,Mexico,0,1,FIFA World Cup qualification,False
+2017-03-28,Uzbekistan,Qatar,1,0,FIFA World Cup qualification,False
 2017-03-28,Tahiti,Papua New Guinea,1,2,FIFA World Cup qualification,False
+2017-03-28,Peru,Uruguay,2,1,FIFA World Cup qualification,False
 2017-03-28,Yemen,Tajikistan,2,1,AFC Asian Cup qualification,True
 2017-03-28,Lebanon,Hong Kong,2,0,AFC Asian Cup qualification,False
-2017-03-28,Philippines,Nepal,4,1,AFC Asian Cup qualification,False
-2017-03-28,Uzbekistan,Qatar,1,0,FIFA World Cup qualification,False
-2017-03-28,Kyrgyzstan,Macau,1,0,AFC Asian Cup qualification,False
-2017-03-28,Jordan,Cambodia,7,0,AFC Asian Cup qualification,False
+2017-03-28,South Korea,Syria,1,0,FIFA World Cup qualification,False
 2017-03-28,Albania,Bosnia and Herzegovina,1,2,Friendly,False
 2017-03-28,Australia,United Arab Emirates,2,0,FIFA World Cup qualification,False
 2017-03-28,Austria,Finland,1,1,Friendly,False
@@ -2155,8 +2153,8 @@ Date,HomeTeam,AwayTeam,FTHG,FTAG,Tournament,Neutral
 2017-03-28,Myanmar,India,0,1,AFC Asian Cup qualification,False
 2017-03-28,Cameroon,Guinea,1,2,Friendly,True
 2017-03-28,Chile,Venezuela,3,1,FIFA World Cup qualification,False
+2017-03-28,Afghanistan,Vietnam,1,1,AFC Asian Cup qualification,True
 2017-03-28,Ecuador,Colombia,0,2,FIFA World Cup qualification,False
-2017-03-28,Egypt,Togo,3,0,Friendly,False
 2017-03-28,Estonia,Croatia,3,0,Friendly,False
 2017-03-28,France,Spain,0,2,Friendly,False
 2017-03-28,Georgia,Latvia,5,0,Friendly,False
@@ -2165,8 +2163,9 @@ Date,HomeTeam,AwayTeam,FTHG,FTAG,Tournament,Neutral
 2017-03-28,Iran,China,1,0,FIFA World Cup qualification,False
 2017-03-28,Republic of Ireland,Iceland,0,1,Friendly,False
 2017-03-28,Japan,Thailand,4,0,FIFA World Cup qualification,False
-2017-03-28,Afghanistan,Vietnam,1,1,AFC Asian Cup qualification,True
-2017-03-28,South Korea,Syria,1,0,FIFA World Cup qualification,False
+2017-03-28,Jordan,Cambodia,7,0,AFC Asian Cup qualification,False
+2017-03-28,Egypt,Togo,3,0,Friendly,False
+2017-03-28,Kyrgyzstan,Macau,1,0,AFC Asian Cup qualification,False
 2017-04-23,Jersey,Panjab,0,2,Friendly,False
 2017-04-26,Martinique,Guadeloupe,4,1,Friendly,False
 2017-04-29,Vatican City,Monaco,0,0,Friendly,False
@@ -2177,8 +2176,8 @@ Date,HomeTeam,AwayTeam,FTHG,FTAG,Tournament,Neutral
 2017-05-13,Guernsey,Jersey,2,1,Muratti Vase,False
 2017-05-17,Guadeloupe,Dominica,2,2,Friendly,False
 2017-05-21,Benin,Burkina Faso,2,2,Friendly,False
-2017-05-25,Ghana,Benin,1,1,Friendly,False
 2017-05-25,Fiji,Solomon Islands,1,1,Friendly,False
+2017-05-25,Ghana,Benin,1,1,Friendly,False
 2017-05-26,Corsica,Nigeria,1,1,Friendly,False
 2017-05-28,El Salvador,Honduras,2,2,Friendly,True
 2017-05-28,Fiji,Solomon Islands,1,0,Friendly,False
@@ -2186,15 +2185,15 @@ Date,HomeTeam,AwayTeam,FTHG,FTAG,Tournament,Neutral
 2017-05-31,Italy,San Marino,8,0,Friendly,False
 2017-05-31,Ivory Coast,Benin,1,1,Friendly,False
 2017-05-31,Morocco,Netherlands,1,2,Friendly,False
-2017-06-01,Nigeria,Togo,3,0,Friendly,True
 2017-06-01,Iraq,Jordan,1,0,Friendly,False
 2017-06-01,Mexico,Republic of Ireland,3,1,Friendly,True
+2017-06-01,Nigeria,Togo,3,0,Friendly,True
 2017-06-01,Switzerland,Belarus,1,0,Friendly,False
 2017-06-02,Oman,Syria,1,1,Friendly,False
-2017-06-02,Nicaragua,Bolivia,0,1,Friendly,False
 2017-06-02,Northern Ireland,New Zealand,1,0,Friendly,False
-2017-06-02,France,Paraguay,5,0,Friendly,False
 2017-06-02,Chile,Burkina Faso,3,0,Friendly,False
+2017-06-02,France,Paraguay,5,0,Friendly,False
+2017-06-02,Nicaragua,Bolivia,0,1,Friendly,False
 2017-06-03,Ethiopia,Uganda,0,0,Friendly,False
 2017-06-03,Portugal,Cyprus,4,0,Friendly,False
 2017-06-03,United States,Venezuela,1,1,Friendly,False
@@ -2360,40 +2359,40 @@ Date,HomeTeam,AwayTeam,FTHG,FTAG,Tournament,Neutral
 2017-06-22,Martinique,Curaçao,1,2,CFU Caribbean Cup,False
 2017-06-24,New Zealand,Portugal,0,4,Confederations Cup,True
 2017-06-24,Russia,Mexico,1,2,Confederations Cup,False
-2017-06-25,Gotland,Frøya,7,1,Island Games,False
 2017-06-25,Western Isles,Greenland,0,3,Island Games,True
-2017-06-25,Alderney,Jersey,0,3,Island Games,True
+2017-06-25,Guernsey,Åland Islands,1,1,Island Games,True
+2017-06-25,Gotland,Frøya,7,1,Island Games,False
 2017-06-25,Ynys Môn,Falkland Islands,3,0,Island Games,True
 2017-06-25,Saare County,Shetland,4,5,Island Games,True
-2017-06-25,Menorca,Orkney,1,0,Island Games,True
+2017-06-25,Alderney,Jersey,0,3,Island Games,True
 2017-06-25,Isle of Man,Hitra,5,0,Island Games,True
-2017-06-25,Mauritius,Angola,0,1,COSAFA Cup,True
 2017-06-25,Tanzania,Malawi,2,0,COSAFA Cup,True
-2017-06-25,Chile,Australia,1,1,Confederations Cup,True
-2017-06-25,Germany,Cameroon,3,1,Confederations Cup,True
-2017-06-25,Guernsey,Åland Islands,1,1,Island Games,True
+2017-06-25,Mauritius,Angola,0,1,COSAFA Cup,True
 2017-06-25,Martinique,French Guiana,0,1,CFU Caribbean Cup,False
 2017-06-25,Jamaica,Curaçao,1,2,CFU Caribbean Cup,True
-2017-06-26,Madagascar,Seychelles,2,0,COSAFA Cup,True
-2017-06-26,Mozambique,Zimbabwe,0,4,COSAFA Cup,True
-2017-06-26,Jersey,Menorca,3,3,Island Games,True
-2017-06-26,Orkney,Alderney,3,0,Island Games,True
-2017-06-26,Gotland,Western Isles,8,0,Island Games,False
-2017-06-26,Frøya,Greenland,2,2,Island Games,True
-2017-06-26,Shetland,Guernsey,0,3,Island Games,True
-2017-06-26,Åland Islands,Saare County,0,0,Island Games,True
-2017-06-26,Falkland Islands,Isle of Man,2,5,Island Games,True
+2017-06-25,Germany,Cameroon,3,1,Confederations Cup,True
+2017-06-25,Menorca,Orkney,1,0,Island Games,True
+2017-06-25,Chile,Australia,1,1,Confederations Cup,True
 2017-06-26,Hitra,Ynys Môn,1,5,Island Games,True
+2017-06-26,Falkland Islands,Isle of Man,2,5,Island Games,True
+2017-06-26,Åland Islands,Saare County,0,0,Island Games,True
+2017-06-26,Shetland,Guernsey,0,3,Island Games,True
+2017-06-26,Frøya,Greenland,2,2,Island Games,True
+2017-06-26,Orkney,Alderney,3,0,Island Games,True
+2017-06-26,Jersey,Menorca,3,3,Island Games,True
+2017-06-26,Mozambique,Zimbabwe,0,4,COSAFA Cup,True
+2017-06-26,Madagascar,Seychelles,2,0,COSAFA Cup,True
+2017-06-26,Gotland,Western Isles,8,0,Island Games,False
+2017-06-27,Guernsey,Saare County,1,1,Island Games,True
+2017-06-27,Hitra,Falkland Islands,2,1,Island Games,True
 2017-06-27,Isle of Man,Ynys Môn,4,0,Island Games,True
 2017-06-27,Åland Islands,Shetland,2,1,Island Games,True
-2017-06-27,Guernsey,Saare County,1,1,Island Games,True
 2017-06-27,Frøya,Western Isles,2,4,Island Games,True
-2017-06-27,Hitra,Falkland Islands,2,1,Island Games,True
+2017-06-27,Gotland,Greenland,0,1,Island Games,False
 2017-06-27,Orkney,Jersey,0,3,Island Games,True
 2017-06-27,Menorca,Alderney,6,0,Island Games,True
 2017-06-27,Malawi,Mauritius,0,0,COSAFA Cup,True
 2017-06-27,Angola,Tanzania,0,0,COSAFA Cup,True
-2017-06-27,Gotland,Greenland,0,1,Island Games,False
 2017-06-28,Portugal,Chile,0,0,Confederations Cup,True
 2017-06-28,Seychelles,Mozambique,1,2,COSAFA Cup,True
 2017-06-28,Saint Lucia,Saint Vincent and the Grenadines,2,1,Windward Islands Tournament,True
@@ -2403,48 +2402,48 @@ Date,HomeTeam,AwayTeam,FTHG,FTAG,Tournament,Neutral
 2017-06-29,Gotland,Jersey,2,3,Island Games,False
 2017-06-29,Ynys Môn,Åland Islands,0,2,Island Games,True
 2017-06-29,Orkney,Shetland,3,1,Island Games,True
+2017-06-29,Tanzania,Mauritius,1,1,COSAFA Cup,True
 2017-06-29,Saare County,Frøya,4,2,Island Games,True
 2017-06-29,Falkland Islands,Alderney,0,3,Island Games,True
-2017-06-29,Tanzania,Mauritius,1,1,COSAFA Cup,True
 2017-06-29,Malawi,Angola,0,0,COSAFA Cup,True
 2017-06-29,Germany,Mexico,4,1,Confederations Cup,True
 2017-06-29,Hitra,Western Isles,1,1,Island Games,True
-2017-06-30,Dominica,Barbados,2,1,Windward Islands Tournament,True
-2017-06-30,Mozambique,Madagascar,1,4,COSAFA Cup,True
+2017-06-30,Greenland,Isle of Man,0,6,Island Games,True
 2017-06-30,Zimbabwe,Seychelles,6,0,COSAFA Cup,True
 2017-06-30,Menorca,Guernsey,0,1,Island Games,True
-2017-06-30,Greenland,Isle of Man,0,6,Island Games,True
-2017-07-01,Namibia,Lesotho,0,0,COSAFA Cup,True
-2017-07-01,United States,Ghana,2,1,Friendly,False
-2017-07-01,Mexico,Paraguay,2,1,Friendly,True
+2017-06-30,Mozambique,Madagascar,1,4,COSAFA Cup,True
+2017-06-30,Dominica,Barbados,2,1,Windward Islands Tournament,True
 2017-07-01,Botswana,Zambia,1,2,COSAFA Cup,True
 2017-07-01,Gambia,Guinea-Bissau,0,0,Friendly,False
+2017-07-01,Mexico,Paraguay,2,1,Friendly,True
+2017-07-01,Namibia,Lesotho,0,0,COSAFA Cup,True
+2017-07-01,United States,Ghana,2,1,Friendly,False
 2017-07-02,Chile,Germany,0,1,Confederations Cup,True
 2017-07-02,Portugal,Mexico,2,1,Confederations Cup,True
 2017-07-02,South Africa,Tanzania,0,1,COSAFA Cup,False
 2017-07-02,Eswatini,Zimbabwe,1,2,COSAFA Cup,True
-2017-07-03,Barbados,Saint Lucia,1,1,Windward Islands Tournament,True
 2017-07-03,Grenada,Saint Vincent and the Grenadines,4,3,Friendly,False
+2017-07-03,Barbados,Saint Lucia,1,1,Windward Islands Tournament,True
+2017-07-04,Namibia,Eswatini,1,0,COSAFA Cup,True
 2017-07-04,South Africa,Botswana,2,0,COSAFA Cup,False
 2017-07-04,Saint Lucia,Dominica,0,0,Windward Islands Tournament,True
 2017-07-04,Saint Vincent and the Grenadines,Barbados,4,2,Friendly,True
-2017-07-04,Namibia,Eswatini,1,0,COSAFA Cup,True
 2017-07-05,Lesotho,Zimbabwe,3,4,COSAFA Cup,True
 2017-07-05,Zambia,Tanzania,4,2,COSAFA Cup,True
-2017-07-06,Grenada,Barbados,0,2,Windward Islands Tournament,False
 2017-07-06,Dominica,Saint Vincent and the Grenadines,2,2,Windward Islands Tournament,True
+2017-07-06,Grenada,Barbados,0,2,Windward Islands Tournament,False
 2017-07-07,Tanzania,Lesotho,0,0,COSAFA Cup,True
-2017-07-07,South Africa,Namibia,1,0,COSAFA Cup,False
-2017-07-07,French Guiana,Canada,2,4,Gold Cup,True
 2017-07-07,Honduras,Costa Rica,0,1,Gold Cup,True
+2017-07-07,French Guiana,Canada,2,4,Gold Cup,True
+2017-07-07,South Africa,Namibia,1,0,COSAFA Cup,False
 2017-07-08,Guinea-Bissau,Gambia,0,1,Friendly,False
 2017-07-08,Martinique,Nicaragua,2,0,Gold Cup,True
 2017-07-08,United States,Panama,1,1,Gold Cup,False
 2017-07-09,Curaçao,Jamaica,0,2,Gold Cup,True
 2017-07-09,Mexico,El Salvador,3,1,Gold Cup,True
 2017-07-09,Zambia,Zimbabwe,1,3,COSAFA Cup,True
-2017-07-11,Honduras,French Guiana,3,0,Gold Cup,True
 2017-07-11,Costa Rica,Canada,1,1,Gold Cup,True
+2017-07-11,Honduras,French Guiana,3,0,Gold Cup,True
 2017-07-12,Panama,Nicaragua,2,1,Gold Cup,True
 2017-07-12,United States,Martinique,3,2,Gold Cup,False
 2017-07-13,El Salvador,Curaçao,2,0,Gold Cup,True
@@ -2454,14 +2453,14 @@ Date,HomeTeam,AwayTeam,FTHG,FTAG,Tournament,Neutral
 2017-07-14,Thailand,North Korea,3,0,King's Cup,False
 2017-07-15,United States,Nicaragua,3,0,Gold Cup,False
 2017-07-15,Panama,Martinique,3,0,Gold Cup,True
-2017-07-16,Jamaica,El Salvador,1,1,Gold Cup,True
-2017-07-16,Thailand,Belarus,0,0,King's Cup,False
-2017-07-16,Burkina Faso,North Korea,3,3,King's Cup,True
 2017-07-16,Curaçao,Mexico,0,2,Gold Cup,True
+2017-07-16,Jamaica,El Salvador,1,1,Gold Cup,True
+2017-07-16,Burkina Faso,North Korea,3,3,King's Cup,True
+2017-07-16,Thailand,Belarus,0,0,King's Cup,False
 2017-07-19,United States,El Salvador,2,0,Gold Cup,False
 2017-07-19,Costa Rica,Panama,1,0,Gold Cup,True
-2017-07-20,Mexico,Honduras,1,0,Gold Cup,True
 2017-07-20,Jamaica,Canada,2,1,Gold Cup,True
+2017-07-20,Mexico,Honduras,1,0,Gold Cup,True
 2017-07-22,United States,Costa Rica,2,0,Gold Cup,False
 2017-07-23,Mexico,Jamaica,0,1,Gold Cup,True
 2017-07-26,Ecuador,Trinidad and Tobago,3,1,Friendly,False
@@ -2470,49 +2469,49 @@ Date,HomeTeam,AwayTeam,FTHG,FTAG,Tournament,Neutral
 2017-08-07,Rwanda,Sudan,2,1,Friendly,False
 2017-08-16,Andorra,Qatar,0,1,Friendly,True
 2017-08-19,India,Mauritius,2,1,Tri-Nation Series,False
-2017-08-22,Malaysia,Syria,1,2,Friendly,False
 2017-08-22,Mauritius,Saint Kitts and Nevis,1,1,Tri-Nation Series,True
+2017-08-22,Malaysia,Syria,1,2,Friendly,False
 2017-08-23,Qatar,Turkmenistan,2,1,Friendly,False
 2017-08-24,India,Saint Kitts and Nevis,1,1,Tri-Nation Series,False
 2017-08-24,Trinidad and Tobago,Jamaica,1,2,Friendly,False
 2017-08-26,Iraq,Syria,1,1,Friendly,True
-2017-08-29,United Arab Emirates,Saudi Arabia,2,1,FIFA World Cup qualification,False
 2017-08-29,Bahrain,Jordan,0,0,Friendly,False
 2017-08-29,Myanmar,Malaysia,1,0,Friendly,False
+2017-08-29,United Arab Emirates,Saudi Arabia,2,1,FIFA World Cup qualification,False
 2017-08-30,Oman,Afghanistan,2,0,Friendly,False
-2017-08-31,Niger,Togo,0,2,Friendly,True
-2017-08-31,Abkhazia,Donetsk PR,1,2,Friendly,False
-2017-08-31,Venezuela,Colombia,0,0,FIFA World Cup qualification,False
-2017-08-31,Uruguay,Argentina,0,0,FIFA World Cup qualification,False
-2017-08-31,Uganda,Egypt,1,0,FIFA World Cup qualification,False
-2017-08-31,Thailand,Iraq,1,2,FIFA World Cup qualification,False
-2017-08-31,Syria,Qatar,3,1,FIFA World Cup qualification,True
 2017-08-31,Switzerland,Andorra,3,0,FIFA World Cup qualification,False
-2017-08-31,Singapore,Hong Kong,1,1,Friendly,False
 2017-08-31,Portugal,Faroe Islands,5,1,FIFA World Cup qualification,False
+2017-08-31,Singapore,Hong Kong,1,1,Friendly,False
 2017-08-31,Peru,Bolivia,2,1,FIFA World Cup qualification,False
+2017-08-31,Syria,Qatar,3,1,FIFA World Cup qualification,True
+2017-08-31,Venezuela,Colombia,0,0,FIFA World Cup qualification,False
+2017-08-31,Uganda,Egypt,1,0,FIFA World Cup qualification,False
+2017-08-31,Uruguay,Argentina,0,0,FIFA World Cup qualification,False
+2017-08-31,Abkhazia,Donetsk PR,1,2,Friendly,False
+2017-08-31,Niger,Togo,0,2,Friendly,True
+2017-08-31,Thailand,Iraq,1,2,FIFA World Cup qualification,False
 2017-08-31,Luxembourg,Belarus,1,0,FIFA World Cup qualification,False
-2017-08-31,Greece,Estonia,0,0,FIFA World Cup qualification,False
-2017-08-31,Kenya,Mauritania,1,1,Friendly,True
-2017-08-31,Belgium,Gibraltar,9,0,FIFA World Cup qualification,False
-2017-08-31,South Korea,Iran,0,0,FIFA World Cup qualification,False
-2017-08-31,Bulgaria,Sweden,3,2,FIFA World Cup qualification,False
-2017-08-31,Chile,Paraguay,0,3,FIFA World Cup qualification,False
-2017-08-31,China,Uzbekistan,1,0,FIFA World Cup qualification,False
-2017-08-31,Brazil,Ecuador,2,0,FIFA World Cup qualification,False
 2017-08-31,France,Netherlands,4,0,FIFA World Cup qualification,False
-2017-08-31,Guinea,Libya,3,2,FIFA World Cup qualification,False
-2017-08-31,Hungary,Latvia,3,1,FIFA World Cup qualification,False
+2017-08-31,Kenya,Mauritania,1,1,Friendly,True
 2017-08-31,Japan,Australia,2,0,FIFA World Cup qualification,False
+2017-08-31,Hungary,Latvia,3,1,FIFA World Cup qualification,False
+2017-08-31,Guinea,Libya,3,2,FIFA World Cup qualification,False
+2017-08-31,Greece,Estonia,0,0,FIFA World Cup qualification,False
 2017-08-31,Cyprus,Bosnia and Herzegovina,3,2,FIFA World Cup qualification,False
-2017-09-01,Nigeria,Cameroon,4,0,FIFA World Cup qualification,False
-2017-09-01,United States,Costa Rica,0,2,FIFA World Cup qualification,False
-2017-09-01,Tunisia,DR Congo,2,1,FIFA World Cup qualification,False
-2017-09-01,Trinidad and Tobago,Honduras,1,2,FIFA World Cup qualification,False
-2017-09-01,Slovakia,Slovenia,1,0,FIFA World Cup qualification,False
-2017-09-01,San Marino,Northern Ireland,0,3,FIFA World Cup qualification,False
-2017-09-01,Romania,Armenia,1,0,FIFA World Cup qualification,False
+2017-08-31,China,Uzbekistan,1,0,FIFA World Cup qualification,False
+2017-08-31,Chile,Paraguay,0,3,FIFA World Cup qualification,False
+2017-08-31,Bulgaria,Sweden,3,2,FIFA World Cup qualification,False
+2017-08-31,South Korea,Iran,0,0,FIFA World Cup qualification,False
+2017-08-31,Brazil,Ecuador,2,0,FIFA World Cup qualification,False
+2017-08-31,Belgium,Gibraltar,9,0,FIFA World Cup qualification,False
 2017-09-01,Norway,Azerbaijan,2,0,FIFA World Cup qualification,False
+2017-09-01,Romania,Armenia,1,0,FIFA World Cup qualification,False
+2017-09-01,San Marino,Northern Ireland,0,3,FIFA World Cup qualification,False
+2017-09-01,United States,Costa Rica,0,2,FIFA World Cup qualification,False
+2017-09-01,Trinidad and Tobago,Honduras,1,2,FIFA World Cup qualification,False
+2017-09-01,Tunisia,DR Congo,2,1,FIFA World Cup qualification,False
+2017-09-01,Nigeria,Cameroon,4,0,FIFA World Cup qualification,False
+2017-09-01,Slovakia,Slovenia,1,0,FIFA World Cup qualification,False
 2017-09-01,New Zealand,Solomon Islands,6,1,FIFA World Cup qualification,False
 2017-09-01,Cape Verde,South Africa,2,1,FIFA World Cup qualification,False
 2017-09-01,Mexico,Panama,1,0,FIFA World Cup qualification,False
@@ -2548,18 +2547,18 @@ Date,HomeTeam,AwayTeam,FTHG,FTAG,Tournament,Neutral
 2017-09-03,Belarus,Sweden,0,4,FIFA World Cup qualification,False
 2017-09-03,Netherlands,Bulgaria,3,1,FIFA World Cup qualification,False
 2017-09-03,France,Luxembourg,0,0,FIFA World Cup qualification,False
-2017-09-04,Poland,Kazakhstan,3,0,FIFA World Cup qualification,False
-2017-09-04,Scotland,Malta,2,0,FIFA World Cup qualification,False
-2017-09-04,Montenegro,Romania,1,0,FIFA World Cup qualification,False
 2017-09-04,Slovenia,Lithuania,4,0,FIFA World Cup qualification,False
+2017-09-04,Montenegro,Romania,1,0,FIFA World Cup qualification,False
+2017-09-04,Scotland,Malta,2,0,FIFA World Cup qualification,False
+2017-09-04,Poland,Kazakhstan,3,0,FIFA World Cup qualification,False
 2017-09-04,Malawi,Togo,1,0,Friendly,True
 2017-09-04,Northern Ireland,Czech Republic,2,0,FIFA World Cup qualification,False
 2017-09-04,Germany,Norway,6,0,FIFA World Cup qualification,False
 2017-09-04,England,Slovakia,2,1,FIFA World Cup qualification,False
-2017-09-04,Libya,Guinea,1,0,FIFA World Cup qualification,True
 2017-09-04,Cameroon,Nigeria,1,1,FIFA World Cup qualification,False
 2017-09-04,Azerbaijan,San Marino,5,1,FIFA World Cup qualification,False
 2017-09-04,Armenia,Denmark,1,4,FIFA World Cup qualification,False
+2017-09-04,Libya,Guinea,1,0,FIFA World Cup qualification,True
 2017-09-05,Kosovo,Finland,0,1,FIFA World Cup qualification,True
 2017-09-05,Liechtenstein,Spain,0,8,FIFA World Cup qualification,False
 2017-09-05,Macau,India,0,2,AFC Asian Cup qualification,False
@@ -2925,37 +2924,37 @@ Date,HomeTeam,AwayTeam,FTHG,FTAG,Tournament,Neutral
 2018-03-22,Thailand,Gabon,0,0,Friendly,False
 2018-03-22,Philippines,Fiji,3,2,Friendly,False
 2018-03-22,Kyrgyzstan,Myanmar,5,1,AFC Asian Cup qualification,True
-2018-03-22,Denmark,Panama,1,0,Friendly,False
 2018-03-22,Dominican Republic,Turks and Caicos Islands,4,0,Friendly,False
-2018-03-22,Algeria,Tanzania,4,1,Friendly,False
-2018-03-22,Bahrain,Palestine,0,0,Friendly,False
-2018-03-22,Belize,Grenada,4,2,Friendly,False
 2018-03-22,Faroe Islands,Latvia,1,1,Friendly,True
+2018-03-22,Denmark,Panama,1,0,Friendly,False
 2018-03-22,China,Wales,0,6,China Cup,False
 2018-03-22,Burkina Faso,Guinea-Bissau,2,0,Friendly,True
-2018-03-23,Austria,Slovenia,3,0,Friendly,False
-2018-03-23,Uruguay,Czech Republic,2,0,China Cup,True
-2018-03-23,Ukraine,Saudi Arabia,1,1,Friendly,True
-2018-03-23,Turkey,Republic of Ireland,1,0,Friendly,False
+2018-03-22,Belize,Grenada,4,2,Friendly,False
+2018-03-22,Bahrain,Palestine,0,0,Friendly,False
+2018-03-22,Algeria,Tanzania,4,1,Friendly,False
+2018-03-23,Peru,Croatia,2,0,Friendly,True
+2018-03-23,Poland,Nigeria,0,1,Friendly,False
+2018-03-23,Portugal,Egypt,2,1,Friendly,True
+2018-03-23,Russia,Brazil,0,3,Friendly,False
+2018-03-23,Scotland,Costa Rica,0,1,Friendly,False
+2018-03-23,Senegal,Uzbekistan,1,1,Friendly,True
 2018-03-23,Tunisia,Iran,1,0,Friendly,False
 2018-03-23,Singapore,Maldives,3,2,Friendly,False
-2018-03-23,Serbia,Morocco,1,2,Friendly,True
-2018-03-23,Senegal,Uzbekistan,1,1,Friendly,True
-2018-03-23,Scotland,Costa Rica,0,1,Friendly,False
-2018-03-23,Russia,Brazil,0,3,Friendly,False
-2018-03-23,Portugal,Egypt,2,1,Friendly,True
-2018-03-23,Peru,Croatia,2,0,Friendly,True
 2018-03-23,Norway,Australia,4,1,Friendly,False
+2018-03-23,Turkey,Republic of Ireland,1,0,Friendly,False
+2018-03-23,Ukraine,Saudi Arabia,1,1,Friendly,True
+2018-03-23,Uruguay,Czech Republic,2,0,China Cup,True
+2018-03-23,Serbia,Morocco,1,2,Friendly,True
 2018-03-23,Netherlands,England,0,1,Friendly,False
-2018-03-23,Poland,Nigeria,0,1,Friendly,False
+2018-03-23,Mexico,Iceland,3,0,Friendly,True
 2018-03-23,Japan,Mali,1,1,Friendly,True
+2018-03-23,Austria,Slovenia,3,0,Friendly,False
 2018-03-23,Azerbaijan,Belarus,0,1,Friendly,False
 2018-03-23,Bulgaria,Bosnia and Herzegovina,0,1,Friendly,False
-2018-03-23,Curaçao,Bolivia,1,1,Friendly,False
-2018-03-23,Mexico,Iceland,3,0,Friendly,True
+2018-03-23,Cyprus,Montenegro,0,0,Friendly,False
 2018-03-23,Finland,North Macedonia,0,0,Friendly,True
 2018-03-23,France,Colombia,2,3,Friendly,False
-2018-03-23,Cyprus,Montenegro,0,0,Friendly,False
+2018-03-23,Curaçao,Bolivia,1,1,Friendly,False
 2018-03-23,Germany,Spain,1,1,Friendly,False
 2018-03-23,Greece,Switzerland,0,1,Friendly,False
 2018-03-23,Guadeloupe,Trinidad and Tobago,0,1,Friendly,False
@@ -2965,18 +2964,18 @@ Date,HomeTeam,AwayTeam,FTHG,FTAG,Tournament,Neutral
 2018-03-24,Mauritania,Guinea,2,0,Friendly,False
 2018-03-24,Alderney,Guernsey,0,2,Muratti Vase,False
 2018-03-24,Zambia,South Africa,0,2,Four Nations Tournament,False
+2018-03-24,Uganda,São Tomé and Príncipe,3,1,Friendly,False
 2018-03-24,Tahiti,New Caledonia,4,3,Friendly,False
 2018-03-24,Sweden,Chile,1,2,Friendly,False
 2018-03-24,Qatar,Syria,2,2,International Friendship Championship,True
-2018-03-24,Northern Ireland,South Korea,2,1,Friendly,False
 2018-03-24,Kosovo,Madagascar,1,0,Friendly,True
-2018-03-24,Uganda,São Tomé and Príncipe,3,1,Friendly,False
+2018-03-24,Northern Ireland,South Korea,2,1,Friendly,False
 2018-03-24,Israel,Romania,1,2,Friendly,False
+2018-03-24,Ivory Coast,Togo,2,2,Friendly,True
 2018-03-24,Georgia,Lithuania,4,0,Friendly,False
 2018-03-24,Comoros,Kenya,2,2,Friendly,True
 2018-03-24,Canada,New Zealand,1,0,Friendly,True
 2018-03-24,Botswana,Lesotho,1,0,Friendly,False
-2018-03-24,Ivory Coast,Togo,2,2,Friendly,True
 2018-03-24,Armenia,Estonia,0,0,Friendly,False
 2018-03-24,Angola,Zimbabwe,2,2,Four Nations Tournament,True
 2018-03-25,Yorkshire,Chagos Islands,6,0,Friendly,False
@@ -2996,7 +2995,7 @@ Date,HomeTeam,AwayTeam,FTHG,FTAG,Tournament,Neutral
 2018-03-26,Bulgaria,Kazakhstan,2,1,Friendly,True
 2018-03-26,Albania,Norway,0,1,Friendly,False
 2018-03-26,China,Czech Republic,1,4,China Cup,False
-2018-03-27,Moldova,Ivory Coast,1,2,Friendly,True
+2018-03-27,Mongolia,Mauritius,0,2,Friendly,False
 2018-03-27,Montenegro,Turkey,2,2,Friendly,False
 2018-03-27,Morocco,Uzbekistan,2,0,Friendly,False
 2018-03-27,Namibia,Lesotho,2,1,Friendly,False
@@ -3017,15 +3016,15 @@ Date,HomeTeam,AwayTeam,FTHG,FTAG,Tournament,Neutral
 2018-03-27,Ukraine,Japan,2,1,Friendly,True
 2018-03-27,United States,Paraguay,1,0,Friendly,False
 2018-03-27,Yemen,Nepal,2,1,AFC Asian Cup qualification,True
-2018-03-27,Mexico,Croatia,0,1,Friendly,True
+2018-03-27,Moldova,Ivory Coast,1,2,Friendly,True
 2018-03-27,Slovenia,Belarus,0,2,Friendly,False
-2018-03-27,Maldives,Bhutan,7,0,AFC Asian Cup qualification,False
-2018-03-27,Mongolia,Mauritius,0,2,Friendly,False
-2018-03-27,Lebanon,Malaysia,2,1,AFC Asian Cup qualification,False
+2018-03-27,Mexico,Croatia,0,1,Friendly,True
+2018-03-27,Jordan,Vietnam,1,1,AFC Asian Cup qualification,False
+2018-03-27,Luxembourg,Austria,0,4,Friendly,False
+2018-03-27,Afghanistan,Cambodia,2,1,AFC Asian Cup qualification,True
 2018-03-27,Algeria,Iran,1,2,Friendly,True
 2018-03-27,Armenia,Lithuania,0,1,Friendly,False
 2018-03-27,Australia,Colombia,0,0,Friendly,True
-2018-03-27,Azerbaijan,North Macedonia,1,1,Friendly,True
 2018-03-27,Bahrain,Turkmenistan,4,0,AFC Asian Cup qualification,False
 2018-03-27,Belgium,Saudi Arabia,4,0,Friendly,False
 2018-03-27,Bosnia and Herzegovina,Senegal,0,0,Friendly,True
@@ -3033,18 +3032,18 @@ Date,HomeTeam,AwayTeam,FTHG,FTAG,Tournament,Neutral
 2018-03-27,Central African Republic,Kenya,3,2,Friendly,True
 2018-03-27,Denmark,Chile,0,0,Friendly,False
 2018-03-27,England,Italy,1,1,Friendly,False
-2018-03-27,Afghanistan,Cambodia,2,1,AFC Asian Cup qualification,True
+2018-03-27,Azerbaijan,North Macedonia,1,1,Friendly,True
 2018-03-27,Germany,Brazil,0,1,Friendly,False
-2018-03-27,Georgia,Estonia,2,0,Friendly,False
-2018-03-27,Laos,Bangladesh,2,2,Friendly,False
-2018-03-27,Kyrgyzstan,India,2,1,AFC Asian Cup qualification,False
-2018-03-27,Kosovo,Burkina Faso,2,0,Friendly,True
-2018-03-27,Luxembourg,Austria,0,4,Friendly,False
-2018-03-27,Jordan,Vietnam,1,1,AFC Asian Cup qualification,False
-2018-03-27,Iraq,Syria,1,1,International Friendship Championship,False
-2018-03-27,North Korea,Hong Kong,2,0,AFC Asian Cup qualification,False
-2018-03-27,Hungary,Scotland,0,1,Friendly,False
 2018-03-27,Greece,Egypt,1,0,Friendly,True
+2018-03-27,Hungary,Scotland,0,1,Friendly,False
+2018-03-27,Iraq,Syria,1,1,International Friendship Championship,False
+2018-03-27,Maldives,Bhutan,7,0,AFC Asian Cup qualification,False
+2018-03-27,North Korea,Hong Kong,2,0,AFC Asian Cup qualification,False
+2018-03-27,Georgia,Estonia,2,0,Friendly,False
+2018-03-27,Kosovo,Burkina Faso,2,0,Friendly,True
+2018-03-27,Kyrgyzstan,India,2,1,AFC Asian Cup qualification,False
+2018-03-27,Laos,Bangladesh,2,2,Friendly,False
+2018-03-27,Lebanon,Malaysia,2,1,AFC Asian Cup qualification,False
 2018-04-01,Malaysia,Bhutan,7,0,Friendly,False
 2018-04-08,Barawa,Chagos Islands,4,1,Friendly,False
 2018-04-15,Barawa,Yorkshire,2,7,Friendly,False
@@ -3066,134 +3065,134 @@ Date,HomeTeam,AwayTeam,FTHG,FTAG,Tournament,Neutral
 2018-05-25,Kenya,Eswatini,0,1,Friendly,False
 2018-05-26,China,Myanmar,1,0,Friendly,False
 2018-05-26,Saint Barthélemy,Sint Maarten,5,3,Friendly,False
+2018-05-27,Cameroon,Burkina Faso,0,1,Friendly,True
+2018-05-27,Niger,Central African Republic,3,3,Friendly,False
 2018-05-27,Madagascar,Mozambique,2,1,COSAFA Cup,True
 2018-05-27,Comoros,Seychelles,1,1,COSAFA Cup,True
-2018-05-27,Niger,Central African Republic,3,3,Friendly,False
-2018-05-27,Cameroon,Burkina Faso,0,1,Friendly,True
 2018-05-28,Malawi,Mauritius,0,1,COSAFA Cup,True
-2018-05-28,United States,Bolivia,3,0,Friendly,False
-2018-05-28,Nigeria,DR Congo,1,1,Friendly,False
-2018-05-28,Kenya,Equatorial Guinea,1,0,Friendly,False
-2018-05-28,Portugal,Tunisia,2,2,Friendly,False
-2018-05-28,Italy,Saudi Arabia,2,1,Friendly,True
-2018-05-28,France,Republic of Ireland,2,0,Friendly,False
-2018-05-28,Mexico,Wales,0,0,Friendly,True
-2018-05-28,Turkey,Iran,2,1,Friendly,False
-2018-05-28,South Korea,Honduras,2,0,Friendly,False
 2018-05-28,Bosnia and Herzegovina,Montenegro,0,0,Friendly,False
+2018-05-28,South Korea,Honduras,2,0,Friendly,False
+2018-05-28,Turkey,Iran,2,1,Friendly,False
+2018-05-28,Mexico,Wales,0,0,Friendly,True
 2018-05-28,Angola,Botswana,1,2,COSAFA Cup,True
-2018-05-29,Madagascar,Seychelles,1,1,COSAFA Cup,True
+2018-05-28,Italy,Saudi Arabia,2,1,Friendly,True
+2018-05-28,Portugal,Tunisia,2,2,Friendly,False
+2018-05-28,Kenya,Equatorial Guinea,1,0,Friendly,False
+2018-05-28,Nigeria,DR Congo,1,1,Friendly,False
+2018-05-28,United States,Bolivia,3,0,Friendly,False
+2018-05-28,France,Republic of Ireland,2,0,Friendly,False
+2018-05-29,Comoros,Mozambique,0,3,COSAFA Cup,True
 2018-05-29,Panama,Northern Ireland,0,0,Friendly,False
 2018-05-29,Peru,Scotland,2,0,Friendly,False
-2018-05-29,Comoros,Mozambique,0,3,COSAFA Cup,True
+2018-05-29,Madagascar,Seychelles,1,1,COSAFA Cup,True
 2018-05-29,Armenia,Malta,1,1,Friendly,True
 2018-05-29,Albania,Kosovo,0,3,Friendly,True
 2018-05-29,Argentina,Haiti,4,0,Friendly,False
 2018-05-29,Azerbaijan,Kyrgyzstan,3,0,Friendly,False
-2018-05-30,Estonia,Lithuania,2,0,Baltic Cup,False
-2018-05-30,Angola,Mauritius,1,0,COSAFA Cup,True
-2018-05-30,Malawi,Botswana,1,1,COSAFA Cup,True
-2018-05-30,Central African Republic,Uganda,1,0,Friendly,True
 2018-05-30,Japan,Ghana,0,2,Friendly,False
+2018-05-30,Central African Republic,Uganda,1,0,Friendly,True
 2018-05-30,Austria,Russia,1,0,Friendly,False
-2018-05-31,United Koreans in Japan,Western Armenia,0,0,CONIFA World Football Cup,True
+2018-05-30,Malawi,Botswana,1,1,COSAFA Cup,True
+2018-05-30,Angola,Mauritius,1,0,COSAFA Cup,True
+2018-05-30,Estonia,Lithuania,2,0,Baltic Cup,False
+2018-05-31,Abkhazia,Tibet,3,0,CONIFA World Football Cup,True
+2018-05-31,Panjab,Kabylia,8,0,CONIFA World Football Cup,True
 2018-05-31,Padania,Matabeleland,6,1,CONIFA World Football Cup,True
 2018-05-31,Székely Land,Tuvalu,4,0,CONIFA World Football Cup,True
 2018-05-31,Northern Cyprus,Kárpátalja,1,1,CONIFA World Football Cup,True
-2018-05-31,Abkhazia,Tibet,3,0,CONIFA World Football Cup,True
 2018-05-31,Barawa,Tamil Eelam,4,0,CONIFA World Football Cup,False
-2018-05-31,Ellan Vannin,Cascadia,4,1,CONIFA World Football Cup,True
+2018-05-31,United Koreans in Japan,Western Armenia,0,0,CONIFA World Football Cup,True
+2018-05-31,Slovakia,Netherlands,1,1,Friendly,False
 2018-05-31,Comoros,Madagascar,0,1,COSAFA Cup,True
 2018-05-31,Mozambique,Seychelles,2,1,COSAFA Cup,True
 2018-05-31,Luxembourg,Senegal,0,0,Friendly,False
 2018-05-31,Romania,Chile,3,2,Friendly,True
+2018-05-31,Ellan Vannin,Cascadia,4,1,CONIFA World Football Cup,True
 2018-05-31,Ukraine,Morocco,0,0,Friendly,True
-2018-05-31,Panjab,Kabylia,8,0,CONIFA World Football Cup,True
-2018-05-31,Slovakia,Netherlands,1,1,Friendly,False
-2018-06-01,Botswana,Mauritius,6,0,COSAFA Cup,True
-2018-06-01,Malta,Georgia,0,1,Friendly,True
 2018-06-01,India,Taiwan,5,0,Intercontinental Cup,False
 2018-06-01,Angola,Malawi,0,0,COSAFA Cup,True
+2018-06-01,Botswana,Mauritius,6,0,COSAFA Cup,True
 2018-06-01,Colombia,Egypt,0,0,Friendly,True
+2018-06-01,Malta,Georgia,0,1,Friendly,True
 2018-06-01,Czech Republic,Australia,0,4,Friendly,True
-2018-06-01,Algeria,Cape Verde,2,3,Friendly,False
 2018-06-01,South Korea,Bosnia and Herzegovina,1,3,Friendly,False
 2018-06-01,Turkey,Tunisia,2,2,Friendly,True
 2018-06-01,France,Italy,3,1,Friendly,False
+2018-06-01,Algeria,Cape Verde,2,3,Friendly,False
+2018-06-02,Latvia,Estonia,1,0,Baltic Cup,False
 2018-06-02,Panjab,Western Armenia,0,1,CONIFA World Football Cup,True
 2018-06-02,United Koreans in Japan,Kabylia,0,0,CONIFA World Football Cup,True
 2018-06-02,Padania,Tuvalu,8,0,CONIFA World Football Cup,True
 2018-06-02,Székely Land,Matabeleland,5,0,CONIFA World Football Cup,True
+2018-06-02,Northern Cyprus,Tibet,3,1,CONIFA World Football Cup,True
 2018-06-02,Abkhazia,Kárpátalja,0,2,CONIFA World Football Cup,True
 2018-06-02,Barawa,Cascadia,1,2,CONIFA World Football Cup,False
 2018-06-02,Ellan Vannin,Tamil Eelam,2,0,CONIFA World Football Cup,True
 2018-06-02,Kenya,New Zealand,2,1,Intercontinental Cup,True
-2018-06-02,Latvia,Estonia,1,0,Baltic Cup,False
 2018-06-02,Lesotho,Eswatini,1,0,COSAFA Cup,True
-2018-06-02,Zambia,Namibia,0,0,COSAFA Cup,True
-2018-06-02,Northern Cyprus,Tibet,3,1,CONIFA World Football Cup,True
-2018-06-02,Niger,Uganda,2,1,Friendly,False
+2018-06-02,Republic of Ireland,United States,2,1,Friendly,False
 2018-06-02,Iceland,Norway,2,3,Friendly,False
 2018-06-02,El Salvador,Honduras,1,0,Friendly,True
+2018-06-02,Zambia,Namibia,0,0,COSAFA Cup,True
 2018-06-02,England,Nigeria,2,1,Friendly,False
 2018-06-02,Montenegro,Slovenia,0,2,Friendly,False
+2018-06-02,Mexico,Scotland,1,0,Friendly,False
 2018-06-02,Thailand,China,0,2,Friendly,False
-2018-06-02,Sweden,Denmark,0,0,Friendly,False
-2018-06-02,Republic of Ireland,United States,2,1,Friendly,False
 2018-06-02,Belgium,Portugal,0,0,Friendly,False
 2018-06-02,Austria,Germany,2,1,Friendly,False
-2018-06-02,Mexico,Scotland,1,0,Friendly,False
-2018-06-03,Western Armenia,Kabylia,4,0,CONIFA World Football Cup,True
+2018-06-02,Niger,Uganda,2,1,Friendly,False
+2018-06-02,Sweden,Denmark,0,0,Friendly,False
 2018-06-03,Barawa,Ellan Vannin,2,0,CONIFA World Football Cup,False
+2018-06-03,Western Armenia,Kabylia,4,0,CONIFA World Football Cup,True
 2018-06-03,Panjab,United Koreans in Japan,1,1,CONIFA World Football Cup,True
 2018-06-03,Tuvalu,Matabeleland,1,3,CONIFA World Football Cup,True
 2018-06-03,Padania,Székely Land,3,1,CONIFA World Football Cup,True
 2018-06-03,Kárpátalja,Tibet,5,1,CONIFA World Football Cup,True
 2018-06-03,Abkhazia,Northern Cyprus,2,2,CONIFA World Football Cup,True
 2018-06-03,Tamil Eelam,Cascadia,0,6,CONIFA World Football Cup,True
-2018-06-03,Croatia,Brazil,0,2,Friendly,True
-2018-06-03,South Africa,Madagascar,0,0,COSAFA Cup,False
-2018-06-03,Andorra,Cape Verde,0,0,Friendly,True
-2018-06-03,Barbados,Belize,0,0,Friendly,False
 2018-06-03,Costa Rica,Northern Ireland,3,0,Friendly,False
-2018-06-03,Spain,Switzerland,1,1,Friendly,False
-2018-06-03,Saudi Arabia,Peru,0,3,Friendly,True
+2018-06-03,South Africa,Madagascar,0,0,COSAFA Cup,False
 2018-06-03,Albania,Ukraine,1,4,Friendly,True
+2018-06-03,Saudi Arabia,Peru,0,3,Friendly,True
+2018-06-03,Spain,Switzerland,1,1,Friendly,False
 2018-06-03,Zimbabwe,Botswana,1,1,COSAFA Cup,True
-2018-06-04,India,Kenya,3,0,Intercontinental Cup,False
-2018-06-04,Armenia,Moldova,0,0,Friendly,True
+2018-06-03,Barbados,Belize,0,0,Friendly,False
+2018-06-03,Andorra,Cape Verde,0,0,Friendly,True
+2018-06-03,Croatia,Brazil,0,2,Friendly,True
 2018-06-04,Italy,Netherlands,1,1,Friendly,False
 2018-06-04,Serbia,Chile,0,1,Friendly,True
+2018-06-04,Armenia,Moldova,0,0,Friendly,True
+2018-06-04,India,Kenya,3,0,Intercontinental Cup,False
 2018-06-04,Slovakia,Morocco,1,2,Friendly,True
-2018-06-05,Russia,Turkey,1,1,Friendly,False
 2018-06-05,Western Armenia,Székely Land,0,4,CONIFA World Football Cup,True
+2018-06-05,Eswatini,Botswana,0,2,COSAFA Cup,True
 2018-06-05,Kárpátalja,Cascadia,3,1,CONIFA World Football Cup,True
 2018-06-05,Padania,Panjab,2,0,CONIFA World Football Cup,True
 2018-06-05,Barawa,Northern Cyprus,0,8,CONIFA World Football Cup,False
 2018-06-05,United Koreans in Japan,Tuvalu,5,0,CONIFA World Football Cup,True
 2018-06-05,Abkhazia,Tamil Eelam,6,0,CONIFA World Football Cup,True
 2018-06-05,Matabeleland,Kabylia,0,0,CONIFA World Football Cup,True
-2018-06-05,Taiwan,New Zealand,0,1,Intercontinental Cup,True
+2018-06-05,South Africa,Namibia,4,1,COSAFA Cup,False
 2018-06-05,Lithuania,Latvia,1,1,Baltic Cup,False
 2018-06-05,Martinique,French Guiana,3,0,Friendly,False
 2018-06-05,Kazakhstan,Azerbaijan,3,0,Friendly,False
 2018-06-05,Luxembourg,Georgia,1,0,Friendly,False
 2018-06-05,Romania,Finland,2,0,Friendly,False
-2018-06-05,South Africa,Namibia,4,1,COSAFA Cup,False
-2018-06-05,Eswatini,Botswana,0,2,COSAFA Cup,True
-2018-06-06,Belarus,Hungary,1,1,Friendly,False
+2018-06-05,Russia,Turkey,1,1,Friendly,False
+2018-06-05,Taiwan,New Zealand,0,1,Intercontinental Cup,True
 2018-06-06,Lesotho,Zimbabwe,0,0,COSAFA Cup,True
 2018-06-06,Zambia,Madagascar,1,0,COSAFA Cup,True
+2018-06-06,Belarus,Hungary,1,1,Friendly,False
 2018-06-06,Belgium,Egypt,3,0,Friendly,False
 2018-06-06,Norway,Panama,1,0,Friendly,False
 2018-06-06,Czech Republic,Nigeria,1,0,Friendly,True
-2018-06-07,Kárpátalja,Székely Land,4,2,CONIFA World Football Cup,True
+2018-06-07,Tibet,Kabylia,1,8,CONIFA World Football Cup,True
 2018-06-07,Northern Cyprus,Padania,3,2,CONIFA World Football Cup,True
 2018-06-07,Cascadia,Western Armenia,4,0,CONIFA World Football Cup,True
-2018-06-07,Barawa,Panjab,0,5,CONIFA World Football Cup,False
+2018-06-07,Kárpátalja,Székely Land,4,2,CONIFA World Football Cup,True
 2018-06-07,Abkhazia,United Koreans in Japan,2,0,CONIFA World Football Cup,True
-2018-06-07,Tibet,Kabylia,1,8,CONIFA World Football Cup,True
 2018-06-07,Tamil Eelam,Tuvalu,4,3,CONIFA World Football Cup,True
+2018-06-07,Barawa,Panjab,0,5,CONIFA World Football Cup,False
 2018-06-07,Guadeloupe,French Guiana,0,2,Friendly,True
 2018-06-07,Iceland,Ghana,2,2,Friendly,False
 2018-06-07,South Korea,Bolivia,0,0,Friendly,True
@@ -3201,20 +3200,21 @@ Date,HomeTeam,AwayTeam,FTHG,FTAG,Tournament,Neutral
 2018-06-07,Uruguay,Uzbekistan,3,0,Friendly,False
 2018-06-07,England,Costa Rica,2,0,Friendly,False
 2018-06-07,India,New Zealand,1,2,Intercontinental Cup,False
-2018-06-08,Taiwan,Kenya,0,4,Intercontinental Cup,True
 2018-06-08,Madagascar,Lesotho,0,1,COSAFA Cup,True
 2018-06-08,South Africa,Botswana,3,0,COSAFA Cup,False
-2018-06-08,Lithuania,Iran,0,1,Friendly,True
-2018-06-08,Switzerland,Japan,2,0,Friendly,False
+2018-06-08,Taiwan,Kenya,0,4,Intercontinental Cup,True
 2018-06-08,Poland,Chile,2,2,Friendly,False
+2018-06-08,Switzerland,Japan,2,0,Friendly,False
 2018-06-08,Croatia,Senegal,2,1,Friendly,False
 2018-06-08,Germany,Saudi Arabia,2,1,Friendly,False
+2018-06-08,Lithuania,Iran,0,1,Friendly,True
+2018-06-09,Matabeleland,Tamil Eelam,1,0,CONIFA World Football Cup,True
+2018-06-09,Northern Cyprus,Kárpátalja,0,0,CONIFA World Football Cup,True
 2018-06-09,Padania,Székely Land,0,0,CONIFA World Football Cup,True
 2018-06-09,Panjab,Cascadia,3,3,CONIFA World Football Cup,True
 2018-06-09,Barawa,Western Armenia,0,7,CONIFA World Football Cup,False
 2018-06-09,Kabylia,Abkhazia,0,2,CONIFA World Football Cup,True
 2018-06-09,Tibet,United Koreans in Japan,1,1,CONIFA World Football Cup,True
-2018-06-09,Matabeleland,Tamil Eelam,1,0,CONIFA World Football Cup,True
 2018-06-09,France,United States,1,1,Friendly,False
 2018-06-09,Tunisia,Spain,0,1,Friendly,True
 2018-06-09,Finland,Belarus,2,0,Friendly,False
@@ -3225,11 +3225,10 @@ Date,HomeTeam,AwayTeam,FTHG,FTAG,Tournament,Neutral
 2018-06-09,Denmark,Mexico,2,0,Friendly,False
 2018-06-09,Serbia,Bolivia,5,1,Friendly,True
 2018-06-09,Zambia,Zimbabwe,2,4,COSAFA Cup,True
-2018-06-09,Northern Cyprus,Kárpátalja,0,0,CONIFA World Football Cup,True
-2018-06-10,India,Kenya,2,0,Intercontinental Cup,False
 2018-06-10,Austria,Brazil,0,3,Friendly,False
-2018-06-11,South Korea,Senegal,0,2,Friendly,True
+2018-06-10,India,Kenya,2,0,Intercontinental Cup,False
 2018-06-11,Belgium,Costa Rica,4,1,Friendly,False
+2018-06-11,South Korea,Senegal,0,2,Friendly,True
 2018-06-12,Japan,Paraguay,4,2,Friendly,True
 2018-06-12,Poland,Lithuania,4,0,Friendly,False
 2018-06-14,Russia,Saudi Arabia,5,0,FIFA World Cup,False
@@ -3237,60 +3236,60 @@ Date,HomeTeam,AwayTeam,FTHG,FTAG,Tournament,Neutral
 2018-06-15,Morocco,Iran,0,1,FIFA World Cup,True
 2018-06-15,Portugal,Spain,3,3,FIFA World Cup,True
 2018-06-16,Croatia,Nigeria,2,0,FIFA World Cup,True
-2018-06-16,Peru,Denmark,0,1,FIFA World Cup,True
-2018-06-16,Argentina,Iceland,1,1,FIFA World Cup,True
 2018-06-16,France,Australia,2,1,FIFA World Cup,True
-2018-06-17,Costa Rica,Serbia,0,1,FIFA World Cup,True
+2018-06-16,Argentina,Iceland,1,1,FIFA World Cup,True
+2018-06-16,Peru,Denmark,0,1,FIFA World Cup,True
 2018-06-17,Germany,Mexico,0,1,FIFA World Cup,True
 2018-06-17,Brazil,Switzerland,1,1,FIFA World Cup,True
+2018-06-17,Costa Rica,Serbia,0,1,FIFA World Cup,True
 2018-06-18,Sweden,South Korea,1,0,FIFA World Cup,True
 2018-06-18,Belgium,Panama,3,0,FIFA World Cup,True
 2018-06-18,Tunisia,England,1,2,FIFA World Cup,True
-2018-06-19,Russia,Egypt,3,1,FIFA World Cup,False
-2018-06-19,Poland,Senegal,1,2,FIFA World Cup,True
 2018-06-19,Colombia,Japan,1,2,FIFA World Cup,True
+2018-06-19,Poland,Senegal,1,2,FIFA World Cup,True
+2018-06-19,Russia,Egypt,3,1,FIFA World Cup,False
 2018-06-20,Portugal,Morocco,1,0,FIFA World Cup,True
 2018-06-20,Uruguay,Saudi Arabia,1,0,FIFA World Cup,True
 2018-06-20,Iran,Spain,0,1,FIFA World Cup,True
-2018-06-21,Denmark,Australia,1,1,FIFA World Cup,True
-2018-06-21,France,Peru,1,0,FIFA World Cup,True
 2018-06-21,Argentina,Croatia,0,3,FIFA World Cup,True
+2018-06-21,France,Peru,1,0,FIFA World Cup,True
+2018-06-21,Denmark,Australia,1,1,FIFA World Cup,True
 2018-06-22,Brazil,Costa Rica,2,0,FIFA World Cup,True
 2018-06-22,Nigeria,Iceland,2,0,FIFA World Cup,True
 2018-06-22,Serbia,Switzerland,1,2,FIFA World Cup,True
-2018-06-23,Germany,Sweden,2,1,FIFA World Cup,True
 2018-06-23,Belgium,Tunisia,5,2,FIFA World Cup,True
 2018-06-23,South Korea,Mexico,1,2,FIFA World Cup,True
+2018-06-23,Germany,Sweden,2,1,FIFA World Cup,True
 2018-06-24,England,Panama,6,1,FIFA World Cup,True
 2018-06-24,Japan,Senegal,2,2,FIFA World Cup,True
 2018-06-24,Poland,Colombia,0,3,FIFA World Cup,True
-2018-06-25,Russia,Uruguay,0,3,FIFA World Cup,False
-2018-06-25,Saudi Arabia,Egypt,2,1,FIFA World Cup,True
-2018-06-25,Spain,Morocco,2,2,FIFA World Cup,True
 2018-06-25,Iran,Portugal,1,1,FIFA World Cup,True
-2018-06-26,Iceland,Croatia,1,2,FIFA World Cup,True
-2018-06-26,Nigeria,Argentina,1,2,FIFA World Cup,True
+2018-06-25,Spain,Morocco,2,2,FIFA World Cup,True
+2018-06-25,Saudi Arabia,Egypt,2,1,FIFA World Cup,True
+2018-06-25,Russia,Uruguay,0,3,FIFA World Cup,False
 2018-06-26,Australia,Peru,0,2,FIFA World Cup,True
 2018-06-26,Denmark,France,0,0,FIFA World Cup,True
+2018-06-26,Nigeria,Argentina,1,2,FIFA World Cup,True
+2018-06-26,Iceland,Croatia,1,2,FIFA World Cup,True
 2018-06-27,South Korea,Germany,2,0,FIFA World Cup,True
 2018-06-27,Mexico,Sweden,0,3,FIFA World Cup,True
 2018-06-27,Serbia,Brazil,0,2,FIFA World Cup,True
 2018-06-27,Switzerland,Costa Rica,2,2,FIFA World Cup,True
 2018-06-28,England,Belgium,0,1,FIFA World Cup,True
-2018-06-28,Japan,Poland,0,1,FIFA World Cup,True
-2018-06-28,Senegal,Colombia,0,1,FIFA World Cup,True
 2018-06-28,Panama,Tunisia,1,2,FIFA World Cup,True
+2018-06-28,Senegal,Colombia,0,1,FIFA World Cup,True
+2018-06-28,Japan,Poland,0,1,FIFA World Cup,True
 2018-06-30,France,Argentina,4,3,FIFA World Cup,True
 2018-06-30,Uruguay,Portugal,2,1,FIFA World Cup,True
 2018-07-01,Russia,Spain,1,1,FIFA World Cup,False
 2018-07-01,Croatia,Denmark,1,1,FIFA World Cup,True
 2018-07-02,Brazil,Mexico,2,0,FIFA World Cup,True
 2018-07-02,Belgium,Japan,3,2,FIFA World Cup,True
-2018-07-03,Colombia,England,1,1,FIFA World Cup,True
 2018-07-03,Sweden,Switzerland,1,0,FIFA World Cup,True
+2018-07-03,Colombia,England,1,1,FIFA World Cup,True
 2018-07-05,Malaysia,Fiji,1,0,Friendly,False
-2018-07-06,Uruguay,France,0,2,FIFA World Cup,True
 2018-07-06,Brazil,Belgium,1,2,FIFA World Cup,True
+2018-07-06,Uruguay,France,0,2,FIFA World Cup,True
 2018-07-07,Russia,Croatia,2,2,FIFA World Cup,False
 2018-07-07,Sweden,England,0,2,FIFA World Cup,True
 2018-07-10,France,Belgium,1,0,FIFA World Cup,True
@@ -3303,9 +3302,9 @@ Date,HomeTeam,AwayTeam,FTHG,FTAG,Tournament,Neutral
 2018-08-04,Belize,Barbados,1,0,Friendly,False
 2018-08-04,Palestine,Iraq,0,3,Friendly,False
 2018-08-15,Guatemala,Cuba,3,0,Friendly,False
-2018-08-18,Guatemala,Cuba,1,0,Friendly,False
-2018-08-18,Grenada,Jamaica,1,5,Friendly,False
 2018-08-18,Andorra,United Arab Emirates,0,0,Friendly,True
+2018-08-18,Grenada,Jamaica,1,5,Friendly,False
+2018-08-18,Guatemala,Cuba,1,0,Friendly,False
 2018-08-20,Barbados,Jamaica,2,2,Friendly,False
 2018-08-22,Sint Maarten,Anguilla,1,1,Friendly,False
 2018-08-25,Anguilla,Saint Martin,1,2,Friendly,False
@@ -3314,9 +3313,9 @@ Date,HomeTeam,AwayTeam,FTHG,FTAG,Tournament,Neutral
 2018-08-29,Barbados,Cuba,0,2,Friendly,False
 2018-08-29,Macau,Solomon Islands,1,4,Friendly,False
 2018-09-01,Timor-Leste,Brunei,3,1,AFF Championship qualification,True
-2018-09-02,Mongolia,Macau,4,1,EAFF Championship,False
 2018-09-02,Ethiopia,Burundi,1,1,Friendly,False
 2018-09-02,Guam,Northern Mariana Islands,4,0,EAFF Championship,True
+2018-09-02,Mongolia,Macau,4,1,EAFF Championship,False
 2018-09-04,Macau,Guam,2,0,EAFF Championship,True
 2018-09-04,Mongolia,Northern Mariana Islands,9,0,EAFF Championship,False
 2018-09-04,Nepal,Pakistan,1,2,SAFF Cup,True
@@ -3324,31 +3323,31 @@ Date,HomeTeam,AwayTeam,FTHG,FTAG,Tournament,Neutral
 2018-09-05,Fiji,Solomon Islands,1,1,Friendly,False
 2018-09-05,Slovakia,Denmark,3,0,Friendly,False
 2018-09-05,India,Sri Lanka,2,0,SAFF Cup,True
-2018-09-06,Kyrgyzstan,Palestine,1,1,Friendly,False
 2018-09-06,Portugal,Croatia,1,1,Friendly,False
 2018-09-06,Trinidad and Tobago,United Arab Emirates,2,0,Friendly,True
 2018-09-06,Uzbekistan,Syria,1,1,Friendly,False
 2018-09-06,Northern Mariana Islands,Macau,1,1,EAFF Championship,True
-2018-09-06,Dominica,Suriname,0,0,CONCACAF Nations League qualification,True
+2018-09-06,Guyana,Barbados,3,0,CONCACAF Nations League qualification,False
 2018-09-06,Nepal,Bhutan,4,0,SAFF Cup,True
 2018-09-06,Bangladesh,Pakistan,1,0,SAFF Cup,False
-2018-09-06,Guyana,Barbados,3,0,CONCACAF Nations League qualification,False
+2018-09-06,Dominica,Suriname,0,0,CONCACAF Nations League qualification,True
+2018-09-06,Netherlands,Peru,2,1,Friendly,False
 2018-09-06,Mongolia,Guam,1,1,EAFF Championship,False
 2018-09-06,Jordan,Lebanon,0,1,Friendly,False
-2018-09-06,Netherlands,Peru,2,1,Friendly,False
-2018-09-06,Austria,Sweden,2,0,Friendly,False
+2018-09-06,Kyrgyzstan,Palestine,1,1,Friendly,False
+2018-09-06,Germany,France,0,0,UEFA Nations League,False
 2018-09-06,Czech Republic,Ukraine,1,2,UEFA Nations League,False
 2018-09-06,Wales,Republic of Ireland,4,1,UEFA Nations League,False
 2018-09-06,Norway,Cyprus,2,0,UEFA Nations League,False
 2018-09-06,Slovenia,Bulgaria,1,2,UEFA Nations League,False
-2018-09-06,Germany,France,0,0,UEFA Nations League,False
+2018-09-06,Bahrain,Philippines,1,1,Friendly,False
 2018-09-06,Latvia,Andorra,0,0,UEFA Nations League,False
 2018-09-06,Armenia,Liechtenstein,2,1,UEFA Nations League,False
 2018-09-06,Gibraltar,North Macedonia,0,2,UEFA Nations League,False
+2018-09-06,Austria,Sweden,2,0,Friendly,False
 2018-09-06,Kazakhstan,Georgia,0,2,UEFA Nations League,False
-2018-09-06,Bahrain,Philippines,1,1,Friendly,False
-2018-09-07,Belize,Bahamas,4,0,CONCACAF Nations League qualification,False
 2018-09-07,Mexico,Uruguay,1,4,Friendly,True
+2018-09-07,Belize,Bahamas,4,0,CONCACAF Nations League qualification,False
 2018-09-07,Antigua and Barbuda,Saint Lucia,0,3,CONCACAF Nations League qualification,False
 2018-09-07,Anguilla,French Guiana,0,5,CONCACAF Nations League qualification,False
 2018-09-07,Maldives,Sri Lanka,0,0,SAFF Cup,True
@@ -3358,8 +3357,8 @@ Date,HomeTeam,AwayTeam,FTHG,FTAG,Tournament,Neutral
 2018-09-07,Scotland,Belgium,0,4,Friendly,False
 2018-09-07,Qatar,China,1,0,Friendly,False
 2018-09-07,South Korea,Costa Rica,2,0,Friendly,False
-2018-09-07,Taiwan,Malaysia,2,0,Friendly,False
 2018-09-07,Argentina,Guatemala,3,0,Friendly,True
+2018-09-07,Taiwan,Malaysia,2,0,Friendly,False
 2018-09-07,Azerbaijan,Kosovo,0,0,UEFA Nations League,False
 2018-09-07,Faroe Islands,Malta,3,1,UEFA Nations League,False
 2018-09-07,Romania,Montenegro,0,0,UEFA Nations League,False
@@ -3368,19 +3367,19 @@ Date,HomeTeam,AwayTeam,FTHG,FTAG,Tournament,Neutral
 2018-09-07,Turkey,Russia,1,2,UEFA Nations League,False
 2018-09-07,Italy,Poland,1,1,UEFA Nations League,False
 2018-09-07,Ecuador,Jamaica,2,0,Friendly,True
-2018-09-08,Namibia,Zambia,1,1,African Cup of Nations qualification,False
+2018-09-08,Saint Vincent and the Grenadines,Nicaragua,0,2,CONCACAF Nations League qualification,False
+2018-09-08,Uganda,Tanzania,0,0,African Cup of Nations qualification,False
 2018-09-08,Pakistan,Bhutan,3,0,SAFF Cup,True
 2018-09-08,Bangladesh,Nepal,0,2,SAFF Cup,False
-2018-09-08,Saint Vincent and the Grenadines,Nicaragua,0,2,CONCACAF Nations League qualification,False
 2018-09-08,Cuba,Turks and Caicos Islands,11,0,CONCACAF Nations League qualification,False
-2018-09-08,Mozambique,Guinea-Bissau,2,2,African Cup of Nations qualification,False
+2018-09-08,Egypt,Niger,6,0,African Cup of Nations qualification,False
 2018-09-08,Morocco,Malawi,3,0,African Cup of Nations qualification,False
 2018-09-08,Seychelles,Nigeria,0,3,African Cup of Nations qualification,False
 2018-09-08,Kenya,Ghana,1,0,African Cup of Nations qualification,False
-2018-09-08,Egypt,Niger,6,0,African Cup of Nations qualification,False
+2018-09-08,Mozambique,Guinea-Bissau,2,2,African Cup of Nations qualification,False
 2018-09-08,Montserrat,El Salvador,1,2,CONCACAF Nations League qualification,False
 2018-09-08,Mauritania,Burkina Faso,2,0,African Cup of Nations qualification,False
-2018-09-08,Uganda,Tanzania,0,0,African Cup of Nations qualification,False
+2018-09-08,Namibia,Zambia,1,1,African Cup of Nations qualification,False
 2018-09-08,Gambia,Algeria,1,1,African Cup of Nations qualification,False
 2018-09-08,Switzerland,Iceland,6,0,UEFA Nations League,False
 2018-09-08,England,Spain,1,2,UEFA Nations League,False
@@ -3473,11 +3472,12 @@ Date,HomeTeam,AwayTeam,FTHG,FTAG,Tournament,Neutral
 2018-10-04,Tajikistan,Palestine,0,2,Bangabandhu Cup,True
 2018-10-06,Palestine,Nepal,1,0,Bangabandhu Cup,True
 2018-10-10,Zambia,Guinea-Bissau,2,1,African Cup of Nations qualification,False
-2018-10-10,Italy,Ukraine,1,1,Friendly,False
 2018-10-10,Ethiopia,Kenya,0,0,African Cup of Nations qualification,False
+2018-10-10,Italy,Ukraine,1,1,Friendly,False
 2018-10-10,Albania,Jordan,0,0,Friendly,False
-2018-10-10,Indonesia,Myanmar,3,0,Friendly,False
 2018-10-10,Bangladesh,Palestine,0,2,Bangabandhu Cup,False
+2018-10-10,Indonesia,Myanmar,3,0,Friendly,False
+2018-10-11,United States,Colombia,2,4,Friendly,False
 2018-10-11,French Guiana,Saint Vincent and the Grenadines,0,1,CONCACAF Nations League qualification,False
 2018-10-11,Congo,Liberia,3,1,African Cup of Nations qualification,False
 2018-10-11,Wales,Spain,1,4,Friendly,False
@@ -3485,9 +3485,8 @@ Date,HomeTeam,AwayTeam,FTHG,FTAG,Tournament,Neutral
 2018-10-11,Mexico,Costa Rica,3,2,Friendly,False
 2018-10-11,Kuwait,Lebanon,1,0,Friendly,False
 2018-10-11,Hong Kong,Thailand,0,1,Friendly,False
-2018-10-11,Honduras,United Arab Emirates,1,1,Friendly,True
 2018-10-11,France,Iceland,2,2,Friendly,False
-2018-10-11,United States,Colombia,2,4,Friendly,False
+2018-10-11,Honduras,United Arab Emirates,1,1,Friendly,True
 2018-10-11,Argentina,Iraq,4,0,Friendly,True
 2018-10-11,Kosovo,Malta,3,1,UEFA Nations League,False
 2018-10-11,Faroe Islands,Azerbaijan,0,3,UEFA Nations League,False
@@ -3497,22 +3496,22 @@ Date,HomeTeam,AwayTeam,FTHG,FTAG,Tournament,Neutral
 2018-10-11,Russia,Sweden,0,0,UEFA Nations League,False
 2018-10-11,Poland,Portugal,2,3,UEFA Nations League,False
 2018-10-11,Bahrain,Syria,0,1,Friendly,False
+2018-10-12,United States Virgin Islands,Curaçao,0,5,CONCACAF Nations League qualification,True
 2018-10-12,Togo,Gambia,1,1,African Cup of Nations qualification,False
-2018-10-12,Ivory Coast,Central African Republic,4,0,African Cup of Nations qualification,False
 2018-10-12,Angola,Mauritania,4,1,African Cup of Nations qualification,False
 2018-10-12,Cape Verde,Tanzania,3,0,African Cup of Nations qualification,False
 2018-10-12,Basque Country,Venezuela,4,2,Friendly,False
-2018-10-12,United States Virgin Islands,Curaçao,0,5,CONCACAF Nations League qualification,True
-2018-10-12,Mali,Burundi,0,0,African Cup of Nations qualification,False
-2018-10-12,Dominican Republic,Cayman Islands,3,0,CONCACAF Nations League qualification,False
+2018-10-12,Bahamas,Antigua and Barbuda,0,6,CONCACAF Nations League qualification,False
+2018-10-12,Egypt,Eswatini,4,1,African Cup of Nations qualification,False
 2018-10-12,Bermuda,Sint Maarten,12,0,CONCACAF Nations League qualification,False
 2018-10-12,Grenada,Cuba,0,2,CONCACAF Nations League qualification,False
+2018-10-12,Mali,Burundi,0,0,African Cup of Nations qualification,False
 2018-10-12,Algeria,Benin,2,0,African Cup of Nations qualification,False
 2018-10-12,Guinea,Rwanda,2,0,African Cup of Nations qualification,False
 2018-10-12,Gabon,South Sudan,3,0,African Cup of Nations qualification,False
-2018-10-12,Bahamas,Antigua and Barbuda,0,6,CONCACAF Nations League qualification,False
+2018-10-12,Dominican Republic,Cayman Islands,3,0,CONCACAF Nations League qualification,False
 2018-10-12,Cameroon,Malawi,1,0,African Cup of Nations qualification,False
-2018-10-12,Egypt,Eswatini,4,1,African Cup of Nations qualification,False
+2018-10-12,Ivory Coast,Central African Republic,4,0,African Cup of Nations qualification,False
 2018-10-12,Singapore,Mongolia,2,0,Friendly,False
 2018-10-12,Sri Lanka,Malaysia,1,4,Friendly,False
 2018-10-12,Tajikistan,Palestine,0,0,Bangabandhu Cup,True
@@ -3527,8 +3526,8 @@ Date,HomeTeam,AwayTeam,FTHG,FTAG,Tournament,Neutral
 2018-10-12,South Korea,Uruguay,2,1,Friendly,False
 2018-10-12,Peru,Chile,3,0,Friendly,True
 2018-10-12,Qatar,Ecuador,4,3,Friendly,False
-2018-10-12,Saudi Arabia,Brazil,0,2,Friendly,False
 2018-10-12,Moldova,San Marino,2,0,UEFA Nations League,False
+2018-10-12,Saudi Arabia,Brazil,0,2,Friendly,False
 2018-10-13,Turks and Caicos Islands,Guyana,0,8,CONCACAF Nations League qualification,False
 2018-10-13,Suriname,British Virgin Islands,5,0,CONCACAF Nations League qualification,False
 2018-10-13,El Salvador,Barbados,3,0,CONCACAF Nations League qualification,False
@@ -3542,104 +3541,104 @@ Date,HomeTeam,AwayTeam,FTHG,FTAG,Tournament,Neutral
 2018-10-13,Uganda,Lesotho,3,0,African Cup of Nations qualification,False
 2018-10-13,South Africa,Seychelles,6,0,African Cup of Nations qualification,False
 2018-10-13,Nigeria,Libya,4,0,African Cup of Nations qualification,False
-2018-10-13,North Macedonia,Liechtenstein,4,1,UEFA Nations League,False
-2018-10-13,Uzbekistan,North Korea,2,0,Friendly,False
-2018-10-13,Netherlands,Germany,3,0,UEFA Nations League,False
-2018-10-13,Slovakia,Czech Republic,1,2,UEFA Nations League,False
-2018-10-13,Equatorial Guinea,Madagascar,0,1,African Cup of Nations qualification,False
-2018-10-13,Norway,Slovenia,1,0,UEFA Nations League,False
-2018-10-13,Bulgaria,Cyprus,2,1,UEFA Nations League,False
-2018-10-13,Republic of Ireland,Denmark,0,0,UEFA Nations League,False
 2018-10-13,Georgia,Andorra,3,0,UEFA Nations League,False
-2018-10-13,Armenia,Gibraltar,0,1,UEFA Nations League,False
-2018-10-13,China,India,0,0,Friendly,False
-2018-10-13,Myanmar,Bolivia,0,3,Friendly,False
+2018-10-13,Uzbekistan,North Korea,2,0,Friendly,False
 2018-10-13,Oman,Philippines,1,1,Friendly,True
+2018-10-13,Myanmar,Bolivia,0,3,Friendly,False
+2018-10-13,China,India,0,0,Friendly,False
+2018-10-13,North Macedonia,Liechtenstein,4,1,UEFA Nations League,False
+2018-10-13,Armenia,Gibraltar,0,1,UEFA Nations League,False
 2018-10-13,Latvia,Kazakhstan,1,1,UEFA Nations League,False
-2018-10-14,Thailand,Trinidad and Tobago,1,0,Friendly,False
-2018-10-14,Nicaragua,Anguilla,6,0,CONCACAF Nations League qualification,True
-2018-10-14,Montserrat,Belize,1,0,CONCACAF Nations League qualification,False
+2018-10-13,Bulgaria,Cyprus,2,1,UEFA Nations League,False
+2018-10-13,Norway,Slovenia,1,0,UEFA Nations League,False
+2018-10-13,Republic of Ireland,Denmark,0,0,UEFA Nations League,False
+2018-10-13,Slovakia,Czech Republic,1,2,UEFA Nations League,False
+2018-10-13,Netherlands,Germany,3,0,UEFA Nations League,False
+2018-10-13,Equatorial Guinea,Madagascar,0,1,African Cup of Nations qualification,False
 2018-10-14,Bonaire,Jamaica,0,6,CONCACAF Nations League qualification,True
+2018-10-14,Montserrat,Belize,1,0,CONCACAF Nations League qualification,False
+2018-10-14,Saint Martin,Saint Kitts and Nevis,0,10,CONCACAF Nations League qualification,True
 2018-10-14,Kenya,Ethiopia,3,0,African Cup of Nations qualification,False
 2018-10-14,Guinea-Bissau,Zambia,2,1,African Cup of Nations qualification,False
+2018-10-14,Nicaragua,Anguilla,6,0,CONCACAF Nations League qualification,True
+2018-10-14,Thailand,Trinidad and Tobago,1,0,Friendly,False
 2018-10-14,Scotland,Portugal,1,3,Friendly,False
-2018-10-14,Saint Martin,Saint Kitts and Nevis,0,10,CONCACAF Nations League qualification,True
+2018-10-14,Azerbaijan,Malta,1,1,UEFA Nations League,False
 2018-10-14,Faroe Islands,Kosovo,1,1,UEFA Nations League,False
 2018-10-14,Lithuania,Montenegro,1,4,UEFA Nations League,False
 2018-10-14,Romania,Serbia,0,0,UEFA Nations League,False
 2018-10-14,Israel,Albania,2,0,UEFA Nations League,False
 2018-10-14,Russia,Turkey,2,0,UEFA Nations League,False
 2018-10-14,Poland,Italy,0,1,UEFA Nations League,False
-2018-10-14,Azerbaijan,Malta,1,1,UEFA Nations League,False
 2018-10-15,Saudi Arabia,Iraq,1,1,Friendly,False
 2018-10-15,Kuwait,Australia,0,4,Friendly,False
-2018-10-15,Croatia,Jordan,2,1,Friendly,False
-2018-10-15,Luxembourg,San Marino,3,0,UEFA Nations League,False
 2018-10-15,Belarus,Moldova,0,0,UEFA Nations League,False
+2018-10-15,Luxembourg,San Marino,3,0,UEFA Nations League,False
+2018-10-15,Croatia,Jordan,2,1,Friendly,False
 2018-10-15,Estonia,Hungary,3,3,UEFA Nations League,False
 2018-10-15,Bosnia and Herzegovina,Northern Ireland,2,0,UEFA Nations League,False
 2018-10-15,Spain,England,2,3,UEFA Nations League,False
 2018-10-15,Iceland,Switzerland,1,2,UEFA Nations League,False
 2018-10-15,Finland,Greece,2,0,UEFA Nations League,False
 2018-10-16,Martinique,British Virgin Islands,4,0,CONCACAF Nations League qualification,False
-2018-10-16,Malawi,Cameroon,0,0,African Cup of Nations qualification,False
-2018-10-16,Benin,Algeria,1,0,African Cup of Nations qualification,False
-2018-10-16,Seychelles,South Africa,0,0,African Cup of Nations qualification,False
-2018-10-16,Liberia,Congo,2,1,African Cup of Nations qualification,False
-2018-10-16,Central African Republic,Ivory Coast,0,0,African Cup of Nations qualification,False
-2018-10-16,Mauritania,Angola,1,0,African Cup of Nations qualification,False
-2018-10-16,Eswatini,Egypt,0,2,African Cup of Nations qualification,False
-2018-10-16,Tanzania,Cape Verde,2,0,African Cup of Nations qualification,False
 2018-10-16,Argentina,Brazil,0,1,Superclásico de las Américas,True
+2018-10-16,Tanzania,Cape Verde,2,0,African Cup of Nations qualification,False
+2018-10-16,Eswatini,Egypt,0,2,African Cup of Nations qualification,False
+2018-10-16,Mauritania,Angola,1,0,African Cup of Nations qualification,False
+2018-10-16,Liberia,Congo,2,1,African Cup of Nations qualification,False
+2018-10-16,Seychelles,South Africa,0,0,African Cup of Nations qualification,False
+2018-10-16,Benin,Algeria,1,0,African Cup of Nations qualification,False
+2018-10-16,Burundi,Mali,1,1,African Cup of Nations qualification,False
 2018-10-16,Canada,Dominica,5,0,CONCACAF Nations League qualification,False
-2018-10-16,Rwanda,Guinea,1,1,African Cup of Nations qualification,False
-2018-10-16,Saint Lucia,Haiti,1,2,CONCACAF Nations League qualification,True
+2018-10-16,Central African Republic,Ivory Coast,0,0,African Cup of Nations qualification,False
+2018-10-16,Guadeloupe,Aruba,0,0,CONCACAF Nations League qualification,False
+2018-10-16,Zimbabwe,DR Congo,1,1,African Cup of Nations qualification,False
 2018-10-16,Sudan,Senegal,0,1,African Cup of Nations qualification,False
 2018-10-16,Comoros,Morocco,2,2,African Cup of Nations qualification,False
 2018-10-16,South Sudan,Gabon,0,1,African Cup of Nations qualification,False
 2018-10-16,Gambia,Togo,0,1,African Cup of Nations qualification,False
 2018-10-16,Libya,Nigeria,2,3,African Cup of Nations qualification,True
-2018-10-16,Madagascar,Equatorial Guinea,1,0,African Cup of Nations qualification,False
-2018-10-16,Zimbabwe,DR Congo,1,1,African Cup of Nations qualification,False
+2018-10-16,Rwanda,Guinea,1,1,African Cup of Nations qualification,False
+2018-10-16,Malawi,Cameroon,0,0,African Cup of Nations qualification,False
 2018-10-16,Botswana,Burkina Faso,0,0,African Cup of Nations qualification,False
 2018-10-16,Niger,Tunisia,1,2,African Cup of Nations qualification,False
 2018-10-16,Namibia,Mozambique,1,0,African Cup of Nations qualification,False
 2018-10-16,Lesotho,Uganda,0,2,African Cup of Nations qualification,False
-2018-10-16,Guadeloupe,Aruba,0,0,CONCACAF Nations League qualification,False
+2018-10-16,Saint Lucia,Haiti,1,2,CONCACAF Nations League qualification,True
 2018-10-16,Uzbekistan,Qatar,2,0,Friendly,False
-2018-10-16,Burundi,Mali,1,1,African Cup of Nations qualification,False
-2018-10-16,United Arab Emirates,Venezuela,0,2,Friendly,True
-2018-10-16,United States,Peru,1,1,Friendly,False
+2018-10-16,Madagascar,Equatorial Guinea,1,0,African Cup of Nations qualification,False
+2018-10-16,Norway,Bulgaria,1,0,UEFA Nations League,False
+2018-10-16,France,Germany,2,1,UEFA Nations League,False
 2018-10-16,Ukraine,Czech Republic,1,0,UEFA Nations League,False
 2018-10-16,Republic of Ireland,Wales,0,1,UEFA Nations League,False
-2018-10-16,Norway,Bulgaria,1,0,UEFA Nations League,False
+2018-10-16,United States,Peru,1,1,Friendly,False
 2018-10-16,Slovenia,Cyprus,1,1,UEFA Nations League,False
-2018-10-16,Kazakhstan,Andorra,4,0,UEFA Nations League,False
 2018-10-16,Latvia,Georgia,0,3,UEFA Nations League,False
 2018-10-16,Armenia,North Macedonia,4,0,UEFA Nations League,False
 2018-10-16,Gibraltar,Liechtenstein,2,1,UEFA Nations League,False
 2018-10-16,Bahrain,Myanmar,4,1,Friendly,False
 2018-10-16,Belgium,Netherlands,1,1,Friendly,False
 2018-10-16,Cambodia,Singapore,1,2,Friendly,False
-2018-10-16,France,Germany,2,1,UEFA Nations League,False
-2018-10-16,Colombia,Costa Rica,3,1,Friendly,True
+2018-10-16,China,Syria,2,0,Friendly,False
+2018-10-16,Kazakhstan,Andorra,4,0,UEFA Nations League,False
 2018-10-16,Denmark,Austria,2,0,Friendly,False
 2018-10-16,Indonesia,Hong Kong,1,1,Friendly,False
 2018-10-16,Iran,Bolivia,2,1,Friendly,False
 2018-10-16,Japan,Uruguay,4,3,Kirin Challenge Cup,False
 2018-10-16,South Korea,Panama,2,2,Friendly,False
 2018-10-16,Laos,Mongolia,1,4,Friendly,False
+2018-10-16,Colombia,Costa Rica,3,1,Friendly,True
 2018-10-16,Malaysia,Kyrgyzstan,0,1,Friendly,False
 2018-10-16,Mexico,Chile,0,1,Friendly,False
 2018-10-16,Oman,Ecuador,0,0,Friendly,True
 2018-10-16,Sweden,Slovakia,1,1,Friendly,False
-2018-10-16,China,Syria,2,0,Friendly,False
+2018-10-16,United Arab Emirates,Venezuela,0,2,Friendly,True
 2018-10-21,Parishes of Jersey,Yorkshire,2,1,Friendly,False
 2018-11-03,Malaysia,Maldives,3,0,Friendly,False
 2018-11-08,Cambodia,Malaysia,0,1,AFF Championship,False
 2018-11-08,Laos,Vietnam,0,3,AFF Championship,False
-2018-11-09,Thailand,Timor-Leste,7,0,AFF Championship,False
 2018-11-09,Singapore,Indonesia,1,0,AFF Championship,False
+2018-11-09,Thailand,Timor-Leste,7,0,AFF Championship,False
 2018-11-11,North Korea,Mongolia,4,1,EAFF Championship,True
 2018-11-11,Taiwan,Hong Kong,1,2,EAFF Championship,False
 2018-11-12,Myanmar,Cambodia,4,1,AFF Championship,False
@@ -3650,23 +3649,23 @@ Date,HomeTeam,AwayTeam,FTHG,FTAG,Tournament,Neutral
 2018-11-13,Hong Kong,North Korea,0,0,EAFF Championship,True
 2018-11-14,Switzerland,Qatar,0,1,Friendly,False
 2018-11-14,Vanuatu,New Caledonia,0,1,Friendly,False
-2018-11-15,Germany,Russia,3,0,Friendly,False
-2018-11-15,Iran,Trinidad and Tobago,1,0,Friendly,False
 2018-11-15,Israel,Guatemala,7,0,Friendly,False
-2018-11-15,England,United States,3,0,Friendly,False
-2018-11-15,Poland,Czech Republic,0,1,Friendly,False
-2018-11-15,Republic of Ireland,Northern Ireland,0,0,Friendly,False
+2018-11-15,Iran,Trinidad and Tobago,1,0,Friendly,False
 2018-11-15,Peru,Ecuador,0,2,Friendly,False
+2018-11-15,Germany,Russia,3,0,Friendly,False
+2018-11-15,Republic of Ireland,Northern Ireland,0,0,Friendly,False
 2018-11-15,Uzbekistan,Lebanon,0,0,Friendly,True
-2018-11-15,San Marino,Moldova,0,1,UEFA Nations League,False
-2018-11-15,Kazakhstan,Latvia,1,1,UEFA Nations League,False
+2018-11-15,Poland,Czech Republic,0,1,Friendly,False
+2018-11-15,England,United States,3,0,Friendly,False
+2018-11-15,Andorra,Georgia,1,1,UEFA Nations League,False
 2018-11-15,Luxembourg,Belarus,0,2,UEFA Nations League,False
 2018-11-15,Belgium,Iceland,2,0,UEFA Nations League,False
 2018-11-15,Croatia,Spain,3,2,UEFA Nations League,False
-2018-11-15,Andorra,Georgia,1,1,UEFA Nations League,False
-2018-11-15,Hungary,Estonia,2,0,UEFA Nations League,False
-2018-11-15,Greece,Finland,1,0,UEFA Nations League,False
 2018-11-15,Austria,Bosnia and Herzegovina,0,0,UEFA Nations League,False
+2018-11-15,San Marino,Moldova,0,1,UEFA Nations League,False
+2018-11-15,Greece,Finland,1,0,UEFA Nations League,False
+2018-11-15,Hungary,Estonia,2,0,UEFA Nations League,False
+2018-11-15,Kazakhstan,Latvia,1,1,UEFA Nations League,False
 2018-11-16,Belize,Puerto Rico,1,0,CONCACAF Nations League qualification,False
 2018-11-16,Aruba,Montserrat,0,2,CONCACAF Nations League qualification,True
 2018-11-16,Bermuda,El Salvador,1,0,CONCACAF Nations League qualification,False
@@ -3743,17 +3742,17 @@ Date,HomeTeam,AwayTeam,FTHG,FTAG,Tournament,Neutral
 2018-11-18,England,Croatia,2,1,UEFA Nations League,False
 2018-11-18,Switzerland,Belgium,5,2,UEFA Nations League,False
 2018-11-18,Yorkshire,Panjab,5,4,Friendly,False
-2018-11-19,Liechtenstein,Armenia,2,2,UEFA Nations League,False
 2018-11-19,Iceland,Qatar,2,2,Friendly,True
+2018-11-19,Oman,Bahrain,2,1,Friendly,False
 2018-11-19,North Macedonia,Gibraltar,4,0,UEFA Nations League,False
 2018-11-19,Martinique,Antigua and Barbuda,4,2,CONCACAF Nations League qualification,False
 2018-11-19,Curaçao,Guadeloupe,6,0,CONCACAF Nations League qualification,False
 2018-11-19,Georgia,Kazakhstan,2,1,UEFA Nations League,False
-2018-11-19,Oman,Bahrain,2,1,Friendly,False
+2018-11-19,Liechtenstein,Armenia,2,2,UEFA Nations League,False
 2018-11-19,Cyprus,Norway,0,2,UEFA Nations League,False
+2018-11-19,Andorra,Latvia,0,0,UEFA Nations League,False
 2018-11-19,Bulgaria,Slovenia,1,1,UEFA Nations League,False
 2018-11-19,Denmark,Republic of Ireland,0,0,UEFA Nations League,False
-2018-11-19,Andorra,Latvia,0,0,UEFA Nations League,False
 2018-11-19,Czech Republic,Slovakia,1,0,UEFA Nations League,False
 2018-11-19,Germany,Netherlands,2,2,UEFA Nations League,False
 2018-11-20,Jordan,Saudi Arabia,1,1,Friendly,False
@@ -3772,23 +3771,23 @@ Date,HomeTeam,AwayTeam,FTHG,FTAG,Tournament,Neutral
 2018-11-20,French Guiana,Guyana,2,1,CONCACAF Nations League qualification,False
 2018-11-20,Tunisia,Morocco,0,1,Friendly,False
 2018-11-20,Italy,United States,1,0,Friendly,True
-2018-11-20,Iraq,Bolivia,0,0,Friendly,False
 2018-11-20,Iran,Venezuela,1,1,Friendly,True
+2018-11-20,Malta,Faroe Islands,1,1,UEFA Nations League,False
 2018-11-20,Portugal,Poland,1,1,UEFA Nations League,False
 2018-11-20,Sweden,Russia,2,0,UEFA Nations League,False
 2018-11-20,Scotland,Israel,3,2,UEFA Nations League,False
 2018-11-20,Montenegro,Romania,0,1,UEFA Nations League,False
-2018-11-20,Kosovo,Azerbaijan,4,0,UEFA Nations League,False
-2018-11-20,Malta,Faroe Islands,1,1,UEFA Nations League,False
-2018-11-20,Albania,Wales,1,0,Friendly,False
 2018-11-20,Serbia,Lithuania,4,1,UEFA Nations League,False
+2018-11-20,Kosovo,Azerbaijan,4,0,UEFA Nations League,False
+2018-11-20,Iraq,Bolivia,0,0,Friendly,False
+2018-11-20,Albania,Wales,1,0,Friendly,False
+2018-11-20,Argentina,Mexico,2,0,Friendly,False
 2018-11-20,Australia,Lebanon,3,0,Friendly,False
 2018-11-20,Brazil,Cameroon,1,0,Friendly,True
 2018-11-20,Chile,Honduras,4,1,Friendly,False
 2018-11-20,China,Palestine,1,1,Friendly,False
 2018-11-20,El Salvador,Haiti,1,0,Friendly,False
 2018-11-20,France,Uruguay,1,0,Friendly,False
-2018-11-20,Argentina,Mexico,2,0,Friendly,False
 2018-11-21,Philippines,Thailand,1,1,AFF Championship,False
 2018-11-21,Singapore,Timor-Leste,6,1,AFF Championship,False
 2018-11-24,Vietnam,Cambodia,3,0,AFF Championship,False
@@ -3804,78 +3803,78 @@ Date,HomeTeam,AwayTeam,FTHG,FTAG,Tournament,Neutral
 2018-12-15,Vietnam,Malaysia,1,0,AFF Championship,False
 2018-12-16,Oman,Tajikistan,1,0,Friendly,False
 2018-12-16,Palestine,Pakistan,2,0,Friendly,True
-2018-12-20,Bahrain,Tajikistan,5,0,Friendly,False
 2018-12-20,Jordan,Kyrgyzstan,0,1,Friendly,True
+2018-12-20,Bahrain,Tajikistan,5,0,Friendly,False
 2018-12-23,Qatar,Jordan,2,0,Friendly,False
-2018-12-24,Palestine,Iran,1,1,Friendly,True
 2018-12-24,Iraq,China,2,1,Friendly,True
+2018-12-24,Palestine,Iran,1,1,Friendly,True
 2018-12-25,Afghanistan,Turkmenistan,0,2,Friendly,True
 2018-12-25,Qatar,Kyrgyzstan,1,0,Friendly,False
 2018-12-25,Vietnam,North Korea,1,1,Friendly,False
 2018-12-27,Bahrain,Lebanon,1,0,Friendly,False
 2018-12-27,India,Oman,0,0,Friendly,True
 2018-12-27,Qatar,Algeria,0,1,Friendly,False
-2018-12-28,China,Jordan,1,1,Friendly,True
-2018-12-28,Iraq,Palestine,1,0,Friendly,True
 2018-12-28,United Arab Emirates,Kuwait,0,2,Friendly,False
+2018-12-28,Iraq,Palestine,1,0,Friendly,True
+2018-12-28,China,Jordan,1,1,Friendly,True
 2018-12-29,Bahrain,North Korea,4,0,Friendly,False
-2018-12-30,Yemen,Syria,0,1,Friendly,True
 2018-12-30,Australia,Oman,5,0,Friendly,True
+2018-12-30,Yemen,Syria,0,1,Friendly,True
 2018-12-31,South Korea,Saudi Arabia,0,0,Friendly,True
 2018-12-31,Kyrgyzstan,Palestine,2,1,Friendly,True
 2018-12-31,Philippines,Vietnam,2,4,Friendly,True
 2018-12-31,Qatar,Iran,1,2,Friendly,False
 2019-01-02,Oman,Thailand,2,0,Friendly,True
 2019-01-05,United Arab Emirates,Bahrain,1,1,AFC Asian Cup,False
+2019-01-06,Syria,Palestine,0,0,AFC Asian Cup,True
 2019-01-06,Thailand,India,1,4,AFC Asian Cup,True
 2019-01-06,Australia,Jordan,0,1,AFC Asian Cup,True
-2019-01-06,Syria,Palestine,0,0,AFC Asian Cup,True
+2019-01-07,China,Kyrgyzstan,2,1,AFC Asian Cup,True
 2019-01-07,South Korea,Philippines,1,0,AFC Asian Cup,True
 2019-01-07,Iran,Yemen,5,0,AFC Asian Cup,True
-2019-01-07,China,Kyrgyzstan,2,1,AFC Asian Cup,True
+2019-01-08,Saudi Arabia,North Korea,4,0,AFC Asian Cup,True
 2019-01-08,Finland,Sweden,1,0,Friendly,True
 2019-01-08,Iraq,Vietnam,3,2,AFC Asian Cup,True
-2019-01-08,Saudi Arabia,North Korea,4,0,AFC Asian Cup,True
-2019-01-09,Qatar,Lebanon,2,0,AFC Asian Cup,True
 2019-01-09,Japan,Turkmenistan,3,2,AFC Asian Cup,True
 2019-01-09,Uzbekistan,Oman,2,1,AFC Asian Cup,True
+2019-01-09,Qatar,Lebanon,2,0,AFC Asian Cup,True
+2019-01-10,United Arab Emirates,India,2,0,AFC Asian Cup,False
 2019-01-10,Bahrain,Thailand,0,1,AFC Asian Cup,True
 2019-01-10,Jordan,Syria,2,0,AFC Asian Cup,True
-2019-01-10,United Arab Emirates,India,2,0,AFC Asian Cup,False
-2019-01-11,Kyrgyzstan,South Korea,0,1,AFC Asian Cup,True
-2019-01-11,Philippines,China,0,3,AFC Asian Cup,True
 2019-01-11,Estonia,Finland,2,1,Friendly,True
 2019-01-11,Iceland,Sweden,2,2,Friendly,True
 2019-01-11,Palestine,Australia,0,3,AFC Asian Cup,True
-2019-01-12,Vietnam,Iran,0,2,AFC Asian Cup,True
+2019-01-11,Philippines,China,0,3,AFC Asian Cup,True
+2019-01-11,Kyrgyzstan,South Korea,0,1,AFC Asian Cup,True
 2019-01-12,Yemen,Iraq,0,3,AFC Asian Cup,True
 2019-01-12,Lebanon,Saudi Arabia,0,2,AFC Asian Cup,True
+2019-01-12,Vietnam,Iran,0,2,AFC Asian Cup,True
 2019-01-13,North Korea,Qatar,0,6,AFC Asian Cup,True
 2019-01-13,Oman,Japan,0,1,AFC Asian Cup,True
 2019-01-13,Turkmenistan,Uzbekistan,0,4,AFC Asian Cup,True
-2019-01-14,United Arab Emirates,Thailand,1,1,AFC Asian Cup,False
 2019-01-14,India,Bahrain,0,1,AFC Asian Cup,True
+2019-01-14,United Arab Emirates,Thailand,1,1,AFC Asian Cup,False
+2019-01-15,Palestine,Jordan,0,0,AFC Asian Cup,True
 2019-01-15,Estonia,Iceland,0,0,Friendly,True
 2019-01-15,Australia,Syria,3,2,AFC Asian Cup,True
-2019-01-15,Palestine,Jordan,0,0,AFC Asian Cup,True
-2019-01-16,South Korea,China,2,0,AFC Asian Cup,True
-2019-01-16,Kyrgyzstan,Philippines,3,1,AFC Asian Cup,True
 2019-01-16,Iran,Iraq,0,0,AFC Asian Cup,True
 2019-01-16,Vietnam,Yemen,2,0,AFC Asian Cup,True
-2019-01-17,Oman,Turkmenistan,3,1,AFC Asian Cup,True
-2019-01-17,Japan,Uzbekistan,2,1,AFC Asian Cup,True
+2019-01-16,South Korea,China,2,0,AFC Asian Cup,True
+2019-01-16,Kyrgyzstan,Philippines,3,1,AFC Asian Cup,True
 2019-01-17,Lebanon,North Korea,4,1,AFC Asian Cup,True
 2019-01-17,Saudi Arabia,Qatar,0,2,AFC Asian Cup,True
+2019-01-17,Japan,Uzbekistan,2,1,AFC Asian Cup,True
+2019-01-17,Oman,Turkmenistan,3,1,AFC Asian Cup,True
 2019-01-20,Iran,Oman,2,0,AFC Asian Cup,True
 2019-01-20,Jordan,Vietnam,1,1,AFC Asian Cup,True
 2019-01-20,Thailand,China,1,2,AFC Asian Cup,True
-2019-01-21,Australia,Uzbekistan,0,0,AFC Asian Cup,True
 2019-01-21,Japan,Saudi Arabia,1,0,AFC Asian Cup,True
 2019-01-21,United Arab Emirates,Kyrgyzstan,3,2,AFC Asian Cup,False
-2019-01-22,Qatar,Iraq,1,0,AFC Asian Cup,True
+2019-01-21,Australia,Uzbekistan,0,0,AFC Asian Cup,True
 2019-01-22,South Korea,Bahrain,2,1,AFC Asian Cup,True
-2019-01-24,Vietnam,Japan,0,1,AFC Asian Cup,True
+2019-01-22,Qatar,Iraq,1,0,AFC Asian Cup,True
 2019-01-24,China,Iran,0,3,AFC Asian Cup,True
+2019-01-24,Vietnam,Japan,0,1,AFC Asian Cup,True
 2019-01-25,South Korea,Qatar,0,1,AFC Asian Cup,True
 2019-01-25,United Arab Emirates,Australia,1,0,AFC Asian Cup,False
 2019-01-27,United States,Panama,3,0,Friendly,False
@@ -3895,18 +3894,17 @@ Date,HomeTeam,AwayTeam,FTHG,FTAG,Tournament,Neutral
 2019-03-18,Fiji,New Caledonia,3,0,Friendly,False
 2019-03-18,Solomon Islands,Vanuatu,3,1,Friendly,False
 2019-03-19,Myanmar,Taiwan,0,0,Friendly,False
-2019-03-20,Iraq,Syria,1,0,International Friendship Championship,False
 2019-03-20,Germany,Serbia,1,1,Friendly,False
 2019-03-20,Wales,Trinidad and Tobago,1,0,Friendly,False
-2019-03-21,Austria,Poland,0,1,UEFA Euro qualification,False
+2019-03-20,Iraq,Syria,1,0,International Friendship Championship,False
 2019-03-21,British Virgin Islands,Turks and Caicos Islands,2,2,CONCACAF Nations League qualification,True
 2019-03-21,Kazakhstan,Scotland,3,0,UEFA Euro qualification,False
 2019-03-21,Belgium,Russia,3,1,UEFA Euro qualification,False
 2019-03-21,Cyprus,San Marino,5,0,UEFA Euro qualification,False
 2019-03-21,Israel,Slovenia,1,1,UEFA Euro qualification,False
 2019-03-21,North Macedonia,Latvia,3,1,UEFA Euro qualification,False
+2019-03-21,Austria,Poland,0,1,UEFA Euro qualification,False
 2019-03-21,Slovakia,Hungary,2,0,UEFA Euro qualification,False
-2019-03-21,Croatia,Azerbaijan,2,1,UEFA Euro qualification,False
 2019-03-21,Netherlands,Belarus,4,0,UEFA Euro qualification,False
 2019-03-21,Northern Ireland,Estonia,2,0,UEFA Euro qualification,False
 2019-03-21,United States,Ecuador,1,0,Friendly,False
@@ -3915,19 +3913,20 @@ Date,HomeTeam,AwayTeam,FTHG,FTAG,Tournament,Neutral
 2019-03-21,Kuwait,Nepal,0,0,Friendly,False
 2019-03-21,Kosovo,Denmark,2,2,Friendly,False
 2019-03-21,China,Thailand,0,1,China Cup,False
+2019-03-21,Croatia,Azerbaijan,2,1,UEFA Euro qualification,False
+2019-03-22,Moldova,France,1,4,UEFA Euro qualification,False
 2019-03-22,Botswana,Angola,0,1,African Cup of Nations qualification,False
-2019-03-22,Anguilla,United States Virgin Islands,0,3,CONCACAF Nations League qualification,False
-2019-03-22,Saint Vincent and the Grenadines,Bonaire,2,1,CONCACAF Nations League qualification,False
 2019-03-22,Tunisia,Eswatini,4,0,African Cup of Nations qualification,False
-2019-03-22,Saint Lucia,Aruba,3,2,CONCACAF Nations League qualification,True
+2019-03-22,Saint Vincent and the Grenadines,Bonaire,2,1,CONCACAF Nations League qualification,False
+2019-03-22,Cayman Islands,Montserrat,1,2,CONCACAF Nations League qualification,False
 2019-03-22,Nigeria,Seychelles,3,1,African Cup of Nations qualification,False
+2019-03-22,Sudan,Equatorial Guinea,1,4,African Cup of Nations qualification,False
 2019-03-22,Malawi,Morocco,0,0,African Cup of Nations qualification,False
 2019-03-22,Algeria,Gambia,1,1,African Cup of Nations qualification,False
-2019-03-22,Moldova,France,1,4,UEFA Euro qualification,False
 2019-03-22,Burkina Faso,Mauritania,1,0,African Cup of Nations qualification,False
-2019-03-22,Sudan,Equatorial Guinea,1,4,African Cup of Nations qualification,False
+2019-03-22,Saint Lucia,Aruba,3,2,CONCACAF Nations League qualification,True
 2019-03-22,Andorra,Iceland,0,2,UEFA Euro qualification,False
-2019-03-22,Cayman Islands,Montserrat,1,2,CONCACAF Nations League qualification,False
+2019-03-22,Anguilla,United States Virgin Islands,0,3,CONCACAF Nations League qualification,False
 2019-03-22,Luxembourg,Lithuania,2,1,UEFA Euro qualification,False
 2019-03-22,Albania,Turkey,0,2,UEFA Euro qualification,False
 2019-03-22,Uzbekistan,Uruguay,0,3,China Cup,True
@@ -4009,7 +4008,7 @@ Date,HomeTeam,AwayTeam,FTHG,FTAG,Tournament,Neutral
 2019-03-25,Thailand,Uruguay,0,4,China Cup,True
 2019-03-25,China,Uzbekistan,0,1,China Cup,False
 2019-03-25,Myanmar,Indonesia,0,2,Friendly,False
-2019-03-26,Armenia,Finland,0,2,UEFA Euro qualification,False
+2019-03-26,Senegal,Mali,2,1,Friendly,False
 2019-03-26,United Arab Emirates,Syria,0,0,Friendly,False
 2019-03-26,United States,Chile,1,1,Friendly,False
 2019-03-26,Republic of Ireland,Georgia,1,0,UEFA Euro qualification,False
@@ -4018,17 +4017,17 @@ Date,HomeTeam,AwayTeam,FTHG,FTAG,Tournament,Neutral
 2019-03-26,Norway,Sweden,3,3,UEFA Euro qualification,False
 2019-03-26,Bosnia and Herzegovina,Greece,2,2,UEFA Euro qualification,False
 2019-03-26,Italy,Liechtenstein,6,0,UEFA Euro qualification,False
-2019-03-26,Peru,El Salvador,0,2,Friendly,True
+2019-03-26,Armenia,Finland,0,2,UEFA Euro qualification,False
 2019-03-26,Malta,Spain,0,2,UEFA Euro qualification,False
-2019-03-26,Nigeria,Egypt,1,0,Friendly,False
-2019-03-26,Senegal,Mali,2,1,Friendly,False
+2019-03-26,Peru,El Salvador,0,2,Friendly,True
 2019-03-26,Paraguay,Mexico,2,4,Friendly,True
+2019-03-26,Nicaragua,Guatemala,0,1,Friendly,False
 2019-03-26,Iraq,Jordan,3,2,International Friendship Championship,False
 2019-03-26,Algeria,Tunisia,1,0,Friendly,False
 2019-03-26,Costa Rica,Jamaica,1,0,Friendly,False
 2019-03-26,Czech Republic,Brazil,1,3,Friendly,False
 2019-03-26,Ghana,Mauritania,3,1,Friendly,False
-2019-03-26,Nicaragua,Guatemala,0,1,Friendly,False
+2019-03-26,Nigeria,Egypt,1,0,Friendly,False
 2019-03-26,Honduras,Ecuador,0,0,Friendly,True
 2019-03-26,Morocco,Argentina,0,1,Friendly,False
 2019-03-26,South Korea,Colombia,2,1,Friendly,False
@@ -4571,7 +4570,7 @@ Date,HomeTeam,AwayTeam,FTHG,FTAG,Tournament,Neutral
 2019-09-10,Kuwait,Australia,0,3,FIFA World Cup qualification,False
 2019-09-10,Sri Lanka,North Korea,0,1,FIFA World Cup qualification,False
 2019-09-10,Maldives,China,0,5,FIFA World Cup qualification,False
-2019-09-10,Luxembourg,Serbia,1,3,UEFA Euro qualification,False
+2019-09-10,Lithuania,Portugal,1,5,UEFA Euro qualification,False
 2019-09-10,Turks and Caicos Islands,Guadeloupe,0,3,CONCACAF Nations League,False
 2019-09-10,Brazil,Peru,0,1,Friendly,True
 2019-09-10,Colombia,Venezuela,0,0,Friendly,True
@@ -4585,8 +4584,8 @@ Date,HomeTeam,AwayTeam,FTHG,FTAG,Tournament,Neutral
 2019-09-10,Ukraine,Nigeria,2,2,Friendly,False
 2019-09-10,England,Kosovo,5,3,UEFA Euro qualification,False
 2019-09-10,United States,Uruguay,1,1,Friendly,False
+2019-09-10,Luxembourg,Serbia,1,3,UEFA Euro qualification,False
 2019-09-10,Guam,Philippines,1,4,FIFA World Cup qualification,False
-2019-09-10,Lithuania,Portugal,1,5,UEFA Euro qualification,False
 2019-09-10,Albania,Iceland,4,2,UEFA Euro qualification,False
 2019-09-10,France,Andorra,3,0,UEFA Euro qualification,False
 2019-09-10,Moldova,Turkey,0,4,UEFA Euro qualification,False
@@ -4698,9 +4697,9 @@ Date,HomeTeam,AwayTeam,FTHG,FTAG,Tournament,Neutral
 2019-10-13,Costa Rica,Curaçao,0,0,CONCACAF Nations League,False
 2019-10-13,Benin,Zambia,2,2,Friendly,False
 2019-10-13,São Tomé and Príncipe,Mauritius,2,1,African Cup of Nations qualification,False
-2019-10-13,Seychelles,South Sudan,0,1,African Cup of Nations qualification,False
 2019-10-13,Belarus,Netherlands,1,2,UEFA Euro qualification,False
 2019-10-13,Estonia,Germany,0,3,UEFA Euro qualification,False
+2019-10-13,Seychelles,South Sudan,0,1,African Cup of Nations qualification,False
 2019-10-13,Wales,Croatia,1,1,UEFA Euro qualification,False
 2019-10-13,Poland,North Macedonia,2,0,UEFA Euro qualification,False
 2019-10-13,Hungary,Azerbaijan,1,0,UEFA Euro qualification,False
@@ -4710,31 +4709,31 @@ Date,HomeTeam,AwayTeam,FTHG,FTAG,Tournament,Neutral
 2019-10-13,Gambia,Djibouti,1,1,African Cup of Nations qualification,False
 2019-10-13,Chad,Liberia,1,0,African Cup of Nations qualification,False
 2019-10-13,Slovenia,Austria,0,1,UEFA Euro qualification,False
-2019-10-14,Rwanda,Tanzania,0,0,Friendly,False
 2019-10-14,Sint Maarten,Guadeloupe,1,2,CONCACAF Nations League,True
 2019-10-14,Suriname,Saint Vincent and the Grenadines,0,1,CONCACAF Nations League,False
 2019-10-14,Dominica,Nicaragua,0,4,CONCACAF Nations League,False
 2019-10-14,Guyana,Antigua and Barbuda,5,1,CONCACAF Nations League,False
 2019-10-14,Venezuela,Trinidad and Tobago,2,0,Friendly,False
+2019-10-14,Rwanda,Tanzania,0,0,Friendly,False
 2019-10-14,Egypt,Botswana,1,0,Friendly,False
-2019-10-14,Iceland,Andorra,2,0,UEFA Euro qualification,False
-2019-10-14,Moldova,Albania,0,4,UEFA Euro qualification,False
 2019-10-14,France,Turkey,1,1,UEFA Euro qualification,False
+2019-10-14,Moldova,Albania,0,4,UEFA Euro qualification,False
+2019-10-14,Iceland,Andorra,2,0,UEFA Euro qualification,False
 2019-10-14,Ukraine,Portugal,2,1,UEFA Euro qualification,False
 2019-10-14,Lithuania,Serbia,1,2,UEFA Euro qualification,False
 2019-10-14,Bulgaria,England,0,6,UEFA Euro qualification,False
 2019-10-14,Kosovo,Montenegro,2,0,UEFA Euro qualification,False
 2019-10-14,Czech Republic,Northern Ireland,2,3,Friendly,False
-2019-10-15,Bahrain,Iran,1,0,FIFA World Cup qualification,False
+2019-10-15,Palestine,Saudi Arabia,0,0,FIFA World Cup qualification,False
+2019-10-15,United States Virgin Islands,Barbados,0,4,CONCACAF Nations League,False
 2019-10-15,Anguilla,Puerto Rico,2,3,CONCACAF Nations League,False
 2019-10-15,Syria,Guam,4,0,FIFA World Cup qualification,True
-2019-10-15,United States Virgin Islands,Barbados,0,4,CONCACAF Nations League,False
 2019-10-15,Jordan,Nepal,3,0,FIFA World Cup qualification,False
 2019-10-15,Taiwan,Australia,1,7,FIFA World Cup qualification,False
 2019-10-15,Cambodia,Iraq,0,4,FIFA World Cup qualification,False
-2019-10-15,Palestine,Saudi Arabia,0,0,FIFA World Cup qualification,False
+2019-10-15,Bahrain,Iran,1,0,FIFA World Cup qualification,False
+2019-10-15,Singapore,Uzbekistan,1,3,FIFA World Cup qualification,False
 2019-10-15,Philippines,China,0,0,FIFA World Cup qualification,False
-2019-10-15,India,Bangladesh,1,1,FIFA World Cup qualification,False
 2019-10-15,Qatar,Oman,2,1,FIFA World Cup qualification,False
 2019-10-15,Mongolia,Kyrgyzstan,1,2,FIFA World Cup qualification,False
 2019-10-15,Tajikistan,Japan,0,3,FIFA World Cup qualification,False
@@ -4743,30 +4742,30 @@ Date,HomeTeam,AwayTeam,FTHG,FTAG,Tournament,Neutral
 2019-10-15,North Korea,South Korea,0,0,FIFA World Cup qualification,False
 2019-10-15,Sri Lanka,Lebanon,0,3,FIFA World Cup qualification,False
 2019-10-15,Aruba,Jamaica,0,6,CONCACAF Nations League,True
-2019-10-15,Singapore,Uzbekistan,1,3,FIFA World Cup qualification,False
+2019-10-15,India,Bangladesh,1,1,FIFA World Cup qualification,False
 2019-10-15,Saint Lucia,El Salvador,0,2,CONCACAF Nations League,False
 2019-10-15,Cayman Islands,Saint Martin,1,0,CONCACAF Nations League,False
 2019-10-15,Mexico,Panama,3,1,CONCACAF Nations League,False
-2019-10-15,Gibraltar,Georgia,2,3,UEFA Euro qualification,False
 2019-10-15,Switzerland,Republic of Ireland,2,0,UEFA Euro qualification,False
 2019-10-15,Faroe Islands,Malta,1,0,UEFA Euro qualification,False
 2019-10-15,Sweden,Spain,1,1,UEFA Euro qualification,False
-2019-10-15,Israel,Latvia,3,1,UEFA Euro qualification,False
+2019-10-15,Romania,Norway,1,1,UEFA Euro qualification,False
 2019-10-15,Finland,Armenia,3,0,UEFA Euro qualification,False
 2019-10-15,Liechtenstein,Italy,0,5,UEFA Euro qualification,False
 2019-10-15,Greece,Bosnia and Herzegovina,2,1,UEFA Euro qualification,False
 2019-10-15,Algeria,Colombia,3,0,Friendly,True
-2019-10-15,Romania,Norway,1,1,UEFA Euro qualification,False
-2019-10-15,Bolivia,Haiti,3,1,Friendly,False
+2019-10-15,Bermuda,Guatemala,0,0,Friendly,False
+2019-10-15,Israel,Latvia,3,1,UEFA Euro qualification,False
 2019-10-15,Chile,Guinea,3,2,Friendly,True
 2019-10-15,Denmark,Luxembourg,4,0,Friendly,False
 2019-10-15,Kuwait,Turkmenistan,1,1,Friendly,False
+2019-10-15,Dominican Republic,Montserrat,0,0,CONCACAF Nations League,False
 2019-10-15,Mauritania,Libya,0,0,Friendly,False
 2019-10-15,Morocco,Gabon,2,3,Friendly,False
 2019-10-15,Peru,Uruguay,1,1,Friendly,False
-2019-10-15,Dominican Republic,Montserrat,0,0,CONCACAF Nations League,False
+2019-10-15,Gibraltar,Georgia,2,3,UEFA Euro qualification,False
 2019-10-15,Canada,United States,2,0,CONCACAF Nations League,False
-2019-10-15,Bermuda,Guatemala,0,0,Friendly,False
+2019-10-15,Bolivia,Haiti,3,1,Friendly,False
 2019-10-19,West Papua,East Turkestan,2,8,Friendly,True
 2019-11-07,Nicaragua,Cuba,0,0,Friendly,False
 2019-11-07,Egypt,Liberia,1,0,Friendly,False
@@ -5107,11 +5106,11 @@ Date,HomeTeam,AwayTeam,FTHG,FTAG,Tournament,Neutral
 2020-10-10,Ukraine,Germany,1,2,UEFA Nations League,False
 2020-10-10,Spain,Switzerland,1,0,UEFA Nations League,False
 2020-10-10,Andorra,Malta,0,0,UEFA Nations League,False
-2020-10-11,Greece,Moldova,2,0,UEFA Nations League,False
 2020-10-11,Estonia,North Macedonia,3,3,UEFA Nations League,False
+2020-10-11,Greece,Moldova,2,0,UEFA Nations League,False
 2020-10-11,Kosovo,Slovenia,0,1,UEFA Nations League,False
 2020-10-11,Kazakhstan,Albania,0,0,UEFA Nations League,False
-2020-10-11,Israel,Czech Republic,1,2,UEFA Nations League,False
+2020-10-11,Scotland,Slovakia,1,0,UEFA Nations League,False
 2020-10-11,Gabon,Benin,0,2,Friendly,True
 2020-10-11,Malawi,Zimbabwe,0,0,Friendly,False
 2020-10-11,South Africa,Zambia,1,2,Friendly,False
@@ -5119,12 +5118,12 @@ Date,HomeTeam,AwayTeam,FTHG,FTAG,Tournament,Neutral
 2020-10-11,Armenia,Georgia,2,2,UEFA Nations League,True
 2020-10-11,Lithuania,Belarus,2,2,UEFA Nations League,False
 2020-10-11,Finland,Bulgaria,2,0,UEFA Nations League,False
-2020-10-11,Scotland,Slovakia,1,0,UEFA Nations League,False
+2020-10-11,Norway,Romania,4,0,UEFA Nations League,False
 2020-10-11,Russia,Turkey,1,1,UEFA Nations League,False
 2020-10-11,Serbia,Hungary,0,1,UEFA Nations League,False
-2020-10-11,Republic of Ireland,Wales,0,0,UEFA Nations League,False
+2020-10-11,Israel,Czech Republic,1,2,UEFA Nations League,False
 2020-10-11,Northern Ireland,Austria,0,1,UEFA Nations League,False
-2020-10-11,Norway,Romania,4,0,UEFA Nations League,False
+2020-10-11,Republic of Ireland,Wales,0,0,UEFA Nations League,False
 2020-10-11,France,Portugal,0,0,UEFA Nations League,False
 2020-10-11,Croatia,Sweden,2,1,UEFA Nations League,False
 2020-10-11,Iceland,Denmark,0,3,UEFA Nations League,False
@@ -5474,10 +5473,10 @@ Date,HomeTeam,AwayTeam,FTHG,FTAG,Tournament,Neutral
 2021-03-29,DR Congo,Gambia,1,0,African Cup of Nations qualification,False
 2021-03-29,Zimbabwe,Zambia,0,2,African Cup of Nations qualification,False
 2021-03-29,Algeria,Botswana,5,0,African Cup of Nations qualification,False
-2021-03-29,United Arab Emirates,India,6,0,Friendly,False
-2021-03-29,Togo,Kenya,1,2,African Cup of Nations qualification,False
-2021-03-29,Angola,Gabon,2,0,African Cup of Nations qualification,False
 2021-03-29,Egypt,Comoros,4,0,African Cup of Nations qualification,False
+2021-03-29,United Arab Emirates,India,6,0,Friendly,False
+2021-03-29,Angola,Gabon,2,0,African Cup of Nations qualification,False
+2021-03-29,Togo,Kenya,1,2,African Cup of Nations qualification,False
 2021-03-29,Burkina Faso,South Sudan,1,0,African Cup of Nations qualification,False
 2021-03-29,Cayman Islands,Canada,0,11,FIFA World Cup qualification,True
 2021-03-29,Uzbekistan,Iraq,0,1,Friendly,False
@@ -5648,10 +5647,10 @@ Date,HomeTeam,AwayTeam,FTHG,FTAG,Tournament,Neutral
 2021-06-07,Iraq,Cambodia,4,1,FIFA World Cup qualification,True
 2021-06-07,United Arab Emirates,Thailand,3,1,FIFA World Cup qualification,False
 2021-06-07,Vietnam,Indonesia,4,0,FIFA World Cup qualification,True
-2021-06-07,Bahrain,Iran,0,3,FIFA World Cup qualification,False
+2021-06-07,Qatar,Oman,1,0,FIFA World Cup qualification,False
 2021-06-07,Japan,Tajikistan,4,1,FIFA World Cup qualification,False
 2021-06-07,Australia,Taiwan,5,1,FIFA World Cup qualification,True
-2021-06-07,Qatar,Oman,1,0,FIFA World Cup qualification,False
+2021-06-07,Bahrain,Iran,0,3,FIFA World Cup qualification,False
 2021-06-07,China,Philippines,2,0,FIFA World Cup qualification,True
 2021-06-07,Guam,Syria,0,3,FIFA World Cup qualification,True
 2021-06-07,Ukraine,Cyprus,4,0,Friendly,False
@@ -5697,11 +5696,11 @@ Date,HomeTeam,AwayTeam,FTHG,FTAG,Tournament,Neutral
 2021-06-10,Estonia,Latvia,2,1,Baltic Cup,False
 2021-06-10,South Africa,Uganda,3,2,Friendly,False
 2021-06-11,DR Congo,Mali,1,1,Friendly,True
+2021-06-11,United Arab Emirates,Indonesia,5,0,FIFA World Cup qualification,False
 2021-06-11,Saudi Arabia,Singapore,3,0,FIFA World Cup qualification,False
 2021-06-11,Italy,Turkey,3,0,UEFA Euro,False
 2021-06-11,Tunisia,Algeria,0,2,Friendly,False
 2021-06-11,Mauritania,Liberia,1,0,Friendly,True
-2021-06-11,United Arab Emirates,Indonesia,5,0,FIFA World Cup qualification,False
 2021-06-11,Kosovo,Gambia,1,0,Friendly,True
 2021-06-11,Guinea,Niger,2,1,Friendly,True
 2021-06-11,Japan,Serbia,1,0,Kirin Challenge Cup,False
@@ -5710,24 +5709,24 @@ Date,HomeTeam,AwayTeam,FTHG,FTAG,Tournament,Neutral
 2021-06-11,Philippines,Guam,3,0,FIFA World Cup qualification,True
 2021-06-11,China,Maldives,5,0,FIFA World Cup qualification,True
 2021-06-11,Nepal,Australia,0,3,FIFA World Cup qualification,True
+2021-06-11,Kuwait,Jordan,0,0,FIFA World Cup qualification,False
 2021-06-11,Malaysia,Vietnam,1,2,FIFA World Cup qualification,True
 2021-06-11,Hong Kong,Iraq,0,1,FIFA World Cup qualification,True
 2021-06-11,Yemen,Uzbekistan,0,1,FIFA World Cup qualification,True
 2021-06-11,Afghanistan,Oman,1,2,FIFA World Cup qualification,True
-2021-06-11,Kuwait,Jordan,0,0,FIFA World Cup qualification,False
-2021-06-12,Russia,Belgium,0,3,UEFA Euro,False
-2021-06-12,Denmark,Finland,0,1,UEFA Euro,False
-2021-06-12,Wales,Switzerland,1,1,UEFA Euro,False
-2021-06-12,Morocco,Burkina Faso,1,0,Friendly,False
-2021-06-12,Mexico,Honduras,0,0,Friendly,True
-2021-06-12,Saint Kitts and Nevis,El Salvador,0,4,FIFA World Cup qualification,False
 2021-06-12,Haiti,Canada,0,1,FIFA World Cup qualification,False
+2021-06-12,Saint Kitts and Nevis,El Salvador,0,4,FIFA World Cup qualification,False
 2021-06-12,Ghana,Ivory Coast,0,0,Friendly,False
+2021-06-12,Mexico,Honduras,0,0,Friendly,True
+2021-06-12,Morocco,Burkina Faso,1,0,Friendly,False
+2021-06-12,Wales,Switzerland,1,1,UEFA Euro,False
+2021-06-12,Denmark,Finland,0,1,UEFA Euro,False
+2021-06-12,Russia,Belgium,0,3,UEFA Euro,False
 2021-06-12,Panama,Curaçao,2,1,FIFA World Cup qualification,False
 2021-06-13,Netherlands,Ukraine,3,2,UEFA Euro,False
-2021-06-13,Colombia,Ecuador,1,0,Copa América,True
 2021-06-13,Brazil,Venezuela,3,0,Copa América,False
 2021-06-13,England,Croatia,1,0,UEFA Euro,False
+2021-06-13,Colombia,Ecuador,1,0,Copa América,True
 2021-06-13,Austria,North Macedonia,3,1,UEFA Euro,True
 2021-06-13,Sudan,Zambia,0,1,Friendly,False
 2021-06-13,South Korea,Lebanon,2,1,FIFA World Cup qualification,False
@@ -5738,7 +5737,7 @@ Date,HomeTeam,AwayTeam,FTHG,FTAG,Tournament,Neutral
 2021-06-14,Spain,Sweden,0,0,UEFA Euro,False
 2021-06-14,Argentina,Chile,1,1,Copa América,True
 2021-06-14,Paraguay,Bolivia,3,1,Copa América,True
-2021-06-15,United Arab Emirates,Vietnam,3,2,FIFA World Cup qualification,False
+2021-06-15,Sierra Leone,Benin,1,0,African Cup of Nations qualification,True
 2021-06-15,Canada,Haiti,3,0,FIFA World Cup qualification,True
 2021-06-15,Curaçao,Panama,0,0,FIFA World Cup qualification,False
 2021-06-15,El Salvador,Saint Kitts and Nevis,2,0,FIFA World Cup qualification,False
@@ -5746,23 +5745,23 @@ Date,HomeTeam,AwayTeam,FTHG,FTAG,Tournament,Neutral
 2021-06-15,Djibouti,Somalia,1,0,Friendly,False
 2021-06-15,Hungary,Portugal,0,3,UEFA Euro,False
 2021-06-15,Germany,France,0,1,UEFA Euro,False
-2021-06-15,Sierra Leone,Benin,1,0,African Cup of Nations qualification,True
+2021-06-15,United Arab Emirates,Vietnam,3,2,FIFA World Cup qualification,False
 2021-06-15,Tunisia,Mali,1,0,Friendly,False
 2021-06-15,Thailand,Malaysia,0,1,FIFA World Cup qualification,True
-2021-06-15,Tajikistan,Myanmar,4,0,FIFA World Cup qualification,True
 2021-06-15,India,Afghanistan,1,1,FIFA World Cup qualification,True
-2021-06-15,Bangladesh,Oman,0,3,FIFA World Cup qualification,True
-2021-06-15,Saudi Arabia,Uzbekistan,3,0,FIFA World Cup qualification,False
-2021-06-15,Palestine,Yemen,3,0,FIFA World Cup qualification,True
-2021-06-15,Iran,Iraq,1,0,FIFA World Cup qualification,False
-2021-06-15,Bahrain,Hong Kong,4,0,FIFA World Cup qualification,False
-2021-06-15,Australia,Jordan,1,0,FIFA World Cup qualification,True
-2021-06-15,China,Syria,3,1,FIFA World Cup qualification,False
+2021-06-15,Tajikistan,Myanmar,4,0,FIFA World Cup qualification,True
 2021-06-15,Philippines,Maldives,1,1,FIFA World Cup qualification,True
+2021-06-15,China,Syria,3,1,FIFA World Cup qualification,False
+2021-06-15,Australia,Jordan,1,0,FIFA World Cup qualification,True
+2021-06-15,Bahrain,Hong Kong,4,0,FIFA World Cup qualification,False
 2021-06-15,Japan,Kyrgyzstan,5,1,FIFA World Cup qualification,False
-2021-06-16,Russia,Finland,1,0,UEFA Euro,False
+2021-06-15,Palestine,Yemen,3,0,FIFA World Cup qualification,True
+2021-06-15,Saudi Arabia,Uzbekistan,3,0,FIFA World Cup qualification,False
+2021-06-15,Bangladesh,Oman,0,3,FIFA World Cup qualification,True
+2021-06-15,Iran,Iraq,1,0,FIFA World Cup qualification,False
 2021-06-16,Turkey,Wales,0,2,UEFA Euro,True
 2021-06-16,Italy,Switzerland,3,0,UEFA Euro,False
+2021-06-16,Russia,Finland,1,0,UEFA Euro,False
 2021-06-17,Denmark,Belgium,1,2,UEFA Euro,False
 2021-06-17,Ukraine,North Macedonia,2,1,UEFA Euro,True
 2021-06-17,Netherlands,Austria,2,0,UEFA Euro,False
@@ -5774,8 +5773,8 @@ Date,HomeTeam,AwayTeam,FTHG,FTAG,Tournament,Neutral
 2021-06-18,Chile,Bolivia,1,0,Copa América,True
 2021-06-18,Croatia,Czech Republic,1,1,UEFA Euro,True
 2021-06-18,England,Scotland,0,0,UEFA Euro,False
-2021-06-19,Spain,Poland,1,1,UEFA Euro,False
 2021-06-19,Hungary,France,1,1,UEFA Euro,False
+2021-06-19,Spain,Poland,1,1,UEFA Euro,False
 2021-06-19,Germany,Portugal,4,2,UEFA Euro,False
 2021-06-19,Libya,Sudan,0,1,Arab Cup qualification,True
 2021-06-20,Italy,Wales,1,0,UEFA Euro,False
@@ -5794,22 +5793,22 @@ Date,HomeTeam,AwayTeam,FTHG,FTAG,Tournament,Neutral
 2021-06-22,Mauritania,Yemen,2,0,Arab Cup qualification,True
 2021-06-23,Lebanon,Djibouti,1,0,Arab Cup qualification,True
 2021-06-23,Brazil,Colombia,2,1,Copa América,False
-2021-06-23,Portugal,France,2,2,UEFA Euro,True
 2021-06-23,Ecuador,Peru,2,2,Copa América,True
+2021-06-23,Portugal,France,2,2,UEFA Euro,True
 2021-06-23,Sweden,Poland,3,2,UEFA Euro,True
-2021-06-23,Germany,Hungary,2,2,UEFA Euro,False
 2021-06-23,Spain,Slovakia,5,0,UEFA Euro,False
+2021-06-23,Germany,Hungary,2,2,UEFA Euro,False
 2021-06-24,Bolivia,Uruguay,0,2,Copa América,True
 2021-06-24,Chile,Paraguay,0,2,Copa América,True
 2021-06-24,Palestine,Comoros,5,1,Arab Cup qualification,True
 2021-06-25,Bahrain,Kuwait,2,0,Arab Cup qualification,True
 2021-06-26,Italy,Austria,2,1,UEFA Euro,True
 2021-06-26,Wales,Denmark,0,4,UEFA Euro,True
-2021-06-27,Venezuela,Peru,0,1,Copa América,True
 2021-06-27,El Salvador,Guatemala,0,0,Friendly,True
+2021-06-27,Venezuela,Peru,0,1,Copa América,True
 2021-06-27,Brazil,Ecuador,1,1,Copa América,False
-2021-06-27,Belgium,Portugal,1,0,UEFA Euro,True
 2021-06-27,Netherlands,Czech Republic,0,2,UEFA Euro,True
+2021-06-27,Belgium,Portugal,1,0,UEFA Euro,True
 2021-06-28,Croatia,Spain,3,5,UEFA Euro,True
 2021-06-28,France,Switzerland,3,3,UEFA Euro,True
 2021-06-28,Argentina,Bolivia,4,1,Copa América,True
@@ -5817,32 +5816,32 @@ Date,HomeTeam,AwayTeam,FTHG,FTAG,Tournament,Neutral
 2021-06-29,England,Germany,2,0,UEFA Euro,False
 2021-06-29,Sweden,Ukraine,1,2,UEFA Euro,True
 2021-06-30,Mexico,Panama,3,0,Friendly,True
+2021-07-02,Bermuda,Barbados,8,1,Gold Cup qualification,True
 2021-07-02,Trinidad and Tobago,Montserrat,6,1,Gold Cup qualification,True
 2021-07-02,Haiti,Saint Vincent and the Grenadines,6,1,Gold Cup qualification,True
-2021-07-02,Bermuda,Barbados,8,1,Gold Cup qualification,True
-2021-07-02,Peru,Paraguay,3,3,Copa América,True
 2021-07-02,Belgium,Italy,1,2,UEFA Euro,True
+2021-07-02,Peru,Paraguay,3,3,Copa América,True
 2021-07-02,Switzerland,Spain,1,1,UEFA Euro,True
 2021-07-02,Brazil,Chile,1,0,Copa América,False
-2021-07-03,Czech Republic,Denmark,1,2,UEFA Euro,True
-2021-07-03,Ukraine,England,0,4,UEFA Euro,True
-2021-07-03,Mexico,Nigeria,4,0,Friendly,True
-2021-07-03,Uruguay,Colombia,0,0,Copa América,True
-2021-07-03,Argentina,Ecuador,3,0,Copa América,True
-2021-07-03,Guatemala,Guyana,4,0,Gold Cup qualification,True
-2021-07-03,Cuba,French Guiana,0,3,Gold Cup qualification,True
 2021-07-03,Guadeloupe,Bahamas,2,0,Gold Cup qualification,True
+2021-07-03,Guatemala,Guyana,4,0,Gold Cup qualification,True
+2021-07-03,Argentina,Ecuador,3,0,Copa América,True
+2021-07-03,Cuba,French Guiana,0,3,Gold Cup qualification,True
+2021-07-03,Mexico,Nigeria,4,0,Friendly,True
+2021-07-03,Ukraine,England,0,4,UEFA Euro,True
+2021-07-03,Czech Republic,Denmark,1,2,UEFA Euro,True
+2021-07-03,Uruguay,Colombia,0,0,Copa América,True
 2021-07-04,Qatar,El Salvador,1,0,Friendly,True
 2021-07-05,Brazil,Peru,1,0,Copa América,False
+2021-07-06,Eswatini,Lesotho,3,1,COSAFA Cup,True
 2021-07-06,Argentina,Colombia,1,1,Copa América,True
 2021-07-06,Italy,Spain,1,1,UEFA Euro,True
 2021-07-06,Haiti,Bermuda,4,1,Gold Cup qualification,True
 2021-07-06,Guatemala,Guadeloupe,1,1,Gold Cup qualification,True
 2021-07-06,Trinidad and Tobago,French Guiana,1,1,Gold Cup qualification,True
-2021-07-06,Eswatini,Lesotho,3,1,COSAFA Cup,True
 2021-07-06,South Africa,Botswana,1,0,COSAFA Cup,False
-2021-07-07,England,Denmark,2,1,UEFA Euro,False
 2021-07-07,Mozambique,Zimbabwe,0,0,COSAFA Cup,True
+2021-07-07,England,Denmark,2,1,UEFA Euro,False
 2021-07-07,Senegal,Namibia,1,2,COSAFA Cup,True
 2021-07-08,South Africa,Eswatini,1,0,COSAFA Cup,False
 2021-07-08,Zambia,Lesotho,1,2,COSAFA Cup,True
