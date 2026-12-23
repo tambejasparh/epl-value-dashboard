@@ -1,20 +1,9 @@
 # Football predictions — day by day
-_Updated Wed 23 Dec 2026 20:28 (Africa/Douala time). Bankroll for stakes: 100.00_
+_Updated Wed 23 Dec 2026 22:53 (Africa/Douala time). Bankroll for stakes: 100.00_
 
 ## 🟢 Safe goals picks — Under 4.5 / 5.5 / 6.5 85%+, Over 0.5 / 1.5 98%+, BTTS 96%+
 
 _Safest first. 💚 = 1xBet pays at least the fair minimum._
-
-### Wednesday 23 December (6 matches)
-
-1. 20:45 · **Elgin v Forfar** (Scotland - League Two) — Over/Under → Under 5.5 · 93%
-2. 20:45 · **Ross County v Montrose** (Scotland - League One) — Over/Under → Under 6.5 · 89%
-3. 20:30 · **Arbroath v Inverness C** (Scotland - Championship) — Over/Under → Under 4.5 · 88%
-4. 20:45 · **Alloa v East Fife** (Scotland - League One) — Over/Under → Under 4.5 · 86%
-5. 20:45 · **Ayr v Morton** (Scotland - Championship) — Over/Under → Under 4.5 · 86%
-6. 20:45 · **Stranraer v Annan Athletic** (Scotland - League Two) — Over/Under → Under 4.5 · 85%
-
-🎟️ One ticket with the top matches — top 2: 82% · top 3: 72% · top 5: 53%
 
 ### Saturday 26 December (48 matches)
 
@@ -133,24 +122,28 @@ _Safest first. 💚 = 1xBet pays at least the fair minimum._
 
 🎟️ One ticket with the top matches — top 2: 89% · top 3: 84% · top 5: 73% · top 8: 58% · top 10: 50%
 
+### Wednesday 30 December (14 matches)
+
+1. 20:30 · **Newcastle v Nott'm Forest** (England - Premier League) — Over/Under → Under 5.5 · 94%
+2. 20:30 · **Man United v Sunderland** (England - Premier League) — Over/Under → Under 5.5 · 93%
+3. 20:45 · **Kilmarnock v Falkirk** (Scotland - Premiership) — Over/Under → Under 5.5 · 92%
+4. 20:45 · **Rangers v Dundee** (Scotland - Premiership) — Over/Under → Under 6.5 · 92%
+5. 20:30 · **Crystal Palace v Bournemouth** (England - Premier League) — Over/Under → Under 5.5 · 92%
+6. 21:15 · **Aston Villa v Liverpool** (England - Premier League) — Over/Under → Under 5.5 · 91%
+7. 20:30 · **Fulham v Arsenal** (England - Premier League) — Over/Under → Under 4.5 · 91%
+8. 20:45 · **St Johnstone v Hearts** (Scotland - Premiership) — Over/Under → Under 5.5 · 90%
+9. 20:30 · **Coventry v Brentford** (England - Premier League) — Over/Under → Under 5.5 · 90%
+10. 20:45 · **Dundee United v Celtic** (Scotland - Premiership) — Over/Under → Under 5.5 · 89%
+11. 21:15 · **Ipswich v Chelsea** (England - Premier League) — Over/Under → Under 5.5 · 89%
+12. 20:45 · **Aberdeen v Motherwell** (Scotland - Premiership) — Over/Under → Under 4.5 · 89%
+13. 20:45 · **Hibernian v St Mirren** (Scotland - Premiership) — Over/Under → Under 4.5 · 87%
+14. 21:15 · **Estoril v Alverca** (Portugal - Primeira Liga) — Over/Under → Under 4.5 · 86%
+
+🎟️ One ticket with the top matches — top 2: 87% · top 3: 80% · top 5: 68% · top 8: 50% · top 10: 41%
+
 ## ✅ Your bets for each day (already checked - just place them)
 
 _Only 85%+ picks, backed by bookmaker odds (or 88%+ without), with no key player missing for the team you back. Skip a bet if your odds are lower than the number shown._
-
-### Wednesday 23 December
-
-1. 20:45 · **Ross County v Montrose** (Scotland - League One)  
-   ✅ **BET: Over/Under (total goals) → Over 1.5** — only if odds are **1.13+** (91% chance)
-2. 20:30 · **Arbroath v Inverness C** (Scotland - Championship)  
-   ✅ **BET: Over/Under (total goals) → Under 4.5** — only if odds are **1.18+** (88% chance)
-3. 20:45 · **Alloa v East Fife** (Scotland - League One)  
-   ✅ **BET: Over/Under (total goals) → Under 4.5** — only if odds are **1.19+** (86% chance)
-4. 20:45 · **Ayr v Morton** (Scotland - Championship)  
-   ✅ **BET: Over/Under (total goals) → Under 4.5** — only if odds are **1.20+** (86% chance)
-5. 20:45 · **Stranraer v Annan Athletic** (Scotland - League Two)  
-   ✅ **BET: Over/Under (total goals) → Under 4.5** — only if odds are **1.21+** (85% chance)
-
-🎟️ All 5 on one ticket: all 5 win about **50%** of the time (lose about 50%). Take it only if the ticket's total odds are at least **2.30**. A 2-pick ticket (#1 + #2) wins about 80%. In testing on 472 past match days, the top-5 ticket won on 67% of days - it still lost about 1 day in 3.
 
 ### Saturday 26 December
 
@@ -191,18 +184,22 @@ _Only 85%+ picks, backed by bookmaker odds (or 88%+ without), with no key player
 
 🎟️ All 5 on one ticket: all 5 win about **62%** of the time (lose about 38%). Take it only if the ticket's total odds are at least **1.88**. A 2-pick ticket (#1 + #2) wins about 84%. In testing on 472 past match days, the top-5 ticket won on 67% of days - it still lost about 1 day in 3.
 
+### Wednesday 30 December
+
+1. 20:45 · **Rangers v Dundee** (Scotland - Premiership)  
+   ✅ **BET: Double Chance → 1X (Rangers or draw)** — only if odds are **1.13+** (91% chance)
+2. 20:30 · **Fulham v Arsenal** (England - Premier League)  
+   ✅ **BET: Over/Under (total goals) → Under 4.5** — only if odds are **1.14+** (91% chance)
+3. 20:45 · **Aberdeen v Motherwell** (Scotland - Premiership)  
+   ✅ **BET: Over/Under (total goals) → Under 4.5** — only if odds are **1.16+** (89% chance)
+4. 20:45 · **Dundee United v Celtic** (Scotland - Premiership)  
+   ✅ **BET: Celtic total goals → Over 0.5** — only if odds are **1.17+** (88% chance)
+
+🎟️ All 4 on one ticket: all 4 win about **65%** of the time (lose about 35%). Take it only if the ticket's total odds are at least **1.74**. A 2-pick ticket (#1 + #2) wins about 82%. In testing on 472 past match days, the top-4 ticket won on 72% of days - it still lost about 1 day in 4.
+
 ## 📋 Every match: what to bet (whatever the odds)
 
 _✅ = passes all checks (same as 'Your bets'); ⚠️ = riskier._
-
-### Wednesday 23 December (6 matches)
-
-- ✅ 20:45 · **Ross County v Montrose** (Scotland - League One) — BET: Over/Under (total goals) → Over 1.5 · 91%
-- ✅ 20:30 · **Arbroath v Inverness C** (Scotland - Championship) — BET: Over/Under (total goals) → Under 4.5 · 88%
-- ✅ 20:45 · **Alloa v East Fife** (Scotland - League One) — BET: Over/Under (total goals) → Under 4.5 · 86%
-- ✅ 20:45 · **Ayr v Morton** (Scotland - Championship) — BET: Over/Under (total goals) → Under 4.5 · 86%
-- ✅ 20:45 · **Stranraer v Annan Athletic** (Scotland - League Two) — BET: Over/Under (total goals) → Under 4.5 · 85%
-- ⚠️ 20:45 · **Elgin v Forfar** (Scotland - League Two) — BET: Over/Under (total goals) → Under 4.5 · 83%
 
 ### Saturday 26 December (48 matches)
 
@@ -313,13 +310,36 @@ _✅ = passes all checks (same as 'Your bets'); ⚠️ = riskier._
 - ⚠️ 20:45 · **Wycombe v Stevenage** (England - League One) — BET: Over/Under (total goals) → Under 3.5 · 81%
 - ⚠️ 20:45 · **Blackpool v Bradford** (England - League One) — BET: Over/Under (total goals) → Under 3.5 · 81%
 
+### Wednesday 30 December (14 matches)
+
+- ✅ 20:45 · **Rangers v Dundee** (Scotland - Premiership) — BET: Double Chance → 1X (Rangers or draw) · 91%
+- ✅ 20:30 · **Fulham v Arsenal** (England - Premier League) — BET: Over/Under (total goals) → Under 4.5 · 91%
+- ✅ 20:45 · **Aberdeen v Motherwell** (Scotland - Premiership) — BET: Over/Under (total goals) → Under 4.5 · 89%
+- ✅ 20:45 · **Dundee United v Celtic** (Scotland - Premiership) — BET: Celtic total goals → Over 0.5 · 88%
+- ⚠️ 20:45 · **Hibernian v St Mirren** (Scotland - Premiership) — BET: Over/Under (total goals) → Under 4.5 · 87%
+- ⚠️ 21:15 · **Ipswich v Chelsea** (England - Premier League) — BET: Chelsea total goals → Over 0.5 · 87%
+- ⚠️ 20:45 · **St Johnstone v Hearts** (Scotland - Premiership) — BET: Hearts total goals → Over 0.5 · 86%
+- ⚠️ 21:15 · **Estoril v Alverca** (Portugal - Primeira Liga) — BET: Over/Under (total goals) → Under 4.5 · 86%
+- ⚠️ 20:30 · **Newcastle v Nott'm Forest** (England - Premier League) — BET: Over/Under (total goals) → Under 4.5 · 85%
+- ⚠️ 20:30 · **Coventry v Brentford** (England - Premier League) — BET: Brentford total goals → Over 0.5 · 85%
+- ⚠️ 20:30 · **Man United v Sunderland** (England - Premier League) — BET: Over/Under (total goals) → Under 4.5 · 84%
+- ⚠️ 20:45 · **Kilmarnock v Falkirk** (Scotland - Premiership) — BET: Over/Under (total goals) → Under 4.5 · 83%
+- ⚠️ 20:30 · **Crystal Palace v Bournemouth** (England - Premier League) — BET: Over/Under (total goals) → Under 4.5 · 82%
+- ⚠️ 21:15 · **Aston Villa v Liverpool** (England - Premier League) — BET: Over/Under (total goals) → Over 1.5 · 82%
+
 ## 🧾 Results of the last days (bets given before kick-off)
 
 ### Wednesday 23 December
 
 ⏳ No finished results for this day yet.
 
+- ✅ 20:45 · **Ross County v Montrose** — Over/Under (total goals) → Over 1.5 (91%) → ⏳ playing / waiting for result
 - ✅ 19:00 · **Olympiakos v AEK** — Over/Under (total goals) → Under 4.5 (89%) → ⏳ playing / waiting for result
+- ✅ 20:30 · **Arbroath v Inverness C** — Over/Under (total goals) → Under 4.5 (88%) → ⏳ playing / waiting for result
+- ✅ 20:45 · **Alloa v East Fife** — Over/Under (total goals) → Under 4.5 (86%) → ⏳ playing / waiting for result
+- ✅ 20:45 · **Ayr v Morton** — Over/Under (total goals) → Under 4.5 (86%) → ⏳ playing / waiting for result
+- ✅ 20:45 · **Stranraer v Annan Athletic** — Over/Under (total goals) → Under 4.5 (85%) → ⏳ playing / waiting for result
+- ⚠️ 20:45 · **Elgin v Forfar** — Over/Under (total goals) → Under 4.5 (83%) → ⏳ playing / waiting for result
 
 ### Tuesday 22 December
 
@@ -340,18 +360,9 @@ Results: **5 of 6 bets won** (83%) · ✅ checked bets: **3 of 4 won**
 - ⚠️ 21:00 · **Chelsea v Aston Villa** — Over/Under (total goals) → Over 1.5 (83%) → ✅ WON 0-2
 - ⚠️ 21:00 · **Ath Bilbao v Betis** — Over/Under (total goals) → Under 4.5 (83%) → ✅ WON 2-1
 
-### Sunday 20 December
-
-Results: **4 of 4 bets won** (100%) · ✅ checked bets: **3 of 3 won**
-
-- ✅ 21:30 · **Santa Clara v Guimaraes** — Over/Under (total goals) → Under 4.5 (92%) → ✅ WON 1-1
-- ✅ 21:00 · **La Coruna v Real Madrid** — Real Madrid total goals → Over 0.5 (90%) → ✅ WON 0-3
-- ✅ 21:00 · **Castellon v Granada** — Castellon total goals → Over 0.5 (85%) → ✅ WON 1-0
-- ⚠️ 20:45 · **Atalanta v Napoli** — Over/Under (total goals) → Under 4.5 (82%) → ✅ WON 2-2
-
 ## 📈 Live track record of best picks
 
-**2019 of 2332 best picks won (87%)** · ✅ 'Your bets' (passed all checks): 670/758 (88%) · 🔒+⭐⭐⭐ picks: 639/711 (90%) · 131 waiting for results
+**2019 of 2332 best picks won (87%)** · ✅ 'Your bets' (passed all checks): 670/758 (88%) · 🔒+⭐⭐⭐ picks: 639/711 (90%) · 145 waiting for results
 Banker 276/306 (90%) · Strong 363/405 (90%) · Good 691/790 (87%) · Fair 689/831 (83%)
 
 **🛡️ Rules for low-odds betting (read every time)**
@@ -367,10 +378,6 @@ Banker 276/306 (90%) · Strong 363/405 (90%) · Good 691/790 (87%) · Fair 689/8
 No bets this week - the prices are fair. That is normal.
 
 ## 🎯 Strongest best picks (🔒 Banker + ⭐⭐⭐ Strong, same safety checks as 'Your bets'; won ~91% in testing)
-
-**Wednesday 23 December**
-- 20:45 · **Ross County v Montrose** (Scotland - League One) — 🔒 Over 1.5 goals · 91% · bet at 1.13+  
-  📝 Open the 'Total goals' (Over/Under) market and choose 'Over 1.5'. You WIN if the match has 2 or more goals in total (both teams added together). You LOSE if it has 0 or 1 goal. Only place it if your bookmaker's odds for this choice are 1.13 or higher.
 
 **Saturday 26 December**
 - 16:00 · **Stoke v Wrexham** (England - Championship) — 🔒 Under 4.5 goals · 91% · bet at 1.13+  
@@ -414,18 +421,17 @@ No bets this week - the prices are fair. That is normal.
 - 20:45 · **Colchester v Crawley Town** (England - League Two) — ⭐⭐⭐ Under 4.5 goals · 89% · bet at 1.16+  
   📝 Open the 'Total goals' (Over/Under) market and choose 'Under 4.5'. You WIN if the match has 0, 1, 2, 3 or 4 goals in total (both teams added together). You LOSE if it has 5 or more goals. Only place it if your bookmaker's odds for this choice are 1.16 or higher.
 
+**Wednesday 30 December**
+- 20:45 · **Rangers v Dundee** (Scotland - Premiership) — 🔒 Rangers or draw · 91% · bet at 1.13+  
+  📝 Open the 'Double chance' market and choose '1X' (Rangers or draw). You WIN if Rangers wins OR it is a draw. You LOSE only if Dundee wins. Only place it if your bookmaker's odds for this choice are 1.13 or higher.
+- 20:30 · **Fulham v Arsenal** (England - Premier League) — 🔒 Under 4.5 goals · 91% · bet at 1.14+  
+  📝 Open the 'Total goals' (Over/Under) market and choose 'Under 4.5'. You WIN if the match has 0, 1, 2, 3 or 4 goals in total (both teams added together). You LOSE if it has 5 or more goals. Only place it if your bookmaker's odds for this choice are 1.14 or higher.
+- 20:45 · **Aberdeen v Motherwell** (Scotland - Premiership) — ⭐⭐⭐ Under 4.5 goals · 89% · bet at 1.16+  
+  📝 Open the 'Total goals' (Over/Under) market and choose 'Under 4.5'. You WIN if the match has 0, 1, 2, 3 or 4 goals in total (both teams added together). You LOSE if it has 5 or more goals. Only place it if your bookmaker's odds for this choice are 1.16 or higher.
+- 20:45 · **Dundee United v Celtic** (Scotland - Premiership) — ⭐⭐⭐ Celtic to score · 88% · bet at 1.17+  
+  📝 Open the 'Celtic total goals' (team goals) market and choose 'Over 0.5' (some bookmakers call it 'Celtic to score: Yes'). You WIN if Celtic scores at least 1 goal - the final result does not matter. You LOSE only if Celtic scores 0. Only place it if your bookmaker's odds for this choice are 1.17 or higher.
+
 ## 📅 Every match, day by day
-
-### Wednesday 23 December (6 matches)
-
-| Time | Competition | Match | Advice | Stake | 🎯 Best pick | Predicted | H / D / A % | Over 0.5 / 1.5 / 2.5 / 3.5 / 4.5 / 5.5 / 6.5 % | Under 0.5 / 1.5 / 2.5 / 3.5 / 4.5 / 5.5 / 6.5 % |
-|---|---|---|---|---|---|---|---|---|---|
-| 20:30 | Scotland - Championship | Arbroath v Inverness C | NO BET (model not profitable in this league) | - | ⭐⭐ Under 4.5 goals · 88% · bet at 1.18+ | 0-1 | 28 / 30 / 42 | 89 / 71 / 43 / 22 / 10 / 4 / 1 | 11 / 29 / 57 / 78 / 90 / 96 / 99 |
-| 20:45 | Scotland - Championship | Ayr v Morton | NO BET (model not profitable in this league) | - | ⭐⭐ Under 4.5 goals · 86% · bet at 1.20+ | 1-0 | 50 / 27 / 22 | 92 / 76 / 50 / 28 / 13 / 5 / 2 | 8 / 24 / 50 / 72 / 87 / 95 / 98 |
-| 20:45 | Scotland - League One | Ross County v Montrose | NO BET (model not profitable in this league) | - | 🔒 Over 1.5 goals · 91% · bet at 1.13+ | 3-0 | 89 / 8 / 3 | 98 / 93 / 79 / 61 / 41 / 25 / 13 | 2 / 7 / 21 / 39 / 59 / 75 / 87 |
-| 20:45 | Scotland - League One | Alloa v East Fife | NO BET (model not profitable in this league) | - | ⭐⭐ Under 4.5 goals · 86% · bet at 1.19+ | 1-0 | 49 / 27 / 23 | 92 / 74 / 48 / 27 / 12 / 5 / 2 | 8 / 26 / 52 / 73 / 88 / 95 / 98 |
-| 20:45 | Scotland - League Two | Stranraer v Annan Athletic | NO BET (model not profitable in this league) | - | ⭐⭐ Under 4.5 goals · 85% · bet at 1.21+ | 1-0 | 53 / 26 / 22 | 92 / 73 / 48 / 26 / 12 / 5 / 2 | 8 / 27 / 52 / 74 / 88 / 95 / 98 |
-| 20:45 | Scotland - League Two | Elgin v Forfar | NO BET (model not profitable in this league) | - | ⭐ Under 4.5 goals · 83% · bet at 1.24+ | 1-0 | 47 / 26 / 27 | 93 / 77 / 52 / 30 / 15 / 6 / 2 | 7 / 23 / 48 / 70 / 85 / 94 / 98 |
 
 ### Saturday 26 December (48 matches)
 
@@ -543,6 +549,25 @@ No bets this week - the prices are fair. That is normal.
 | 21:15 | England - Championship | Southampton v West Ham | Odds not out yet: back Southampton only at 2.43+ (re-check when odds appear) | - | ⭐⭐ Over 1.5 goals · 86% · bet at 1.20+ | 2-1 | 42 / 23 / 35 | 96 / 86 / 66 / 44 / 26 / 13 / 6 | 4 / 14 / 34 / 56 / 74 / 87 / 94 |
 | 21:15 | England - Premier League | Everton v Man City | Odds not out yet: back Man City only at 2.05+ (re-check when odds appear) | - | ⭐⭐ Under 4.5 goals · 85% · bet at 1.21+ | 1-2 | 23 / 27 / 50 | 92 / 77 / 52 / 30 / 15 / 6 / 2 | 8 / 23 / 48 / 70 / 85 / 94 / 98 |
 | 21:45 | Portugal - Primeira Liga | Benfica v Sp Lisbon | NO BET (model not profitable in this league) | - | ⭐ Over 1.5 goals · 83% · bet at 1.24+ | 2-1 | 44 / 22 / 33 | 96 / 83 / 63 / 40 / 22 / 11 / 5 | 4 / 17 / 37 / 60 / 78 / 89 / 95 |
+
+### Wednesday 30 December (14 matches)
+
+| Time | Competition | Match | Advice | Stake | 🎯 Best pick | Predicted | H / D / A % | Over 0.5 / 1.5 / 2.5 / 3.5 / 4.5 / 5.5 / 6.5 % | Under 0.5 / 1.5 / 2.5 / 3.5 / 4.5 / 5.5 / 6.5 % |
+|---|---|---|---|---|---|---|---|---|---|
+| 20:30 | England - Premier League | Newcastle v Nott'm Forest | Odds not out yet: back Newcastle only at 2.43+ (re-check when odds appear) | - | ⭐ Under 4.5 goals · 85% · bet at 1.21+ | 2-1 | 42 / 27 / 30 | 93 / 78 / 53 / 31 / 15 / 6 / 2 | 7 / 22 / 47 / 69 / 85 / 94 / 98 |
+| 20:30 | England - Premier League | Fulham v Arsenal | Odds not out yet: back Arsenal only at 2.00+ (re-check when odds appear) | - | 🔒 Under 4.5 goals · 91% · bet at 1.14+ | 0-1 | 20 / 28 / 51 | 90 / 70 / 43 / 22 / 9 / 4 / 1 | 10 / 30 / 57 / 78 / 91 / 96 / 99 |
+| 20:30 | England - Premier League | Crystal Palace v Bournemouth | Odds not out yet: back Bournemouth only at 2.42+ (re-check when odds appear) | - | ⭐ Under 4.5 goals · 82% · bet at 1.26+ | 1-2 | 31 / 26 / 43 | 94 / 81 / 57 / 35 / 18 / 8 / 3 | 6 / 19 / 43 / 65 / 82 / 92 / 97 |
+| 20:30 | England - Premier League | Man United v Sunderland | Odds not out yet: back Man United only at 2.01+ (re-check when odds appear) | - | ⭐ Under 4.5 goals · 84% · bet at 1.23+ | 2-1 | 51 / 26 / 23 | 93 / 79 / 55 / 33 / 16 / 7 / 3 | 7 / 21 / 45 / 67 / 84 / 93 / 97 |
+| 20:30 | England - Premier League | Coventry v Brentford | Odds not out yet: back Brentford only at 2.02+ (re-check when odds appear) | - | ⭐ Brentford to score · 85% · bet at 1.21+ | 1-2 | 24 / 25 / 51 | 95 / 83 / 61 / 38 / 21 / 10 / 4 | 5 / 17 / 39 / 62 / 79 / 90 / 96 |
+| 20:45 | Scotland - Premiership | St Johnstone v Hearts | NO BET (model not profitable in this league) | - | ⭐⭐ Hearts to score · 86% · bet at 1.19+ | 1-2 | 21 / 21 / 58 | 96 / 82 / 61 / 38 / 21 / 10 / 4 | 4 / 18 / 39 / 62 / 79 / 90 / 96 |
+| 20:45 | Scotland - Premiership | Rangers v Dundee | NO BET (model not profitable in this league) | - | 🔒 Rangers or draw · 91% · bet at 1.13+ | 2-0 | 78 / 13 / 9 | 98 / 88 / 71 / 50 / 31 / 17 / 8 | 2 / 12 / 29 / 50 / 69 / 83 / 92 |
+| 20:45 | Scotland - Premiership | Kilmarnock v Falkirk | NO BET (model not profitable in this league) | - | ⭐ Under 4.5 goals · 83% · bet at 1.25+ | 2-1 | 39 / 24 / 37 | 95 / 79 / 56 / 34 / 17 / 8 / 3 | 5 / 21 / 44 / 66 / 83 / 92 / 97 |
+| 20:45 | Scotland - Premiership | Aberdeen v Motherwell | NO BET (model not profitable in this league) | - | ⭐⭐⭐ Under 4.5 goals · 89% · bet at 1.16+ | 0-1 | 34 / 26 / 40 | 92 / 71 / 46 / 24 / 11 / 4 / 1 | 8 / 29 / 54 / 76 / 89 / 96 / 99 |
+| 20:45 | Scotland - Premiership | Hibernian v St Mirren | NO BET (model not profitable in this league) | - | ⭐⭐ Under 4.5 goals · 87% · bet at 1.18+ | 1-0 | 53 / 24 / 23 | 93 / 74 / 49 / 27 / 13 / 5 / 2 | 7 / 26 / 51 / 73 / 87 / 95 / 98 |
+| 20:45 | Scotland - Premiership | Dundee United v Celtic | NO BET (model not profitable in this league) | - | ⭐⭐⭐ Celtic to score · 88% · bet at 1.17+ | 1-2 | 18 / 19 / 63 | 96 / 83 / 62 / 40 / 22 / 11 / 5 | 4 / 17 / 38 / 60 / 78 / 89 / 95 |
+| 21:15 | England - Premier League | Ipswich v Chelsea | Odds not out yet: back Chelsea only at 1.86+ (re-check when odds appear) | - | ⭐⭐ Chelsea to score · 87% · bet at 1.19+ | 1-2 | 21 / 23 / 55 | 95 / 84 / 63 / 41 / 23 / 11 / 5 | 5 / 16 / 37 / 59 / 77 / 89 / 95 |
+| 21:15 | England - Premier League | Aston Villa v Liverpool | Odds not out yet: back Liverpool only at 2.73+ (re-check when odds appear) | - | ⭐ Over 1.5 goals · 82% · bet at 1.26+ | 1-2 | 36 / 26 / 38 | 94 / 82 / 59 / 36 / 19 / 9 / 4 | 6 / 18 / 41 / 64 / 81 / 91 / 96 |
+| 21:15 | Portugal - Primeira Liga | Estoril v Alverca | NO BET (model not profitable in this league) | - | ⭐⭐ Under 4.5 goals · 86% · bet at 1.20+ | 1-0 | 40 / 25 / 36 | 94 / 76 / 52 / 30 / 14 / 6 / 2 | 6 / 24 / 48 / 70 / 86 / 94 / 98 |
 
 ## ☑️ Before you place any bet
 1. Your bookmaker's odds must be **at least** the price shown (for 🏆 games: at least the 'back only at' price). Lower odds = skip the bet.
