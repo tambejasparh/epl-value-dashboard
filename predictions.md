@@ -1,5 +1,5 @@
 # Football predictions — day by day
-_Updated Thu 24 Dec 2026 17:00 (Africa/Douala time). Bankroll for stakes: 100.00_
+_Updated Thu 24 Dec 2026 20:25 (Africa/Douala time). Bankroll for stakes: 100.00_
 
 ## 🟢 Safe goals picks — Under 4.5 / 5.5 / 6.5 85%+, Over 0.5 / 1.5 98%+, BTTS 96%+
 
@@ -448,11 +448,9 @@ Results: **3 of 3 bets won** (100%) · ✅ checked bets: **2 of 2 won**
 
 ### Monday 21 December
 
-Results: **5 of 6 bets won** (83%) · ✅ checked bets: **3 of 4 won**
+Results: **3 of 4 bets won** (75%) · ✅ checked bets: **1 of 2 won**
 
-- ✅ 19:45 · **Rio Ave v Benfica** — Double Chance → 12 (no draw) (88%) → ✅ WON 2-5
 - ✅ 21:45 · **Famalicao v Porto** — Over/Under (total goals) → Under 4.5 (88%) → ❌ LOST 3-4
-- ✅ 18:00 · **Trabzonspor v Kocaelispor** — Over/Under (total goals) → Under 4.5 (86%) → ✅ WON 0-1
 - ✅ 20:30 · **Celta B v Eldense** — Over/Under (total goals) → Under 4.5 (86%) → ✅ WON 1-3
 - ⚠️ 21:00 · **Chelsea v Aston Villa** — Over/Under (total goals) → Over 1.5 (83%) → ✅ WON 0-2
 - ⚠️ 21:00 · **Ath Bilbao v Betis** — Over/Under (total goals) → Under 4.5 (83%) → ✅ WON 2-1
