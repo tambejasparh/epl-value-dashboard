@@ -1,5 +1,5 @@
 # Football predictions — day by day
-_Updated Wed 23 Dec 2026 22:53 (Africa/Douala time). Bankroll for stakes: 100.00_
+_Updated Thu 24 Dec 2026 13:16 (Africa/Douala time). Bankroll for stakes: 100.00_
 
 ## 🟢 Safe goals picks — Under 4.5 / 5.5 / 6.5 85%+, Over 0.5 / 1.5 98%+, BTTS 96%+
 
@@ -72,7 +72,7 @@ _Safest first. 💚 = 1xBet pays at least the fair minimum._
 
 1. 21:45 · **Porto v Nacional** (Portugal - Primeira Liga) — Over/Under → Under 5.5 · 93%
 2. 19:45 · **Gil Vicente v Arouca** (Portugal - Primeira Liga) — Over/Under → Under 4.5 · 91%
-3. 19:00 · **Maritimo v Sp Braga** (Portugal - Primeira Liga) — Over/Under → Under 4.5 · 85%
+3. 19:00 · **Maritimo v Sp Braga** (Portugal - Primeira Liga) — Over/Under → Under 4.5 · 86%
 
 🎟️ One ticket with the top matches — top 2: 84% · top 3: 72%
 
@@ -264,7 +264,7 @@ _✅ = passes all checks (same as 'Your bets'); ⚠️ = riskier._
 
 - ✅ 19:45 · **Gil Vicente v Arouca** (Portugal - Primeira Liga) — BET: Over/Under (total goals) → Under 4.5 · 91%
 - ✅ 21:45 · **Porto v Nacional** (Portugal - Primeira Liga) — BET: Double Chance → 1X (Porto or draw) · 90%
-- ⚠️ 19:00 · **Maritimo v Sp Braga** (Portugal - Primeira Liga) — BET: Over/Under (total goals) → Under 4.5 · 85%
+- ⚠️ 19:00 · **Maritimo v Sp Braga** (Portugal - Primeira Liga) — BET: Over/Under (total goals) → Under 4.5 · 86%
 
 ### Tuesday 29 December (41 matches)
 
@@ -331,15 +331,15 @@ _✅ = passes all checks (same as 'Your bets'); ⚠️ = riskier._
 
 ### Wednesday 23 December
 
-⏳ No finished results for this day yet.
+Results: **5 of 7 bets won** (71%) · ✅ checked bets: **4 of 6 won**
 
-- ✅ 20:45 · **Ross County v Montrose** — Over/Under (total goals) → Over 1.5 (91%) → ⏳ playing / waiting for result
-- ✅ 19:00 · **Olympiakos v AEK** — Over/Under (total goals) → Under 4.5 (89%) → ⏳ playing / waiting for result
-- ✅ 20:30 · **Arbroath v Inverness C** — Over/Under (total goals) → Under 4.5 (88%) → ⏳ playing / waiting for result
-- ✅ 20:45 · **Alloa v East Fife** — Over/Under (total goals) → Under 4.5 (86%) → ⏳ playing / waiting for result
-- ✅ 20:45 · **Ayr v Morton** — Over/Under (total goals) → Under 4.5 (86%) → ⏳ playing / waiting for result
-- ✅ 20:45 · **Stranraer v Annan Athletic** — Over/Under (total goals) → Under 4.5 (85%) → ⏳ playing / waiting for result
-- ⚠️ 20:45 · **Elgin v Forfar** — Over/Under (total goals) → Under 4.5 (83%) → ⏳ playing / waiting for result
+- ✅ 20:45 · **Ross County v Montrose** — Over/Under (total goals) → Over 1.5 (91%) → ❌ LOST 0-0
+- ✅ 19:00 · **Olympiakos v AEK** — Over/Under (total goals) → Under 4.5 (89%) → ✅ WON 1-1
+- ✅ 20:30 · **Arbroath v Inverness C** — Over/Under (total goals) → Under 4.5 (88%) → ✅ WON 0-1
+- ✅ 20:45 · **Alloa v East Fife** — Over/Under (total goals) → Under 4.5 (86%) → ✅ WON 0-1
+- ✅ 20:45 · **Ayr v Morton** — Over/Under (total goals) → Under 4.5 (86%) → ✅ WON 1-0
+- ✅ 20:45 · **Stranraer v Annan Athletic** — Over/Under (total goals) → Under 4.5 (85%) → ❌ LOST 2-4
+- ⚠️ 20:45 · **Elgin v Forfar** — Over/Under (total goals) → Under 4.5 (83%) → ✅ WON 0-4
 
 ### Tuesday 22 December
 
@@ -362,8 +362,8 @@ Results: **5 of 6 bets won** (83%) · ✅ checked bets: **3 of 4 won**
 
 ## 📈 Live track record of best picks
 
-**2019 of 2332 best picks won (87%)** · ✅ 'Your bets' (passed all checks): 670/758 (88%) · 🔒+⭐⭐⭐ picks: 639/711 (90%) · 145 waiting for results
-Banker 276/306 (90%) · Strong 363/405 (90%) · Good 691/790 (87%) · Fair 689/831 (83%)
+**2024 of 2339 best picks won (87%)** · ✅ 'Your bets' (passed all checks): 674/764 (88%) · 🔒+⭐⭐⭐ picks: 640/713 (90%) · 138 waiting for results
+Banker 276/307 (90%) · Strong 364/406 (90%) · Good 694/794 (87%) · Fair 690/832 (83%)
 
 **🛡️ Rules for low-odds betting (read every time)**
 1. **Bet singles** (one match per bet). If you combine, use at most 2-3 picks: 4 picks at 85% all win only ~52% of the time.
@@ -500,7 +500,7 @@ No bets this week - the prices are fair. That is normal.
 
 | Time | Competition | Match | Advice | Stake | 🎯 Best pick | Predicted | H / D / A % | Over 0.5 / 1.5 / 2.5 / 3.5 / 4.5 / 5.5 / 6.5 % | Under 0.5 / 1.5 / 2.5 / 3.5 / 4.5 / 5.5 / 6.5 % |
 |---|---|---|---|---|---|---|---|---|---|
-| 19:00 | Portugal - Primeira Liga | Maritimo v Sp Braga | NO BET (model not profitable in this league) | - | ⭐⭐ Under 4.5 goals · 85% · bet at 1.21+ | 0-1 | 22 / 23 / 55 | 94 / 76 / 52 / 30 / 15 / 6 / 2 | 6 / 24 / 48 / 70 / 85 / 94 / 98 |
+| 19:00 | Portugal - Primeira Liga | Maritimo v Sp Braga | NO BET (model not profitable in this league) | - | ⭐⭐ Under 4.5 goals · 86% · bet at 1.20+ | 0-1 | 21 / 23 / 56 | 94 / 76 / 52 / 30 / 14 / 6 / 2 | 6 / 24 / 48 / 70 / 86 / 94 / 98 |
 | 19:45 | Portugal - Primeira Liga | Gil Vicente v Arouca | NO BET (model not profitable in this league) | - | 🔒 Under 4.5 goals · 91% · bet at 1.13+ | 1-0 | 45 / 27 / 28 | 91 / 68 / 42 / 21 / 9 / 3 / 1 | 9 / 32 / 58 / 79 / 91 / 97 / 99 |
 | 21:45 | Portugal - Primeira Liga | Porto v Nacional | NO BET (model not profitable in this league) | - | ⭐⭐⭐ Porto or draw · 90% · bet at 1.15+ | 2-0 | 73 / 17 / 10 | 95 / 78 / 55 / 32 / 16 / 7 / 3 | 5 / 22 / 45 / 68 / 84 / 93 / 97 |
 
@@ -509,7 +509,7 @@ No bets this week - the prices are fair. That is normal.
 | Time | Competition | Match | Advice | Stake | 🎯 Best pick | Predicted | H / D / A % | Over 0.5 / 1.5 / 2.5 / 3.5 / 4.5 / 5.5 / 6.5 % | Under 0.5 / 1.5 / 2.5 / 3.5 / 4.5 / 5.5 / 6.5 % |
 |---|---|---|---|---|---|---|---|---|---|
 | 19:00 | England - Championship | Wrexham v Blackburn | Odds not out yet: back Wrexham only at 2.21+ (re-check when odds appear) | - | 🔒 Under 4.5 goals · 91% · bet at 1.13+ | 1-0 | 47 / 28 / 25 | 90 / 68 / 41 / 21 / 9 / 3 / 1 | 10 / 32 / 59 / 79 / 91 / 97 / 99 |
-| 19:45 | Portugal - Primeira Liga | Casa Pia v Famalicao | NO BET (model not profitable in this league) | - | 🔒 Under 4.5 goals · 91% · bet at 1.13+ | 0-1 | 27 / 26 / 47 | 91 / 68 / 42 / 21 / 9 / 3 / 1 | 9 / 32 / 58 / 79 / 91 / 97 / 99 |
+| 19:45 | Portugal - Primeira Liga | Casa Pia v Famalicao | NO BET (model not profitable in this league) | - | 🔒 Under 4.5 goals · 91% · bet at 1.13+ | 0-1 | 27 / 26 / 47 | 91 / 68 / 42 / 22 / 9 / 3 / 1 | 9 / 32 / 58 / 78 / 91 / 97 / 99 |
 | 20:30 | England - Premier League | Hull v Leeds | Odds not out yet: back Hull only at 2.93+ (re-check when odds appear) | - | 🔒 Under 4.5 goals · 92% · bet at 1.12+ | 1-0 | 35 / 31 / 34 | 88 / 68 / 40 / 20 / 8 / 3 / 1 | 12 / 32 / 60 / 80 / 92 / 97 / 99 |
 | 20:30 | England - Premier League | Tottenham v Brighton | Odds not out yet: back Brighton only at 2.50+ (re-check when odds appear) | - | ⭐⭐ Under 4.5 goals · 87% · bet at 1.19+ | 1-2 | 31 / 28 / 41 | 92 / 76 / 50 / 28 / 13 / 6 / 2 | 8 / 24 / 50 / 72 / 87 / 94 / 98 |
 | 20:45 | England - Championship | West Brom v Preston | Odds not out yet: back West Brom only at 1.84+ (re-check when odds appear) | - | ⭐⭐⭐ Under 4.5 goals · 89% · bet at 1.15+ | 1-0 | 56 / 25 / 19 | 91 / 71 / 45 / 24 / 11 / 4 / 1 | 9 / 29 / 55 / 76 / 89 / 96 / 99 |
@@ -526,7 +526,7 @@ No bets this week - the prices are fair. That is normal.
 | 20:45 | England - League One | Stockport v Huddersfield | NO BET (model not profitable in this league) | - | ⭐ Under 4.5 goals · 84% · bet at 1.23+ | 2-1 | 47 / 25 / 28 | 94 / 78 / 54 / 32 / 16 / 7 / 3 | 6 / 22 / 46 / 68 / 84 / 93 / 97 |
 | 20:45 | England - League One | Sheffield Weds v Mansfield | NO BET (model not profitable in this league) | - | ⭐⭐ Under 4.5 goals · 86% · bet at 1.20+ | 1-0 | 44 / 26 / 30 | 93 / 76 / 51 / 29 / 14 / 6 / 2 | 7 / 24 / 49 / 71 / 86 / 94 / 98 |
 | 20:45 | England - League One | Leyton Orient v Leicester | NO BET (model not profitable in this league) | - | ⭐ Under 4.5 goals · 85% · bet at 1.22+ | 1-2 | 36 / 26 / 39 | 94 / 77 / 53 / 31 / 15 / 7 / 3 | 6 / 23 / 47 / 69 / 85 / 93 / 97 |
-| 20:45 | England - League One | Cambridge v Doncaster | NO BET (model not profitable in this league) | - | ⭐⭐ Under 4.5 goals · 88% · bet at 1.17+ | 1-0 | 41 / 27 / 32 | 92 / 74 / 48 / 26 / 12 / 5 / 2 | 8 / 26 / 52 / 74 / 88 / 95 / 98 |
+| 20:45 | England - League One | Cambridge v Doncaster | NO BET (model not profitable in this league) | - | ⭐⭐ Under 4.5 goals · 88% · bet at 1.17+ | 1-0 | 41 / 27 / 32 | 92 / 73 / 48 / 26 / 12 / 5 / 2 | 8 / 27 / 52 / 74 / 88 / 95 / 98 |
 | 20:45 | England - League One | Bromley v Oxford | NO BET (model not profitable in this league) | - | ⭐⭐ Oxford to score · 87% · bet at 1.19+ | 0-2 | 17 / 21 / 62 | 95 / 80 / 57 / 35 / 18 / 8 / 3 | 5 / 20 / 43 / 65 / 82 / 92 / 97 |
 | 20:45 | England - League One | Blackpool v Bradford | NO BET (model not profitable in this league) | - | ⭐ Under 3.5 goals · 81% · bet at 1.27+ | 0-1 | 31 / 29 / 40 | 89 / 66 / 39 / 19 / 8 / 3 / 1 | 11 / 34 / 61 / 81 / 92 / 97 / 99 |
 | 20:45 | England - League One | Barnsley v Burton | NO BET (model not profitable in this league) | - | ⭐ Under 4.5 goals · 84% · bet at 1.23+ | 2-1 | 46 / 25 / 29 | 94 / 78 / 54 / 32 / 16 / 7 / 3 | 6 / 22 / 46 / 68 / 84 / 93 / 97 |
@@ -545,10 +545,10 @@ No bets this week - the prices are fair. That is normal.
 | 20:45 | England - League Two | Northampton v Cheltenham | NO BET (model not profitable in this league) | - | ⭐ Under 3.5 goals · 81% · bet at 1.27+ | 1-0 | 40 / 29 / 31 | 89 / 66 / 38 / 19 / 8 / 3 / 1 | 11 / 34 / 62 / 81 / 92 / 97 / 99 |
 | 20:45 | England - League Two | Gillingham v Barnet | NO BET (model not profitable in this league) | - | ⭐⭐ Under 4.5 goals · 86% · bet at 1.19+ | 0-1 | 29 / 26 / 45 | 93 / 75 / 51 / 29 / 14 / 6 / 2 | 7 / 25 / 49 / 71 / 86 / 94 / 98 |
 | 21:00 | England - Championship | Birmingham v Cardiff | Odds not out yet: back Birmingham only at 1.94+ (re-check when odds appear) | - | ⭐⭐ Birmingham to score · 87% · bet at 1.18+ | 2-1 | 53 / 22 / 25 | 96 / 85 / 66 / 44 / 25 / 13 / 6 | 4 / 15 / 34 / 56 / 75 / 87 / 94 |
-| 21:00 | England - League One | Reading v Peterboro | NO BET (model not profitable in this league) | - | ⭐⭐ Reading to score · 86% · bet at 1.20+ | 2-1 | 55 / 22 / 23 | 96 / 82 / 61 / 39 / 21 / 10 / 4 | 4 / 18 / 39 / 61 / 79 / 90 / 96 |
+| 21:00 | England - League One | Reading v Peterboro | NO BET (model not profitable in this league) | - | ⭐⭐ Reading to score · 86% · bet at 1.20+ | 2-1 | 55 / 22 / 23 | 95 / 82 / 61 / 39 / 21 / 10 / 4 | 5 / 18 / 39 / 61 / 79 / 90 / 96 |
 | 21:15 | England - Championship | Southampton v West Ham | Odds not out yet: back Southampton only at 2.43+ (re-check when odds appear) | - | ⭐⭐ Over 1.5 goals · 86% · bet at 1.20+ | 2-1 | 42 / 23 / 35 | 96 / 86 / 66 / 44 / 26 / 13 / 6 | 4 / 14 / 34 / 56 / 74 / 87 / 94 |
 | 21:15 | England - Premier League | Everton v Man City | Odds not out yet: back Man City only at 2.05+ (re-check when odds appear) | - | ⭐⭐ Under 4.5 goals · 85% · bet at 1.21+ | 1-2 | 23 / 27 / 50 | 92 / 77 / 52 / 30 / 15 / 6 / 2 | 8 / 23 / 48 / 70 / 85 / 94 / 98 |
-| 21:45 | Portugal - Primeira Liga | Benfica v Sp Lisbon | NO BET (model not profitable in this league) | - | ⭐ Over 1.5 goals · 83% · bet at 1.24+ | 2-1 | 44 / 22 / 33 | 96 / 83 / 63 / 40 / 22 / 11 / 5 | 4 / 17 / 37 / 60 / 78 / 89 / 95 |
+| 21:45 | Portugal - Primeira Liga | Benfica v Sp Lisbon | NO BET (model not profitable in this league) | - | ⭐ Over 1.5 goals · 83% · bet at 1.24+ | 2-1 | 45 / 22 / 33 | 96 / 83 / 63 / 41 / 23 / 11 / 5 | 4 / 17 / 37 / 59 / 77 / 89 / 95 |
 
 ### Wednesday 30 December (14 matches)
 
@@ -567,7 +567,7 @@ No bets this week - the prices are fair. That is normal.
 | 20:45 | Scotland - Premiership | Dundee United v Celtic | NO BET (model not profitable in this league) | - | ⭐⭐⭐ Celtic to score · 88% · bet at 1.17+ | 1-2 | 18 / 19 / 63 | 96 / 83 / 62 / 40 / 22 / 11 / 5 | 4 / 17 / 38 / 60 / 78 / 89 / 95 |
 | 21:15 | England - Premier League | Ipswich v Chelsea | Odds not out yet: back Chelsea only at 1.86+ (re-check when odds appear) | - | ⭐⭐ Chelsea to score · 87% · bet at 1.19+ | 1-2 | 21 / 23 / 55 | 95 / 84 / 63 / 41 / 23 / 11 / 5 | 5 / 16 / 37 / 59 / 77 / 89 / 95 |
 | 21:15 | England - Premier League | Aston Villa v Liverpool | Odds not out yet: back Liverpool only at 2.73+ (re-check when odds appear) | - | ⭐ Over 1.5 goals · 82% · bet at 1.26+ | 1-2 | 36 / 26 / 38 | 94 / 82 / 59 / 36 / 19 / 9 / 4 | 6 / 18 / 41 / 64 / 81 / 91 / 96 |
-| 21:15 | Portugal - Primeira Liga | Estoril v Alverca | NO BET (model not profitable in this league) | - | ⭐⭐ Under 4.5 goals · 86% · bet at 1.20+ | 1-0 | 40 / 25 / 36 | 94 / 76 / 52 / 30 / 14 / 6 / 2 | 6 / 24 / 48 / 70 / 86 / 94 / 98 |
+| 21:15 | Portugal - Primeira Liga | Estoril v Alverca | NO BET (model not profitable in this league) | - | ⭐⭐ Under 4.5 goals · 86% · bet at 1.20+ | 1-0 | 40 / 25 / 35 | 94 / 76 / 52 / 30 / 14 / 6 / 2 | 6 / 24 / 48 / 70 / 86 / 94 / 98 |
 
 ## ☑️ Before you place any bet
 1. Your bookmaker's odds must be **at least** the price shown (for 🏆 games: at least the 'back only at' price). Lower odds = skip the bet.
