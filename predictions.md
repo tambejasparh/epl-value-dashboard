@@ -1,5 +1,5 @@
 # Football predictions — day by day
-_Updated Fri 25 Dec 2026 13:01 (Africa/Douala time). Bankroll for stakes: 100.00_
+_Updated Fri 25 Dec 2026 17:07 (Africa/Douala time). Bankroll for stakes: 100.00_
 
 ## 🟢 Safe goals picks — Under 4.5 / 5.5 / 6.5 85%+, Over 0.5 / 1.5 98%+, BTTS 96%+
 
@@ -181,6 +181,41 @@ _Safest first. 💚 = 1xBet pays at least the fair minimum._
 
 🎟️ One ticket with the top matches — top 2: 87% · top 3: 80% · top 5: 68% · top 8: 50% · top 10: 41%
 
+### Friday 01 January (30 matches)
+
+1. 16:00 · **Wigan v Bradford** (England - League One) — Over/Under → Under 4.5 · 95%
+2. 16:00 · **Swindon v Crawley Town** (England - League Two) — Over/Under → Under 5.5 · 94%
+3. 16:00 · **Newport County v Barnet** (England - League Two) — Over/Under → Under 5.5 · 93%
+4. 16:00 · **Middlesbrough v Preston** (England - Championship) — Over/Under → Under 5.5 · 93%
+5. 16:00 · **Leyton Orient v Oxford** (England - League One) — Over/Under → Under 5.5 · 93%
+6. 16:00 · **Bromley v Stevenage** (England - League One) — Over/Under → Under 4.5 · 93%
+7. 16:00 · **York v Salford** (England - League Two) — Over/Under → Under 5.5 · 93%
+8. 16:00 · **Sheffield Weds v Huddersfield** (England - League One) — Over/Under → Under 5.5 · 93%
+9. 16:00 · **Wycombe v Leicester** (England - League One) — Over/Under → Under 5.5 · 92%
+10. 16:00 · **Grimsby v Tranmere** (England - League Two) — Over/Under → Under 5.5 · 92%
+11. 16:00 · **Rochdale v Chesterfield** (England - League Two) — Over/Under → Under 5.5 · 92%
+12. 16:00 · **Walsall v Cheltenham** (England - League Two) — Over/Under → Under 5.5 · 92%
+13. 16:00 · **Norwich v Lincoln** (England - Championship) — Over/Under → Under 5.5 · 92%
+14. 16:00 · **Bristol City v West Ham** (England - Championship) — Over/Under → Under 5.5 · 91%
+15. 16:00 · **West Brom v Stoke** (England - Championship) — Over/Under → Under 4.5 · 91%
+16. 16:00 · **Wrexham v Bolton** (England - Championship) — Over/Under → Under 5.5 · 91%
+17. 16:00 · **Derby v Blackburn** (England - Championship) — Over/Under → Under 4.5 · 91%
+18. 16:00 · **Reading v Milton Keynes Dons** (England - League One) — Over/Under → Under 5.5 · 91%
+19. 16:00 · **Barnsley v Notts County** (England - League One) — Over/Under → Under 4.5 · 91%
+20. 16:00 · **Southampton v Cardiff** (England - Championship) — Over/Under → Under 6.5 · 90%
+21. 16:00 · **Crewe v Oldham** (England - League Two) — Over/Under → Under 4.5 · 90%
+22. 16:00 · **Port Vale v Fleetwood Town** (England - League Two) — Over/Under → Under 4.5 · 89%
+23. 16:00 · **Swansea v Charlton** (England - Championship) — Over/Under → Under 4.5 · 89%
+24. 16:00 · **Birmingham v Portsmouth** (England - Championship) — Over/Under → Under 4.5 · 89%
+25. 16:00 · **Accrington v Shrewsbury** (England - League Two) — Over/Under → Under 4.5 · 89%
+26. 13:30 · **Millwall v Wolves** (England - Championship) — Over/Under → Under 4.5 · 88%
+27. 16:00 · **Blackpool v Doncaster** (England - League One) — Over/Under → Under 4.5 · 88%
+28. 16:00 · **AFC Wimbledon v Peterboro** (England - League One) — Over/Under → Under 4.5 · 87%
+29. 16:00 · **Watford v QPR** (England - Championship) — Over/Under → Under 4.5 · 87%
+30. 16:00 · **Colchester v Rotherham** (England - League Two) — Over/Under → Under 4.5 · 87%
+
+🎟️ One ticket with the top matches — top 2: 88% · top 3: 83% · top 5: 72% · top 8: 57% · top 10: 49%
+
 ## ✅ Your bets for each day (already checked - just place them)
 
 _Only 85%+ picks, backed by bookmaker odds (or 88%+ without), with no key player missing for the team you back. Skip a bet if your odds are lower than the number shown._
@@ -253,6 +288,21 @@ _Only 85%+ picks, backed by bookmaker odds (or 88%+ without), with no key player
    ✅ **BET: Celtic total goals → Over 0.5** — only if odds are **1.17+** (88% chance)
 
 🎟️ All 4 on one ticket: all 4 win about **65%** of the time (lose about 35%). Take it only if the ticket's total odds are at least **1.74**. A 2-pick ticket (#1 + #2) wins about 82%. In testing on 472 past match days, the top-4 ticket won on 72% of days - it still lost about 1 day in 4.
+
+### Friday 01 January
+
+1. 16:00 · **Southampton v Cardiff** (England - Championship)  
+   ✅ **BET: Southampton total goals → Over 0.5** — only if odds are **1.13+** (91% chance)
+2. 16:00 · **West Brom v Stoke** (England - Championship)  
+   ✅ **BET: Over/Under (total goals) → Under 4.5** — only if odds are **1.13+** (91% chance)
+3. 16:00 · **Derby v Blackburn** (England - Championship)  
+   ✅ **BET: Over/Under (total goals) → Under 4.5** — only if odds are **1.13+** (91% chance)
+4. 16:00 · **Barnsley v Notts County** (England - League One)  
+   ✅ **BET: Over/Under (total goals) → Under 4.5** — only if odds are **1.13+** (91% chance)
+5. 16:00 · **Crewe v Oldham** (England - League Two)  
+   ✅ **BET: Over/Under (total goals) → Under 4.5** — only if odds are **1.15+** (90% chance)
+
+🎟️ All 5 on one ticket: all 5 win about **62%** of the time (lose about 38%). Take it only if the ticket's total odds are at least **1.87**. A 2-pick ticket (#1 + #2) wins about 84%. In testing on 472 past match days, the top-5 ticket won on 67% of days - it still lost about 1 day in 3.
 
 ## 📋 Every match: what to bet (whatever the odds)
 
@@ -424,6 +474,39 @@ _✅ = passes all checks (same as 'Your bets'); ⚠️ = riskier._
 - ⚠️ 20:30 · **Crystal Palace v Bournemouth** (England - Premier League) — BET: Over/Under (total goals) → Under 4.5 · 82%
 - ⚠️ 21:15 · **Aston Villa v Liverpool** (England - Premier League) — BET: Over/Under (total goals) → Over 1.5 · 82%
 
+### Friday 01 January (30 matches)
+
+- ✅ 16:00 · **Southampton v Cardiff** (England - Championship) — BET: Southampton total goals → Over 0.5 · 91%
+- ✅ 16:00 · **West Brom v Stoke** (England - Championship) — BET: Over/Under (total goals) → Under 4.5 · 91%
+- ✅ 16:00 · **Derby v Blackburn** (England - Championship) — BET: Over/Under (total goals) → Under 4.5 · 91%
+- ✅ 16:00 · **Barnsley v Notts County** (England - League One) — BET: Over/Under (total goals) → Under 4.5 · 91%
+- ✅ 16:00 · **Crewe v Oldham** (England - League Two) — BET: Over/Under (total goals) → Under 4.5 · 90%
+- ✅ 16:00 · **Port Vale v Fleetwood Town** (England - League Two) — BET: Over/Under (total goals) → Under 4.5 · 89%
+- ✅ 16:00 · **Swansea v Charlton** (England - Championship) — BET: Over/Under (total goals) → Under 4.5 · 89%
+- ✅ 16:00 · **Birmingham v Portsmouth** (England - Championship) — BET: Over/Under (total goals) → Under 4.5 · 89%
+- ✅ 16:00 · **Accrington v Shrewsbury** (England - League Two) — BET: Over/Under (total goals) → Under 4.5 · 89%
+- ⚠️ 13:30 · **Millwall v Wolves** (England - Championship) — BET: Over/Under (total goals) → Under 4.5 · 88%
+- ⚠️ 16:00 · **Blackpool v Doncaster** (England - League One) — BET: Over/Under (total goals) → Under 4.5 · 88%
+- ⚠️ 16:00 · **AFC Wimbledon v Peterboro** (England - League One) — BET: Over/Under (total goals) → Under 4.5 · 87%
+- ⚠️ 16:00 · **Watford v QPR** (England - Championship) — BET: Over/Under (total goals) → Under 4.5 · 87%
+- ⚠️ 16:00 · **Colchester v Rotherham** (England - League Two) — BET: Over/Under (total goals) → Under 4.5 · 87%
+- ⚠️ 16:00 · **Middlesbrough v Preston** (England - Championship) — BET: Middlesbrough total goals → Over 0.5 · 86%
+- ⚠️ 16:00 · **Norwich v Lincoln** (England - Championship) — BET: Norwich total goals → Over 0.5 · 86%
+- ⚠️ 16:00 · **Wigan v Bradford** (England - League One) — BET: Over/Under (total goals) → Under 3.5 · 86%
+- ⚠️ 16:00 · **Walsall v Cheltenham** (England - League Two) — BET: Walsall total goals → Over 0.5 · 85%
+- ⚠️ 16:00 · **Grimsby v Tranmere** (England - League Two) — BET: Grimsby total goals → Over 0.5 · 85%
+- ⚠️ 16:00 · **Swindon v Crawley Town** (England - League Two) — BET: Over/Under (total goals) → Under 4.5 · 85%
+- ⚠️ 16:00 · **Newport County v Barnet** (England - League Two) — BET: Over/Under (total goals) → Under 4.5 · 85%
+- ⚠️ 16:00 · **Leyton Orient v Oxford** (England - League One) — BET: Over/Under (total goals) → Under 4.5 · 84%
+- ⚠️ 16:00 · **York v Salford** (England - League Two) — BET: Over/Under (total goals) → Under 4.5 · 84%
+- ⚠️ 16:00 · **Wrexham v Bolton** (England - Championship) — BET: Wrexham total goals → Over 0.5 · 83%
+- ⚠️ 16:00 · **Bristol City v West Ham** (England - Championship) — BET: West Ham total goals → Over 0.5 · 83%
+- ⚠️ 16:00 · **Sheffield Weds v Huddersfield** (England - League One) — BET: Over/Under (total goals) → Under 4.5 · 83%
+- ⚠️ 16:00 · **Rochdale v Chesterfield** (England - League Two) — BET: Chesterfield total goals → Over 0.5 · 83%
+- ⚠️ 16:00 · **Wycombe v Leicester** (England - League One) — BET: Over/Under (total goals) → Under 4.5 · 83%
+- ⚠️ 16:00 · **Bromley v Stevenage** (England - League One) — BET: Over/Under (total goals) → Under 3.5 · 82%
+- ⚠️ 16:00 · **Reading v Milton Keynes Dons** (England - League One) — BET: Over/Under (total goals) → Over 1.5 · 81%
+
 ## 🧾 Results of the last days (bets given before kick-off)
 
 ### Wednesday 23 December
@@ -448,7 +531,7 @@ Results: **3 of 3 bets won** (100%) · ✅ checked bets: **2 of 2 won**
 
 ## 📈 Live track record of best picks
 
-**2024 of 2339 best picks won (87%)** · ✅ 'Your bets' (passed all checks): 674/764 (88%) · 🔒+⭐⭐⭐ picks: 640/713 (90%) · 178 waiting for results
+**2024 of 2339 best picks won (87%)** · ✅ 'Your bets' (passed all checks): 674/764 (88%) · 🔒+⭐⭐⭐ picks: 640/713 (90%) · 208 waiting for results
 Banker 276/307 (90%) · Strong 364/406 (90%) · Good 694/794 (87%) · Fair 690/832 (83%)
 
 **🛡️ Rules for low-odds betting (read every time)**
@@ -537,6 +620,24 @@ Banker 276/307 (90%) · Strong 364/406 (90%) · Good 694/794 (87%) · Fair 690/8
   📝 Open the 'Total goals' (Over/Under) market and choose 'Under 4.5'. You WIN if the match has 0, 1, 2, 3 or 4 goals in total (both teams added together). You LOSE if it has 5 or more goals. Only place it if your bookmaker's odds for this choice are 1.16 or higher.
 - 20:45 · **Dundee United v Celtic** (Scotland - Premiership) — ⭐⭐⭐ Celtic to score · 88% · bet at 1.17+  
   📝 Open the 'Celtic total goals' (team goals) market and choose 'Over 0.5' (some bookmakers call it 'Celtic to score: Yes'). You WIN if Celtic scores at least 1 goal - the final result does not matter. You LOSE only if Celtic scores 0. Only place it if your bookmaker's odds for this choice are 1.17 or higher.
+
+**Friday 01 January**
+- 16:00 · **Southampton v Cardiff** (England - Championship) — 🔒 Southampton to score · 91% · bet at 1.13+  
+  📝 Open the 'Southampton total goals' (team goals) market and choose 'Over 0.5' (some bookmakers call it 'Southampton to score: Yes'). You WIN if Southampton scores at least 1 goal - the final result does not matter. You LOSE only if Southampton scores 0. Only place it if your bookmaker's odds for this choice are 1.13 or higher.
+- 16:00 · **West Brom v Stoke** (England - Championship) — 🔒 Under 4.5 goals · 91% · bet at 1.13+  
+  📝 Open the 'Total goals' (Over/Under) market and choose 'Under 4.5'. You WIN if the match has 0, 1, 2, 3 or 4 goals in total (both teams added together). You LOSE if it has 5 or more goals. Only place it if your bookmaker's odds for this choice are 1.13 or higher.
+- 16:00 · **Derby v Blackburn** (England - Championship) — 🔒 Under 4.5 goals · 91% · bet at 1.13+  
+  📝 Open the 'Total goals' (Over/Under) market and choose 'Under 4.5'. You WIN if the match has 0, 1, 2, 3 or 4 goals in total (both teams added together). You LOSE if it has 5 or more goals. Only place it if your bookmaker's odds for this choice are 1.13 or higher.
+- 16:00 · **Barnsley v Notts County** (England - League One) — 🔒 Under 4.5 goals · 91% · bet at 1.13+  
+  📝 Open the 'Total goals' (Over/Under) market and choose 'Under 4.5'. You WIN if the match has 0, 1, 2, 3 or 4 goals in total (both teams added together). You LOSE if it has 5 or more goals. Only place it if your bookmaker's odds for this choice are 1.13 or higher.
+- 16:00 · **Crewe v Oldham** (England - League Two) — ⭐⭐⭐ Under 4.5 goals · 90% · bet at 1.15+  
+  📝 Open the 'Total goals' (Over/Under) market and choose 'Under 4.5'. You WIN if the match has 0, 1, 2, 3 or 4 goals in total (both teams added together). You LOSE if it has 5 or more goals. Only place it if your bookmaker's odds for this choice are 1.15 or higher.
+- 16:00 · **Port Vale v Fleetwood Town** (England - League Two) — ⭐⭐⭐ Under 4.5 goals · 89% · bet at 1.15+  
+  📝 Open the 'Total goals' (Over/Under) market and choose 'Under 4.5'. You WIN if the match has 0, 1, 2, 3 or 4 goals in total (both teams added together). You LOSE if it has 5 or more goals. Only place it if your bookmaker's odds for this choice are 1.15 or higher.
+- 16:00 · **Swansea v Charlton** (England - Championship) — ⭐⭐⭐ Under 4.5 goals · 89% · bet at 1.16+  
+  📝 Open the 'Total goals' (Over/Under) market and choose 'Under 4.5'. You WIN if the match has 0, 1, 2, 3 or 4 goals in total (both teams added together). You LOSE if it has 5 or more goals. Only place it if your bookmaker's odds for this choice are 1.16 or higher.
+- 16:00 · **Birmingham v Portsmouth** (England - Championship) — ⭐⭐⭐ Under 4.5 goals · 89% · bet at 1.16+  
+  📝 Open the 'Total goals' (Over/Under) market and choose 'Under 4.5'. You WIN if the match has 0, 1, 2, 3 or 4 goals in total (both teams added together). You LOSE if it has 5 or more goals. Only place it if your bookmaker's odds for this choice are 1.16 or higher.
 
 ## 📅 Every match, day by day
 
@@ -715,6 +816,41 @@ Banker 276/307 (90%) · Strong 364/406 (90%) · Good 694/794 (87%) · Fair 690/8
 | 21:15 | England - Premier League | Aston Villa v Liverpool | Odds not out yet: back Liverpool only at 2.73+ (re-check when odds appear) | - | ⭐ Over 1.5 goals · 82% · bet at 1.26+ | 1-2 | 36 / 26 / 38 | 94 / 82 / 59 / 36 / 19 / 9 / 4 | 6 / 18 / 41 / 64 / 81 / 91 / 96 |
 | 21:15 | England - Premier League | Ipswich v Chelsea | Odds not out yet: back Chelsea only at 1.86+ (re-check when odds appear) | - | ⭐⭐ Chelsea to score · 87% · bet at 1.19+ | 1-2 | 21 / 23 / 55 | 95 / 84 / 63 / 41 / 23 / 11 / 5 | 5 / 16 / 37 / 59 / 77 / 89 / 95 |
 | 21:15 | Portugal - Primeira Liga | Estoril v Alverca | NO BET (model not profitable in this league) | - | ⭐⭐ Under 4.5 goals · 86% · bet at 1.20+ | 1-0 | 40 / 25 / 35 | 94 / 76 / 52 / 30 / 14 / 6 / 2 | 6 / 24 / 48 / 70 / 86 / 94 / 98 |
+
+### Friday 01 January (30 matches)
+
+| Time | Competition | Match | Advice | Stake | 🎯 Best pick | Predicted | H / D / A % | Over 0.5 / 1.5 / 2.5 / 3.5 / 4.5 / 5.5 / 6.5 % | Under 0.5 / 1.5 / 2.5 / 3.5 / 4.5 / 5.5 / 6.5 % |
+|---|---|---|---|---|---|---|---|---|---|
+| 13:30 | England - Championship | Millwall v Wolves | Odds not out yet: back Wolves only at 2.43+ (re-check when odds appear) | - | ⭐⭐ Under 4.5 goals · 88% · bet at 1.17+ | 0-1 | 31 / 27 / 42 | 92 / 73 / 48 / 26 / 12 / 5 / 2 | 8 / 27 / 52 / 74 / 88 / 95 / 98 |
+| 16:00 | England - Championship | Bristol City v West Ham | Odds not out yet: back West Ham only at 2.06+ (re-check when odds appear) | - | ⭐ West Ham to score · 83% · bet at 1.24+ | 1-2 | 26 / 24 / 50 | 95 / 81 / 58 / 36 / 19 / 9 / 3 | 5 / 19 / 42 / 64 / 81 / 91 / 97 |
+| 16:00 | England - Championship | Derby v Blackburn | Odds not out yet: back Derby only at 2.56+ (re-check when odds appear) | - | 🔒 Under 4.5 goals · 91% · bet at 1.13+ | 1-0 | 40 / 29 / 31 | 90 / 68 / 42 / 21 / 9 / 3 / 1 | 10 / 32 / 58 / 79 / 91 / 97 / 99 |
+| 16:00 | England - Championship | Middlesbrough v Preston | Odds not out yet: back Middlesbrough only at 1.62+ (re-check when odds appear) | - | ⭐⭐ Middlesbrough to score · 86% · bet at 1.20+ | 2-0 | 64 / 21 / 15 | 94 / 78 / 54 / 31 / 16 / 7 / 3 | 6 / 22 / 46 / 69 / 84 / 93 / 97 |
+| 16:00 | England - Championship | Norwich v Lincoln | Odds not out yet: back Norwich only at 1.76+ (re-check when odds appear) | - | ⭐⭐ Norwich to score · 86% · bet at 1.20+ | 2-1 | 58 / 22 / 19 | 94 / 80 / 57 / 34 / 18 / 8 / 3 | 6 / 20 / 43 / 66 / 82 / 92 / 97 |
+| 16:00 | England - Championship | Swansea v Charlton | Odds not out yet: back Swansea only at 2.04+ (re-check when odds appear) | - | ⭐⭐⭐ Under 4.5 goals · 89% · bet at 1.16+ | 1-0 | 51 / 26 / 23 | 91 / 72 / 46 / 24 / 11 / 4 / 1 | 9 / 28 / 54 / 76 / 89 / 96 / 99 |
+| 16:00 | England - Championship | Watford v QPR | Odds not out yet: back QPR only at 2.80+ (re-check when odds appear) | - | ⭐⭐ Under 4.5 goals · 87% · bet at 1.19+ | 0-1 | 36 / 27 / 37 | 93 / 75 / 50 / 28 / 13 / 5 / 2 | 7 / 25 / 50 / 72 / 87 / 95 / 98 |
+| 16:00 | England - Championship | Southampton v Cardiff | Odds not out yet: back Southampton only at 1.70+ (re-check when odds appear) | - | 🔒 Southampton to score · 91% · bet at 1.13+ | 2-1 | 61 / 19 / 20 | 98 / 90 / 74 / 54 / 34 / 19 / 10 | 2 / 10 / 26 / 46 / 66 / 81 / 90 |
+| 16:00 | England - Championship | West Brom v Stoke | Odds not out yet: back West Brom only at 2.03+ (re-check when odds appear) | - | 🔒 Under 4.5 goals · 91% · bet at 1.13+ | 1-0 | 51 / 27 / 22 | 90 / 68 / 41 / 21 / 9 / 3 / 1 | 10 / 32 / 59 / 79 / 91 / 97 / 99 |
+| 16:00 | England - Championship | Wrexham v Bolton | Odds not out yet: back Wrexham only at 2.05+ (re-check when odds appear) | - | ⭐ Wrexham to score · 83% · bet at 1.24+ | 2-1 | 50 / 24 / 26 | 95 / 81 / 58 / 36 / 19 / 9 / 4 | 5 / 19 / 42 / 64 / 81 / 91 / 96 |
+| 16:00 | England - Championship | Birmingham v Portsmouth | Odds not out yet: back Birmingham only at 2.00+ (re-check when odds appear) | - | ⭐⭐⭐ Under 4.5 goals · 89% · bet at 1.16+ | 1-0 | 52 / 26 / 22 | 92 / 72 / 46 / 25 / 11 / 4 / 2 | 8 / 28 / 54 / 75 / 89 / 96 / 98 |
+| 16:00 | England - League One | Wigan v Bradford | NO BET (model not profitable in this league) | - | ⭐⭐ Under 3.5 goals · 86% · bet at 1.20+ | 0-1 | 30 / 31 / 39 | 86 / 60 / 33 / 14 / 5 / 2 / 0 | 14 / 40 / 67 / 86 / 95 / 98 / 100 |
+| 16:00 | England - League One | Sheffield Weds v Huddersfield | NO BET (model not profitable in this league) | - | ⭐ Under 4.5 goals · 83% · bet at 1.24+ | 1-2 | 36 / 25 / 39 | 94 / 79 / 56 / 33 / 17 / 7 / 3 | 6 / 21 / 44 / 67 / 83 / 93 / 97 |
+| 16:00 | England - League One | AFC Wimbledon v Peterboro | NO BET (model not profitable in this league) | - | ⭐⭐ Under 4.5 goals · 87% · bet at 1.19+ | 0-1 | 36 / 27 / 38 | 93 / 75 / 50 / 28 / 13 / 5 / 2 | 7 / 25 / 50 / 72 / 87 / 95 / 98 |
+| 16:00 | England - League One | Wycombe v Leicester | NO BET (model not profitable in this league) | - | ⭐ Under 4.5 goals · 83% · bet at 1.24+ | 2-1 | 41 / 25 / 34 | 94 / 79 / 56 / 33 / 17 / 8 / 3 | 6 / 21 / 44 / 67 / 83 / 92 / 97 |
+| 16:00 | England - League One | Leyton Orient v Oxford | NO BET (model not profitable in this league) | - | ⭐ Under 4.5 goals · 84% · bet at 1.22+ | 1-2 | 33 / 26 / 41 | 94 / 78 / 54 / 32 / 16 / 7 / 3 | 6 / 22 / 46 / 68 / 84 / 93 / 97 |
+| 16:00 | England - League One | Bromley v Stevenage | NO BET (model not profitable in this league) | - | ⭐ Under 3.5 goals · 82% · bet at 1.25+ | 0-1 | 23 / 29 / 49 | 88 / 64 / 37 / 18 / 7 / 2 / 1 | 12 / 36 / 63 / 82 / 93 / 98 / 99 |
+| 16:00 | England - League One | Reading v Milton Keynes Dons | NO BET (model not profitable in this league) | - | ⭐ Over 1.5 goals · 81% · bet at 1.27+ | 2-1 | 41 / 24 / 34 | 95 / 81 / 59 / 37 / 20 / 9 / 4 | 5 / 19 / 41 / 63 / 80 / 91 / 96 |
+| 16:00 | England - League One | Barnsley v Notts County | NO BET (model not profitable in this league) | - | 🔒 Under 4.5 goals · 91% · bet at 1.13+ | 0-1 | 31 / 28 / 40 | 90 / 69 / 42 / 21 / 9 / 3 / 1 | 10 / 31 / 58 / 79 / 91 / 97 / 99 |
+| 16:00 | England - League One | Blackpool v Doncaster | NO BET (model not profitable in this league) | - | ⭐⭐ Under 4.5 goals · 88% · bet at 1.18+ | 1-0 | 42 / 27 / 31 | 92 / 74 / 48 / 27 / 12 / 5 / 2 | 8 / 26 / 52 / 73 / 88 / 95 / 98 |
+| 16:00 | England - League Two | Accrington v Shrewsbury | NO BET (model not profitable in this league) | - | ⭐⭐⭐ Under 4.5 goals · 89% · bet at 1.16+ | 1-0 | 49 / 26 / 24 | 92 / 72 / 47 / 25 / 11 / 4 / 2 | 8 / 28 / 53 / 75 / 89 / 96 / 98 |
+| 16:00 | England - League Two | Colchester v Rotherham | NO BET (model not profitable in this league) | - | ⭐⭐ Under 4.5 goals · 87% · bet at 1.19+ | 1-0 | 50 / 25 / 24 | 93 / 75 / 50 / 28 / 13 / 5 / 2 | 7 / 25 / 50 / 72 / 87 / 95 / 98 |
+| 16:00 | England - League Two | Crewe v Oldham | NO BET (model not profitable in this league) | - | ⭐⭐⭐ Under 4.5 goals · 90% · bet at 1.15+ | 1-0 | 39 / 28 / 33 | 91 / 71 / 44 / 23 / 10 / 4 / 1 | 9 / 29 / 56 / 77 / 90 / 96 / 99 |
+| 16:00 | England - League Two | Grimsby v Tranmere | NO BET (model not profitable in this league) | - | ⭐⭐ Grimsby to score · 85% · bet at 1.21+ | 1-0 | 58 / 23 / 19 | 94 / 79 / 56 / 33 / 17 / 8 / 3 | 6 / 21 / 44 / 67 / 83 / 92 / 97 |
+| 16:00 | England - League Two | Rochdale v Chesterfield | NO BET (model not profitable in this league) | - | ⭐ Chesterfield to score · 83% · bet at 1.24+ | 1-2 | 25 / 24 / 51 | 94 / 80 / 56 / 34 / 18 / 8 / 3 | 6 / 20 / 44 / 66 / 82 / 92 / 97 |
+| 16:00 | England - League Two | Swindon v Crawley Town | NO BET (model not profitable in this league) | - | ⭐ Under 4.5 goals · 85% · bet at 1.21+ | 1-0 | 52 / 25 / 24 | 94 / 77 / 53 / 31 / 15 / 6 / 2 | 6 / 23 / 47 / 69 / 85 / 94 / 98 |
+| 16:00 | England - League Two | Newport County v Barnet | NO BET (model not profitable in this league) | - | ⭐ Under 4.5 goals · 85% · bet at 1.22+ | 0-1 | 27 / 25 / 48 | 94 / 77 / 53 / 31 / 15 / 7 / 2 | 6 / 23 / 47 / 69 / 85 / 93 / 98 |
+| 16:00 | England - League Two | Port Vale v Fleetwood Town | NO BET (model not profitable in this league) | - | ⭐⭐⭐ Under 4.5 goals · 89% · bet at 1.15+ | 1-0 | 48 / 27 / 25 | 91 / 71 / 45 / 24 / 11 / 4 / 1 | 9 / 29 / 55 / 76 / 89 / 96 / 99 |
+| 16:00 | England - League Two | Walsall v Cheltenham | NO BET (model not profitable in this league) | - | ⭐⭐ Walsall to score · 85% · bet at 1.21+ | 2-1 | 58 / 22 / 19 | 94 / 80 / 56 / 34 / 18 / 8 / 3 | 6 / 20 / 44 / 66 / 82 / 92 / 97 |
+| 16:00 | England - League Two | York v Salford | NO BET (model not profitable in this league) | - | ⭐ Under 4.5 goals · 84% · bet at 1.23+ | 2-1 | 46 / 25 / 29 | 94 / 78 / 55 / 32 / 16 / 7 / 3 | 6 / 22 / 45 / 68 / 84 / 93 / 97 |
 
 ## ☑️ Before you place any bet
 1. Your bookmaker's odds must be **at least** the price shown (for 🏆 games: at least the 'back only at' price). Lower odds = skip the bet.
