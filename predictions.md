@@ -1,5 +1,5 @@
 # Football predictions — day by day
-_Updated Fri 25 Dec 2026 22:55 (Africa/Douala time). Bankroll for stakes: 100.00_
+_Updated Sat 26 Dec 2026 12:33 (Africa/Douala time). Bankroll for stakes: 100.00_
 
 ## 🟢 Safe goals picks — Under 4.5 / 5.5 / 6.5 85%+, Over 0.5 / 1.5 98%+, BTTS 96%+
 
@@ -217,6 +217,12 @@ _Safest first. 💚 = 1xBet pays at least the fair minimum._
 32. 18:30 · **Burnley v Sheffield United** (England - Championship) — Over/Under → Under 4.5 · 87%
 
 🎟️ One ticket with the top matches — top 2: 88% · top 3: 83% · top 5: 72% · top 8: 57% · top 10: 49%
+
+### Saturday 02 January (1 matches)
+
+1. 12:30 · **Cagliari v Genoa** (Italy - Serie A) — Over/Under → Under 4.5 · 93%
+
+🎟️ One ticket with the top matches — 
 
 ## ✅ Your bets for each day (already checked - just place them)
 
@@ -511,6 +517,10 @@ _✅ = passes all checks (same as 'Your bets'); ⚠️ = riskier._
 - ⚠️ 16:00 · **Bromley v Stevenage** (England - League One) — BET: Over/Under (total goals) → Under 3.5 · 82%
 - ⚠️ 16:00 · **Reading v Milton Keynes Dons** (England - League One) — BET: Over/Under (total goals) → Over 1.5 · 81%
 
+### Saturday 02 January (1 matches)
+
+- ⚠️ 12:30 · **Cagliari v Genoa** (Italy - Serie A) — BET: Over/Under (total goals) → Under 3.5 · 83%
+
 ## 🧾 Results of the last days (bets given before kick-off)
 
 ### Wednesday 23 December
@@ -527,7 +537,7 @@ Results: **5 of 7 bets won** (71%) · ✅ checked bets: **4 of 6 won**
 
 ## 📈 Live track record of best picks
 
-**2024 of 2339 best picks won (87%)** · ✅ 'Your bets' (passed all checks): 674/764 (88%) · 🔒+⭐⭐⭐ picks: 640/713 (90%) · 210 waiting for results
+**2024 of 2339 best picks won (87%)** · ✅ 'Your bets' (passed all checks): 674/764 (88%) · 🔒+⭐⭐⭐ picks: 640/713 (90%) · 211 waiting for results
 Banker 276/307 (90%) · Strong 364/406 (90%) · Good 694/794 (87%) · Fair 690/832 (83%)
 
 **🛡️ Rules for low-odds betting (read every time)**
@@ -849,6 +859,12 @@ Banker 276/307 (90%) · Strong 364/406 (90%) · Good 694/794 (87%) · Fair 690/8
 | 16:00 | England - League Two | York v Salford | NO BET (model not profitable in this league) | - | ⭐ Under 4.5 goals · 84% · bet at 1.23+ | 2-1 | 46 / 25 / 29 | 94 / 78 / 55 / 32 / 16 / 7 / 3 | 6 / 22 / 45 / 68 / 84 / 93 / 97 |
 | 18:30 | England - Championship | Burnley v Sheffield United | Odds not out yet: back Burnley only at 2.60+ (re-check when odds appear) | - | ⭐⭐ Under 4.5 goals · 87% · bet at 1.19+ | 1-0 | 40 / 27 / 34 | 93 / 75 / 50 / 28 / 13 / 6 / 2 | 7 / 25 / 50 / 72 / 87 / 94 / 98 |
 | 21:00 | England - Premier League | Leeds v Everton | Odds not out yet: back Leeds only at 2.17+ (re-check when odds appear) | - | 🔒 Under 4.5 goals · 90% · bet at 1.14+ | 1-0 | 48 / 29 / 24 | 90 / 71 / 44 / 23 / 10 / 4 / 1 | 10 / 29 / 56 / 77 / 90 / 96 / 99 |
+
+### Saturday 02 January (1 matches)
+
+| Time | Competition | Match | Advice | Stake | 🎯 Best pick | Predicted | H / D / A % | Over 0.5 / 1.5 / 2.5 / 3.5 / 4.5 / 5.5 / 6.5 % | Under 0.5 / 1.5 / 2.5 / 3.5 / 4.5 / 5.5 / 6.5 % |
+|---|---|---|---|---|---|---|---|---|---|
+| 12:30 | Italy - Serie A | Cagliari v Genoa | NO BET (model not profitable in this league) | - | ⭐ Under 3.5 goals · 83% · bet at 1.24+ | 1-0 | 38 / 29 / 33 | 89 / 63 / 36 / 17 / 7 / 2 / 1 | 11 / 37 / 64 / 83 / 93 / 98 / 99 |
 
 ## ☑️ Before you place any bet
 1. Your bookmaker's odds must be **at least** the price shown (for 🏆 games: at least the 'back only at' price). Lower odds = skip the bet.
