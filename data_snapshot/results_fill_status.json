@@ -1,15 +1,6 @@
 {
- "time": "2026-12-26 11:33 UTC",
+ "time": "2026-12-26 15:26 UTC",
  "leagues": {
-  "SC2": {
-   "season": 2026,
-   "finished": 0,
-   "latest": null,
-   "errors": {
-    "plan": "Free plans do not have access to this season, try from 2022 to 2024."
-   },
-   "teams": []
-  },
   "SC1": {
    "season": 2026,
    "finished": 0,
@@ -19,7 +10,7 @@
    },
    "teams": []
   },
-  "EC": {
+  "SC2": {
    "season": 2026,
    "finished": 0,
    "latest": null,
@@ -28,7 +19,7 @@
    },
    "teams": []
   },
-  "SC0": {
+  "EC": {
    "season": 2026,
    "finished": 0,
    "latest": null,
@@ -73,7 +64,7 @@
    },
    "teams": []
   },
-  "SC3": {
+  "SC0": {
    "season": 2026,
    "finished": 0,
    "latest": null,
@@ -82,7 +73,7 @@
    },
    "teams": []
   },
-  "D2": {
+  "SC3": {
    "season": 2026,
    "finished": 0,
    "latest": null,
@@ -100,15 +91,6 @@
    },
    "teams": []
   },
-  "I1": {
-   "season": 2026,
-   "finished": 0,
-   "latest": null,
-   "errors": {
-    "plan": "Free plans do not have access to this season, try from 2022 to 2024."
-   },
-   "teams": []
-  },
   "I2": {
    "season": 2026,
    "finished": 0,
@@ -118,7 +100,7 @@
    },
    "teams": []
   },
-  "SP1": {
+  "I1": {
    "season": 2026,
    "finished": 0,
    "latest": null,
@@ -128,6 +110,24 @@
    "teams": []
   },
   "SP2": {
+   "season": 2026,
+   "finished": 0,
+   "latest": null,
+   "errors": {
+    "plan": "Free plans do not have access to this season, try from 2022 to 2024."
+   },
+   "teams": []
+  },
+  "D2": {
+   "season": 2026,
+   "finished": 0,
+   "latest": null,
+   "errors": {
+    "plan": "Free plans do not have access to this season, try from 2022 to 2024."
+   },
+   "teams": []
+  },
+  "SP1": {
    "season": 2026,
    "finished": 0,
    "latest": null,
@@ -163,7 +163,7 @@
    },
    "teams": []
   },
-  "CHN": {
+  "F2": {
    "season": 2026,
    "finished": 0,
    "latest": null,
@@ -172,7 +172,7 @@
    },
    "teams": []
   },
-  "F2": {
+  "CHN": {
    "season": 2026,
    "finished": 0,
    "latest": null,
