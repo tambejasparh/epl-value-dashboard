@@ -1,7 +1,4 @@
 Div,HomeTeam,AwayTeam,Kickoff
-E0,Coventry,Chelsea,2026-12-27 14:00:00+00:00
-E0,Man Utd,Nott'm Forest,2026-12-27 16:30:00+00:00
-E0,Crystal Palace,Arsenal,2026-12-27 19:00:00+00:00
 E0,Hull,Leeds,2026-12-29 19:30:00+00:00
 E0,Spurs,Brighton,2026-12-29 19:30:00+00:00
 E0,Everton,Man City,2026-12-29 20:15:00+00:00
@@ -2214,7 +2211,6 @@ N1,PEC Zwolle,FC Twente,2027-05-23 12:30:00+00:00
 N1,Feyenoord,FC Groningen,2027-05-23 12:30:00+00:00
 N1,ADO Den Haag,AZ,2027-05-23 12:30:00+00:00
 P1,Estoril Praia,Marítimo,2027-01-04 20:15:00+00:00
-P1,Santa Clara,Estrela Amadora,2026-12-27 15:30:00+00:00
 P1,Marítimo,SC Braga,2026-12-28 18:00:00+00:00
 P1,Gil Vicente FC,FC Arouca,2026-12-28 18:45:00+00:00
 P1,FC Porto,CD Nacional,2026-12-28 20:45:00+00:00
@@ -2550,7 +2546,6 @@ T1,Trabzonspor,Erzurumspor,2027-05-22 21:00:00+00:00
 SC0,Dundee United,Heart of Midlothian,2027-01-12 19:45:00+00:00
 SC0,Celtic,Hibernian,2027-01-13 19:45:00+00:00
 SC0,St. Johnstone,Rangers,2027-01-13 20:00:00+00:00
-SC0,Heart of Midlothian,Hibernian,2026-12-27 12:00:00+00:00
 SC0,Aberdeen,Motherwell,2026-12-30 19:45:00+00:00
 SC0,Dundee United,Celtic,2026-12-30 19:45:00+00:00
 SC0,Hibernian,St. Mirren,2026-12-30 19:45:00+00:00

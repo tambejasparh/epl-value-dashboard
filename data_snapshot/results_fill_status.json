@@ -1,7 +1,7 @@
 {
- "time": "2026-12-27 21:21 UTC",
+ "time": "2026-12-28 14:02 UTC",
  "leagues": {
-  "SC1": {
+  "SC2": {
    "season": 2026,
    "finished": 0,
    "latest": null,
@@ -10,7 +10,7 @@
    },
    "teams": []
   },
-  "SC2": {
+  "SC1": {
    "season": 2026,
    "finished": 0,
    "latest": null,
@@ -37,7 +37,7 @@
    },
    "teams": []
   },
-  "SC0": {
+  "E2": {
    "season": 2026,
    "finished": 0,
    "latest": null,
@@ -46,7 +46,7 @@
    },
    "teams": []
   },
-  "E2": {
+  "SC0": {
    "season": 2026,
    "finished": 0,
    "latest": null,
@@ -91,15 +91,6 @@
    },
    "teams": []
   },
-  "D2": {
-   "season": 2026,
-   "finished": 0,
-   "latest": null,
-   "errors": {
-    "plan": "Free plans do not have access to this season, try from 2022 to 2024."
-   },
-   "teams": []
-  },
   "I2": {
    "season": 2026,
    "finished": 0,
@@ -109,7 +100,7 @@
    },
    "teams": []
   },
-  "I1": {
+  "D2": {
    "season": 2026,
    "finished": 0,
    "latest": null,
@@ -127,7 +118,7 @@
    },
    "teams": []
   },
-  "F1": {
+  "SP1": {
    "season": 2026,
    "finished": 0,
    "latest": null,
@@ -136,7 +127,16 @@
    },
    "teams": []
   },
-  "SP1": {
+  "I1": {
+   "season": 2026,
+   "finished": 0,
+   "latest": null,
+   "errors": {
+    "plan": "Free plans do not have access to this season, try from 2022 to 2024."
+   },
+   "teams": []
+  },
+  "F1": {
    "season": 2026,
    "finished": 0,
    "latest": null,
@@ -163,6 +163,15 @@
    },
    "teams": []
   },
+  "CHN": {
+   "season": 2026,
+   "finished": 0,
+   "latest": null,
+   "errors": {
+    "plan": "Free plans do not have access to this season, try from 2022 to 2024."
+   },
+   "teams": []
+  },
   "F2": {
    "season": 2026,
    "finished": 0,
@@ -172,7 +181,7 @@
    },
    "teams": []
   },
-  "CHN": {
+  "B1": {
    "season": 2026,
    "finished": 0,
    "latest": null,
@@ -190,7 +199,7 @@
    },
    "teams": []
   },
-  "B1": {
+  "G1": {
    "season": 2026,
    "finished": 0,
    "latest": null,
@@ -209,15 +218,6 @@
    "teams": []
   },
   "T1": {
-   "season": 2026,
-   "finished": 0,
-   "latest": null,
-   "errors": {
-    "plan": "Free plans do not have access to this season, try from 2022 to 2024."
-   },
-   "teams": []
-  },
-  "G1": {
    "season": 2026,
    "finished": 0,
    "latest": null,
