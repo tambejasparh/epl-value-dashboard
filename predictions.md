@@ -1,26 +1,15 @@
 # Football predictions — day by day
-_Updated Mon 28 Dec 2026 15:02 (Africa/Douala time). Bankroll for stakes: 100.00_
+_Updated Mon 28 Dec 2026 20:37 (Africa/Douala time). Bankroll for stakes: 100.00_
 
 ## 🟢 Safe goals picks — Under 4.5 / 5.5 / 6.5 85%+, Over 0.5 / 1.5 98%+, BTTS 96%+
 
 _Safest first. 💚 = 1xBet pays at least the fair minimum._
 
-### Monday 28 December (12 matches)
+### Monday 28 December (1 matches)
 
-1. 16:00 · **Altrincham v Barrow** (England - National League) — Over/Under → Under 5.5 · 93%
-2. 16:00 · **Sutton v Southend** (England - National League) — Over/Under → Under 5.5 · 93%
-3. 16:00 · **Worthing v Aldershot** (England - National League) — Over/Under → Under 6.5 · 93%
-4. 16:00 · **Woking v Yeovil** (England - National League) — Over/Under → Under 5.5 · 92%
-5. 16:00 · **Carlisle v Hartlepool** (England - National League) — Over/Under → Under 5.5 · 91%
-6. 16:00 · **Hornchurch v Boreham Wood** (England - National League) — Over/Under → Under 5.5 · 90%
-7. 19:45 · **Gil Vicente v Arouca** (Portugal - Primeira Liga) — Over/Under → Under 4.5 · 90%
-8. 16:00 · **Halifax v Scunthorpe** (England - National League) — Over/Under → Under 5.5 · 89%
-9. 21:45 · **Porto v Nacional** (Portugal - Primeira Liga) — Over/Under → Under 5.5 · 88%
-10. 19:00 · **Maritimo v Sp Braga** (Portugal - Primeira Liga) — Over/Under → Under 4.5 · 87%
-11. 16:00 · **Fylde v Gateshead** (England - National League) — Over/Under → Under 5.5 · 87%
-12. 16:00 · **Tamworth v Kidderminster** (England - National League) — Over/Under → Under 4.5 · 86%
+1. 21:45 · **Porto v Nacional** (Portugal - Primeira Liga) — Over/Under → Under 5.5 · 88%
 
-🎟️ One ticket with the top matches — top 2: 87% · top 3: 81% · top 5: 67% · top 8: 49% · top 10: 37%
+🎟️ One ticket with the top matches — 
 
 ### Tuesday 29 December (44 matches)
 
@@ -198,18 +187,10 @@ _Only 85%+ picks, backed by bookmaker odds (or 88%+ without), with no key player
 
 ### Monday 28 December
 
-1. 19:45 · **Gil Vicente v Arouca** (Portugal - Primeira Liga)  
-   ✅ **BET: Over/Under (total goals) → Under 4.5** — only if odds are **1.14+** (90% chance)
-2. 16:00 · **Fylde v Gateshead** (England - National League)  
-   ✅ **BET: Fylde total goals → Over 0.5** — only if odds are **1.15+** (89% chance)
-3. 16:00 · **Worthing v Aldershot** (England - National League)  
-   ✅ **BET: Worthing total goals → Over 0.5** — only if odds are **1.15+** (89% chance)
-4. 16:00 · **Carlisle v Hartlepool** (England - National League)  
-   ✅ **BET: Carlisle total goals → Over 0.5** — only if odds are **1.17+** (88% chance)
-5. 16:00 · **Hornchurch v Boreham Wood** (England - National League)  
-   ✅ **BET: Boreham Wood total goals → Over 0.5** — only if odds are **1.18+** (87% chance)
+1. 21:45 · **Porto v Nacional** (Portugal - Primeira Liga)  
+   ✅ **BET: Double Chance → 12 (no draw)** — only if odds are **1.19+** (87% chance)
 
-🎟️ All 5 on one ticket: all 5 win about **55%** of the time (lose about 45%). Take it only if the ticket's total odds are at least **2.10**. A 2-pick ticket (#1 + #2) wins about 81%. In testing on 472 past match days, the top-5 ticket won on 67% of days - it still lost about 1 day in 3.
+🎟️ All 1 on one ticket: all 1 win about **87%** of the time (lose about 13%). Take it only if the ticket's total odds are at least **1.19**. In testing on 472 past match days, the top-1 ticket won on 89% of days - it still lost about 1 day in 9.
 
 ### Tuesday 29 December
 
@@ -286,20 +267,9 @@ _Only 85%+ picks, backed by bookmaker odds (or 88%+ without), with no key player
 
 _✅ = passes all checks (same as 'Your bets'); ⚠️ = riskier._
 
-### Monday 28 December (12 matches)
+### Monday 28 December (1 matches)
 
-- ✅ 19:45 · **Gil Vicente v Arouca** (Portugal - Primeira Liga) — BET: Over/Under (total goals) → Under 4.5 · 90%
-- ✅ 16:00 · **Fylde v Gateshead** (England - National League) — BET: Fylde total goals → Over 0.5 · 89%
-- ✅ 16:00 · **Worthing v Aldershot** (England - National League) — BET: Worthing total goals → Over 0.5 · 89%
-- ✅ 16:00 · **Carlisle v Hartlepool** (England - National League) — BET: Carlisle total goals → Over 0.5 · 88%
-- ✅ 16:00 · **Hornchurch v Boreham Wood** (England - National League) — BET: Boreham Wood total goals → Over 0.5 · 87%
 - ✅ 21:45 · **Porto v Nacional** (Portugal - Primeira Liga) — BET: Double Chance → 12 (no draw) · 87%
-- ✅ 19:00 · **Maritimo v Sp Braga** (Portugal - Primeira Liga) — BET: Over/Under (total goals) → Under 4.5 · 87%
-- ✅ 16:00 · **Halifax v Scunthorpe** (England - National League) — BET: Halifax total goals → Over 0.5 · 86%
-- ✅ 16:00 · **Tamworth v Kidderminster** (England - National League) — BET: Over/Under (total goals) → Under 4.5 · 86%
-- ⚠️ 16:00 · **Altrincham v Barrow** (England - National League) — BET: Over/Under (total goals) → Under 4.5 · 85%
-- ⚠️ 16:00 · **Sutton v Southend** (England - National League) — BET: Over/Under (total goals) → Under 4.5 · 84%
-- ⚠️ 16:00 · **Woking v Yeovil** (England - National League) — BET: Over/Under (total goals) → Under 4.5 · 82%
 
 ### Tuesday 29 December (44 matches)
 
@@ -463,6 +433,22 @@ _✅ = passes all checks (same as 'Your bets'); ⚠️ = riskier._
 
 ## 🧾 Results of the last days (bets given before kick-off)
 
+### Monday 28 December
+
+⏳ No finished results for this day yet.
+
+- ✅ 19:45 · **Gil Vicente v Arouca** — Over/Under (total goals) → Under 4.5 (90%) → ⏳ playing / waiting for result
+- ✅ 16:00 · **Fylde v Gateshead** — Fylde total goals → Over 0.5 (89%) → ⏳ playing / waiting for result
+- ✅ 16:00 · **Worthing v Aldershot** — Worthing total goals → Over 0.5 (89%) → ⏳ playing / waiting for result
+- ✅ 16:00 · **Carlisle v Hartlepool** — Carlisle total goals → Over 0.5 (88%) → ⏳ playing / waiting for result
+- ✅ 16:00 · **Hornchurch v Boreham Wood** — Boreham Wood total goals → Over 0.5 (87%) → ⏳ playing / waiting for result
+- ✅ 19:00 · **Maritimo v Sp Braga** — Over/Under (total goals) → Under 4.5 (87%) → ⏳ playing / waiting for result
+- ✅ 16:00 · **Tamworth v Kidderminster** — Over/Under (total goals) → Under 4.5 (86%) → ⏳ playing / waiting for result
+- ✅ 16:00 · **Halifax v Scunthorpe** — Halifax total goals → Over 0.5 (86%) → ⏳ playing / waiting for result
+- ⚠️ 16:00 · **Altrincham v Barrow** — Over/Under (total goals) → Under 4.5 (85%) → ⏳ playing / waiting for result
+- ⚠️ 16:00 · **Sutton v Southend** — Over/Under (total goals) → Under 4.5 (84%) → ⏳ playing / waiting for result
+- ⚠️ 16:00 · **Woking v Yeovil** — Over/Under (total goals) → Under 4.5 (82%) → ⏳ playing / waiting for result
+
 ### Sunday 27 December
 
 Results: **5 of 5 bets won** (100%) · ✅ checked bets: **4 of 4 won** · 13 still waiting
@@ -585,16 +571,6 @@ No bets this week - the prices are fair. That is normal.
 
 ## 🎯 Strongest best picks (🔒 Banker + ⭐⭐⭐ Strong, same safety checks as 'Your bets'; won ~91% in testing)
 
-**Monday 28 December**
-- 19:45 · **Gil Vicente v Arouca** (Portugal - Primeira Liga) — 🔒 Under 4.5 goals · 90% · bet at 1.14+  
-  📝 Open the 'Total goals' (Over/Under) market and choose 'Under 4.5'. You WIN if the match has 0, 1, 2, 3 or 4 goals in total (both teams added together). You LOSE if it has 5 or more goals. Only place it if your bookmaker's odds for this choice are 1.14 or higher.
-- 16:00 · **Fylde v Gateshead** (England - National League) — ⭐⭐⭐ Fylde to score · 89% · bet at 1.15+  
-  📝 Open the 'Fylde total goals' (team goals) market and choose 'Over 0.5' (some bookmakers call it 'Fylde to score: Yes'). You WIN if Fylde scores at least 1 goal - the final result does not matter. You LOSE only if Fylde scores 0. Only place it if your bookmaker's odds for this choice are 1.15 or higher.
-- 16:00 · **Worthing v Aldershot** (England - National League) — ⭐⭐⭐ Worthing to score · 89% · bet at 1.15+  
-  📝 Open the 'Worthing total goals' (team goals) market and choose 'Over 0.5' (some bookmakers call it 'Worthing to score: Yes'). You WIN if Worthing scores at least 1 goal - the final result does not matter. You LOSE only if Worthing scores 0. Only place it if your bookmaker's odds for this choice are 1.15 or higher.
-- 16:00 · **Carlisle v Hartlepool** (England - National League) — ⭐⭐⭐ Carlisle to score · 88% · bet at 1.17+  
-  📝 Open the 'Carlisle total goals' (team goals) market and choose 'Over 0.5' (some bookmakers call it 'Carlisle to score: Yes'). You WIN if Carlisle scores at least 1 goal - the final result does not matter. You LOSE only if Carlisle scores 0. Only place it if your bookmaker's odds for this choice are 1.17 or higher.
-
 **Tuesday 29 December**
 - 19:00 · **Wrexham v Blackburn** (England - Championship) — 🔒 Under 4.5 goals · 91% · bet at 1.13+  
   📝 Open the 'Total goals' (Over/Under) market and choose 'Under 4.5'. You WIN if the match has 0, 1, 2, 3 or 4 goals in total (both teams added together). You LOSE if it has 5 or more goals. Only place it if your bookmaker's odds for this choice are 1.13 or higher.
@@ -671,21 +647,10 @@ No bets this week - the prices are fair. That is normal.
 
 ## 📅 Every match, day by day
 
-### Monday 28 December (12 matches)
+### Monday 28 December (1 matches)
 
 | Time | Competition | Match | Advice | Stake | 🎯 Best pick | Predicted | H / D / A % | Over 0.5 / 1.5 / 2.5 / 3.5 / 4.5 / 5.5 / 6.5 % | Under 0.5 / 1.5 / 2.5 / 3.5 / 4.5 / 5.5 / 6.5 % |
 |---|---|---|---|---|---|---|---|---|---|
-| 16:00 | England - National League | Woking v Yeovil | NO BET (model not profitable in this league) | - | ⭐ Under 4.5 goals · 82% · bet at 1.26+ | 1-0 | 49 / 24 / 27 | 94 / 76 / 52 / 30 / 15 / 6 / 2 | 6 / 24 / 48 / 70 / 85 / 94 / 98 |
-| 16:00 | England - National League | Tamworth v Kidderminster | NO BET (model not profitable in this league) | - | ⭐⭐ Under 4.5 goals · 86% · bet at 1.20+ | 1-0 | 42 / 26 / 32 | 93 / 73 / 48 / 26 / 12 / 5 / 2 | 7 / 27 / 52 / 74 / 88 / 95 / 98 |
-| 16:00 | England - National League | Worthing v Aldershot | NO BET (model not profitable in this league) | - | ⭐⭐⭐ Worthing to score · 89% · bet at 1.15+ | 2-1 | 57 / 20 / 23 | 98 / 88 / 72 / 51 / 31 / 17 / 8 | 2 / 12 / 28 / 49 / 69 / 83 / 92 |
-| 16:00 | England - National League | Altrincham v Barrow | NO BET (model not profitable in this league) | - | ⭐ Under 4.5 goals · 85% · bet at 1.22+ | 0-1 | 34 / 26 / 41 | 93 / 75 / 50 / 28 / 13 / 5 / 2 | 7 / 25 / 50 / 72 / 87 / 95 / 98 |
-| 16:00 | England - National League | Carlisle v Hartlepool | NO BET (model not profitable in this league) | - | ⭐⭐⭐ Carlisle to score · 88% · bet at 1.17+ | 2-0 | 62 / 21 / 17 | 95 / 80 / 57 / 35 / 18 / 8 / 3 | 5 / 20 / 43 / 65 / 82 / 92 / 97 |
-| 16:00 | England - National League | Sutton v Southend | NO BET (model not profitable in this league) | - | ⭐ Under 4.5 goals · 84% · bet at 1.23+ | 0-1 | 24 / 24 / 52 | 94 / 77 / 53 / 31 / 15 / 6 / 2 | 6 / 23 / 47 / 69 / 85 / 94 / 98 |
-| 16:00 | England - National League | Halifax v Scunthorpe | NO BET (model not profitable in this league) | - | ⭐⭐ Halifax to score · 86% · bet at 1.20+ | 2-1 | 51 / 23 / 26 | 96 / 81 / 60 / 37 / 20 / 9 / 4 | 4 / 19 / 40 / 63 / 80 / 91 / 96 |
-| 16:00 | England - National League | Hornchurch v Boreham Wood | NO BET (model not profitable in this league) | - | ⭐⭐ Boreham Wood to score · 87% · bet at 1.18+ | 1-2 | 18 / 20 / 62 | 96 / 83 / 62 / 39 / 22 / 10 / 4 | 4 / 17 / 38 / 61 / 78 / 90 / 96 |
-| 16:00 | England - National League | Fylde v Gateshead | NO BET (model not profitable in this league) | - | ⭐⭐⭐ Fylde to score · 89% · bet at 1.15+ | 2-1 | 55 / 21 / 23 | 96 / 84 / 64 / 42 / 24 / 12 / 5 | 4 / 16 / 36 / 58 / 76 / 88 / 95 |
-| 19:00 | Portugal - Primeira Liga | Maritimo v Sp Braga | NO BET (model not profitable in this league) | - | ⭐⭐ Under 4.5 goals · 87% · bet at 1.19+ | 0-1 | 22 / 23 / 56 | 94 / 75 / 52 / 29 / 14 / 6 / 2 | 6 / 25 / 48 / 71 / 86 / 94 / 98 |
-| 19:45 | Portugal - Primeira Liga | Gil Vicente v Arouca | NO BET (model not profitable in this league) | - | 🔒 Under 4.5 goals · 90% · bet at 1.14+ | 1-0 | 46 / 27 / 28 | 91 / 68 / 42 / 21 / 9 / 3 / 1 | 9 / 32 / 58 / 79 / 91 / 97 / 99 |
 | 21:45 | Portugal - Primeira Liga | Porto v Nacional | NO BET (model not profitable in this league) | - | ⭐⭐ Porto or Nacional (no draw) · 87% · bet at 1.19+ | 2-0 | 73 / 17 / 10 | 95 / 78 / 55 / 32 / 16 / 7 / 3 | 5 / 22 / 45 / 68 / 84 / 93 / 97 |
 
 ### Tuesday 29 December (44 matches)
