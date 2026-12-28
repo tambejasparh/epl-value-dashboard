@@ -1,15 +1,9 @@
 # Football predictions — day by day
-_Updated Mon 28 Dec 2026 20:37 (Africa/Douala time). Bankroll for stakes: 100.00_
+_Updated Tue 29 Dec 2026 00:12 (Africa/Douala time). Bankroll for stakes: 100.00_
 
 ## 🟢 Safe goals picks — Under 4.5 / 5.5 / 6.5 85%+, Over 0.5 / 1.5 98%+, BTTS 96%+
 
 _Safest first. 💚 = 1xBet pays at least the fair minimum._
-
-### Monday 28 December (1 matches)
-
-1. 21:45 · **Porto v Nacional** (Portugal - Primeira Liga) — Over/Under → Under 5.5 · 88%
-
-🎟️ One ticket with the top matches — 
 
 ### Tuesday 29 December (44 matches)
 
@@ -181,16 +175,19 @@ _Safest first. 💚 = 1xBet pays at least the fair minimum._
 
 🎟️ One ticket with the top matches — top 2: 86% · top 3: 80% · top 5: 68% · top 8: 52% · top 10: 42%
 
+### Monday 04 January (5 matches)
+
+1. 21:15 · **Estoril v Maritimo** (Portugal - Primeira Liga) — Over/Under → Under 5.5 · 93%
+2. 21:00 · **Betis v Alaves** (Spain - La Liga) — Over/Under → Under 5.5 · 93%
+3. 20:45 · **Annecy v St Etienne** (France - Ligue 2) — Over/Under → Under 4.5 · 87%
+4. 20:45 · **Metz v Nancy** (France - Ligue 2) — Over/Under → Under 4.5 · 86%
+5. 20:45 · **Reims v Laval** (France - Ligue 2) — Over/Under → Under 4.5 · 85%
+
+🎟️ One ticket with the top matches — top 2: 87% · top 3: 76% · top 5: 55%
+
 ## ✅ Your bets for each day (already checked - just place them)
 
 _Only 85%+ picks, backed by bookmaker odds (or 88%+ without), with no key player missing for the team you back. Skip a bet if your odds are lower than the number shown._
-
-### Monday 28 December
-
-1. 21:45 · **Porto v Nacional** (Portugal - Primeira Liga)  
-   ✅ **BET: Double Chance → 12 (no draw)** — only if odds are **1.19+** (87% chance)
-
-🎟️ All 1 on one ticket: all 1 win about **87%** of the time (lose about 13%). Take it only if the ticket's total odds are at least **1.19**. In testing on 472 past match days, the top-1 ticket won on 89% of days - it still lost about 1 day in 9.
 
 ### Tuesday 29 December
 
@@ -266,10 +263,6 @@ _Only 85%+ picks, backed by bookmaker odds (or 88%+ without), with no key player
 ## 📋 Every match: what to bet (whatever the odds)
 
 _✅ = passes all checks (same as 'Your bets'); ⚠️ = riskier._
-
-### Monday 28 December (1 matches)
-
-- ✅ 21:45 · **Porto v Nacional** (Portugal - Primeira Liga) — BET: Double Chance → 12 (no draw) · 87%
 
 ### Tuesday 29 December (44 matches)
 
@@ -431,6 +424,14 @@ _✅ = passes all checks (same as 'Your bets'); ⚠️ = riskier._
 - ⚠️ 13:00 · **Rangers v Celtic** (Scotland - Premiership) — BET: Over/Under (total goals) → Over 1.5 · 83%
 - ⚠️ 18:00 · **Parma v Napoli** (Italy - Serie A) — BET: Double Chance → X2 (Napoli or draw) · 82%
 
+### Monday 04 January (5 matches)
+
+- ⚠️ 20:45 · **Annecy v St Etienne** (France - Ligue 2) — BET: Over/Under (total goals) → Under 4.5 · 87%
+- ⚠️ 20:45 · **Metz v Nancy** (France - Ligue 2) — BET: Over/Under (total goals) → Under 4.5 · 86%
+- ⚠️ 20:45 · **Reims v Laval** (France - Ligue 2) — BET: Over/Under (total goals) → Under 4.5 · 85%
+- ⚠️ 21:15 · **Estoril v Maritimo** (Portugal - Primeira Liga) — BET: Over/Under (total goals) → Under 4.5 · 85%
+- ⚠️ 21:00 · **Betis v Alaves** (Spain - La Liga) — BET: Over/Under (total goals) → Under 4.5 · 83%
+
 ## 🧾 Results of the last days (bets given before kick-off)
 
 ### Monday 28 December
@@ -442,6 +443,7 @@ _✅ = passes all checks (same as 'Your bets'); ⚠️ = riskier._
 - ✅ 16:00 · **Worthing v Aldershot** — Worthing total goals → Over 0.5 (89%) → ⏳ playing / waiting for result
 - ✅ 16:00 · **Carlisle v Hartlepool** — Carlisle total goals → Over 0.5 (88%) → ⏳ playing / waiting for result
 - ✅ 16:00 · **Hornchurch v Boreham Wood** — Boreham Wood total goals → Over 0.5 (87%) → ⏳ playing / waiting for result
+- ✅ 21:45 · **Porto v Nacional** — Double Chance → 12 (no draw) (87%) → ⏳ playing / waiting for result
 - ✅ 19:00 · **Maritimo v Sp Braga** — Over/Under (total goals) → Under 4.5 (87%) → ⏳ playing / waiting for result
 - ✅ 16:00 · **Tamworth v Kidderminster** — Over/Under (total goals) → Under 4.5 (86%) → ⏳ playing / waiting for result
 - ✅ 16:00 · **Halifax v Scunthorpe** — Halifax total goals → Over 0.5 (86%) → ⏳ playing / waiting for result
@@ -554,7 +556,7 @@ Results: **51 of 59 bets won** (86%) · ✅ checked bets: **33 of 36 won** · 16
 
 ## 📈 Live track record of best picks
 
-**2080 of 2403 best picks won (87%)** · ✅ 'Your bets' (passed all checks): 711/804 (88%) · 🔒+⭐⭐⭐ picks: 655/729 (90%) · 213 waiting for results
+**2080 of 2403 best picks won (87%)** · ✅ 'Your bets' (passed all checks): 711/804 (88%) · 🔒+⭐⭐⭐ picks: 655/729 (90%) · 218 waiting for results
 Banker 283/314 (90%) · Strong 372/415 (90%) · Good 716/818 (88%) · Fair 709/856 (83%)
 
 **🛡️ Rules for low-odds betting (read every time)**
@@ -646,12 +648,6 @@ No bets this week - the prices are fair. That is normal.
   📝 Open the 'Real Madrid total goals' (team goals) market and choose 'Over 0.5' (some bookmakers call it 'Real Madrid to score: Yes'). You WIN if Real Madrid scores at least 1 goal - the final result does not matter. You LOSE only if Real Madrid scores 0. Only place it if your bookmaker's odds for this choice are 1.16 or higher.
 
 ## 📅 Every match, day by day
-
-### Monday 28 December (1 matches)
-
-| Time | Competition | Match | Advice | Stake | 🎯 Best pick | Predicted | H / D / A % | Over 0.5 / 1.5 / 2.5 / 3.5 / 4.5 / 5.5 / 6.5 % | Under 0.5 / 1.5 / 2.5 / 3.5 / 4.5 / 5.5 / 6.5 % |
-|---|---|---|---|---|---|---|---|---|---|
-| 21:45 | Portugal - Primeira Liga | Porto v Nacional | NO BET (model not profitable in this league) | - | ⭐⭐ Porto or Nacional (no draw) · 87% · bet at 1.19+ | 2-0 | 73 / 17 / 10 | 95 / 78 / 55 / 32 / 16 / 7 / 3 | 5 / 22 / 45 / 68 / 84 / 93 / 97 |
 
 ### Tuesday 29 December (44 matches)
 
@@ -822,6 +818,16 @@ No bets this week - the prices are fair. That is normal.
 | 20:45 | Italy - Serie A | Bologna v Juventus | NO BET (model not profitable in this league) | - | 🔒 Under 4.5 goals · 91% · bet at 1.14+ | 0-1 | 30 / 27 / 44 | 91 / 68 / 43 / 22 / 9 / 3 / 1 | 9 / 32 / 57 / 78 / 91 / 97 / 99 |
 | 21:00 | Spain - La Liga | Celta v La Coruna | NO BET (model not profitable in this league) | - | ⭐⭐⭐ Under 4.5 goals · 89% · bet at 1.16+ | 1-0 | 51 / 26 / 22 | 91 / 72 / 46 / 25 / 11 / 4 / 1 | 9 / 28 / 54 / 75 / 89 / 96 / 99 |
 | 21:30 | Portugal - Primeira Liga | Guimaraes v Rio Ave | NO BET (model not profitable in this league) | - | ⭐⭐ Under 4.5 goals · 87% · bet at 1.19+ | 1-0 | 56 / 23 / 21 | 93 / 74 / 50 / 28 / 13 / 5 / 2 | 7 / 26 / 50 / 72 / 87 / 95 / 98 |
+
+### Monday 04 January (5 matches)
+
+| Time | Competition | Match | Advice | Stake | 🎯 Best pick | Predicted | H / D / A % | Over 0.5 / 1.5 / 2.5 / 3.5 / 4.5 / 5.5 / 6.5 % | Under 0.5 / 1.5 / 2.5 / 3.5 / 4.5 / 5.5 / 6.5 % |
+|---|---|---|---|---|---|---|---|---|---|
+| 20:45 | France - Ligue 2 | Annecy v St Etienne | NO BET (model not profitable in this league) | - | ⭐⭐ Under 4.5 goals · 87% · bet at 1.18+ | 0-1 | 28 / 25 / 47 | 93 / 74 / 49 / 27 / 13 / 5 / 2 | 7 / 26 / 51 / 73 / 87 / 95 / 98 |
+| 20:45 | France - Ligue 2 | Metz v Nancy | NO BET (model not profitable in this league) | - | ⭐⭐ Under 4.5 goals · 86% · bet at 1.19+ | 1-0 | 46 / 25 / 29 | 94 / 75 / 51 / 29 / 14 / 6 / 2 | 6 / 25 / 49 / 71 / 86 / 94 / 98 |
+| 20:45 | France - Ligue 2 | Reims v Laval | NO BET (model not profitable in this league) | - | ⭐⭐ Under 4.5 goals · 85% · bet at 1.21+ | 1-0 | 57 / 22 / 20 | 94 / 76 / 53 / 30 / 15 / 6 / 2 | 6 / 24 / 47 / 70 / 85 / 94 / 98 |
+| 21:00 | Spain - La Liga | Betis v Alaves | NO BET (model not profitable in this league) | - | ⭐ Under 4.5 goals · 83% · bet at 1.23+ | 2-1 | 49 / 25 / 26 | 94 / 79 / 55 / 33 / 17 / 7 / 3 | 6 / 21 / 45 / 67 / 83 / 93 / 97 |
+| 21:15 | Portugal - Primeira Liga | Estoril v Maritimo | NO BET (model not profitable in this league) | - | ⭐ Under 4.5 goals · 85% · bet at 1.22+ | 1-0 | 48 / 24 / 28 | 94 / 77 / 53 / 31 / 15 / 7 / 2 | 6 / 23 / 47 / 69 / 85 / 93 / 98 |
 
 ## ☑️ Before you place any bet
 1. Your bookmaker's odds must be **at least** the price shown (for 🏆 games: at least the 'back only at' price). Lower odds = skip the bet.
