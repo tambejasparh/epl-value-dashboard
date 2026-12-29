@@ -1,15 +1,9 @@
 # Football predictions — day by day
-_Updated Tue 29 Dec 2026 21:39 (Africa/Douala time). Bankroll for stakes: 100.00_
+_Updated Tue 29 Dec 2026 23:39 (Africa/Douala time). Bankroll for stakes: 100.00_
 
 ## 🟢 Safe goals picks — Under 4.5 / 5.5 / 6.5 85%+, Over 0.5 / 1.5 98%+, BTTS 96%+
 
 _Safest first. 💚 = 1xBet pays at least the fair minimum._
-
-### Tuesday 29 December (1 matches)
-
-1. 21:45 · **Benfica v Sp Lisbon** (Portugal - Primeira Liga) — Over/Under → Under 5.5 · 90%
-
-🎟️ One ticket with the top matches — 
 
 ### Wednesday 30 December (14 matches)
 
@@ -230,10 +224,6 @@ _Only 85%+ picks, backed by bookmaker odds (or 88%+ without), with no key player
 
 _✅ = passes all checks (same as 'Your bets'); ⚠️ = riskier._
 
-### Tuesday 29 December (1 matches)
-
-- ⚠️ 21:45 · **Benfica v Sp Lisbon** (Portugal - Primeira Liga) — BET: Benfica total goals → Over 0.5 · 84%
-
 ### Wednesday 30 December (14 matches)
 
 - ✅ 20:45 · **Dundee United v Celtic** (Scotland - Premiership) — BET: Celtic total goals → Over 0.5 · 89%
@@ -400,6 +390,7 @@ _✅ = passes all checks (same as 'Your bets'); ⚠️ = riskier._
 - ✅ 20:45 · **Stockport v Huddersfield** — Over/Under (total goals) → Under 4.5 (85%) → ⏳ playing / waiting for result
 - ✅ 20:45 · **Crewe v Tranmere** — Over/Under (total goals) → Under 4.5 (85%) → ⏳ playing / waiting for result
 - ⚠️ 21:15 · **Everton v Man City** — Man City total goals → Over 0.5 (84%) → ⏳ playing / waiting for result
+- ⚠️ 21:45 · **Benfica v Sp Lisbon** — Benfica total goals → Over 0.5 (84%) → ⏳ playing / waiting for result
 - ⚠️ 20:45 · **Norwich v Charlton** — Over/Under (total goals) → Under 4.5 (84%) → ⏳ playing / waiting for result
 - ⚠️ 20:45 · **Swansea v QPR** — Over/Under (total goals) → Under 4.5 (84%) → ⏳ playing / waiting for result
 - ⚠️ 20:45 · **Boston Utd v Harrogate** — Harrogate total goals → Over 0.5 (84%) → ⏳ playing / waiting for result
@@ -541,12 +532,6 @@ Banker 289/320 (90%) · Strong 378/423 (89%) · Good 728/833 (87%) · Fair 718/8
   📝 Open the 'Total goals' (Over/Under) market and choose 'Under 4.5'. You WIN if the match has 0, 1, 2, 3 or 4 goals in total (both teams added together). You LOSE if it has 5 or more goals. Only place it if your bookmaker's odds for this choice are 1.15 or higher.
 
 ## 📅 Every match, day by day
-
-### Tuesday 29 December (1 matches)
-
-| Time | Competition | Match | Advice | Stake | 🎯 Best pick | Predicted | H / D / A % | Over 0.5 / 1.5 / 2.5 / 3.5 / 4.5 / 5.5 / 6.5 % | Under 0.5 / 1.5 / 2.5 / 3.5 / 4.5 / 5.5 / 6.5 % |
-|---|---|---|---|---|---|---|---|---|---|
-| 21:45 | Portugal - Primeira Liga | Benfica v Sp Lisbon | NO BET (model not profitable in this league) | - | ⭐ Benfica to score · 84% · bet at 1.22+ | 2-1 | 45 / 23 / 33 | 96 / 83 / 63 / 41 / 23 / 11 / 5 | 4 / 17 / 37 / 59 / 77 / 89 / 95 |
 
 ### Wednesday 30 December (14 matches)
 
