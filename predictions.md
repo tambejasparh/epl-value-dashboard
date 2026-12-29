@@ -1,5 +1,5 @@
 # Football predictions — day by day
-_Updated Tue 29 Dec 2026 14:25 (Africa/Douala time). Bankroll for stakes: 100.00_
+_Updated Tue 29 Dec 2026 17:53 (Africa/Douala time). Bankroll for stakes: 100.00_
 
 ## 🟢 Safe goals picks — Under 4.5 / 5.5 / 6.5 85%+, Over 0.5 / 1.5 98%+, BTTS 96%+
 
@@ -480,77 +480,14 @@ Results: **15 of 18 bets won** (83%) · ✅ checked bets: **11 of 13 won**
 
 ### Saturday 26 December
 
-Results: **58 of 68 bets won** (85%) · ✅ checked bets: **39 of 44 won** · 1 still waiting
+Results: **6 of 6 bets won** (100%) · ✅ checked bets: **3 of 3 won**
 
-- ✅ 16:00 · **Luton v Bromley** — Luton total goals → Over 0.5 (92%) → ✅ WON 5-0
-- ✅ 16:00 · **Celtic v Motherwell** — Celtic total goals → Over 0.5 (92%) → ✅ WON 1-1
-- ✅ 16:00 · **Dunfermline v Raith Rvs** — Over/Under (total goals) → Under 4.5 (91%) → ✅ WON 1-0
-- ✅ 16:00 · **Notts County v Cambridge** — Over/Under (total goals) → Under 4.5 (91%) → ✅ WON 2-0
 - ✅ 18:45 · **Kilmarnock v Rangers** — Rangers total goals → Over 0.5 (91%) → ✅ WON 1-4
-- ✅ 16:00 · **Lincoln v West Brom** — Over/Under (total goals) → Under 4.5 (90%) → ✅ WON 0-0
-- ✅ 16:00 · **Partick v Queens Park** — Double Chance → 1X (Partick or draw) (90%) → ✅ WON 3-1
-- ✅ 16:00 · **Everton v Sunderland** — Over/Under (total goals) → Under 4.5 (90%) → ✅ WON 0-2
-- ✅ 16:00 · **Gateshead v Carlisle** — Carlisle total goals → Over 0.5 (90%) → ✅ WON 2-3
-- ✅ 16:00 · **Portsmouth v Watford** — Over/Under (total goals) → Under 4.5 (90%) → ❌ LOST 4-4
-- ✅ 16:00 · **Hamilton v Airdrie Utd** — Over/Under (total goals) → Under 4.5 (90%) → ✅ WON 1-1
-- ✅ 16:00 · **Stevenage v Reading** — Over/Under (total goals) → Under 4.5 (89%) → ✅ WON 0-3
-- ✅ 16:00 · **Bradford v Stockport** — Over/Under (total goals) → Under 4.5 (89%) → ✅ WON 0-2
-- ✅ 16:00 · **Southend v Hornchurch** — Southend total goals → Over 0.5 (89%) → ✅ WON 2-1
-- ✅ 16:00 · **Preston v Derby** — Over/Under (total goals) → Under 4.5 (89%) → ✅ WON 1-1
-- ✅ 16:00 · **Boreham Wood v Wealdstone** — Over/Under (total goals) → Over 1.5 (88%) → ✅ WON 2-2
-- ✅ 16:00 · **East Kilbride v Queen of Sth** — Over/Under (total goals) → Over 1.5 (88%) → ✅ WON 7-0
-- ✅ 16:00 · **Leicester v AFC Wimbledon** — Leicester total goals → Over 0.5 (88%) → ✅ WON 4-1
-- ✅ 16:00 · **Doncaster v Wigan** — Over/Under (total goals) → Under 4.5 (88%) → ✅ WON 2-0
-- ✅ 16:00 · **Chesterfield v Northampton** — Over/Under (total goals) → Under 4.5 (88%) → ✅ WON 3-0
-- ✅ 17:15 · **Avellino v Juve Stabia** — Over/Under (total goals) → Under 4.5 (88%) → ❌ LOST 6-0
-- ✅ 16:00 · **Huddersfield v Blackpool** — Huddersfield total goals → Over 0.5 (88%) → ✅ WON 1-1
-- ✅ 16:00 · **Blackburn v Birmingham** — Over/Under (total goals) → Under 4.5 (87%) → ✅ WON 0-2
-- ✅ 16:00 · **Crawley Town v Gillingham** — Over/Under (total goals) → Under 4.5 (87%) → ✅ WON 2-2
-- ✅ 16:00 · **Fleetwood Town v Crewe** — Over/Under (total goals) → Under 4.5 (87%) → ✅ WON 1-1
-- ✅ 16:00 · **Tranmere v Accrington** — Over/Under (total goals) → Under 4.5 (87%) → ✅ WON 3-0
-- ✅ 16:00 · **Kidderminster v Forest Green** — Over/Under (total goals) → Under 4.5 (87%) → ✅ WON 0-4
-- ✅ 16:00 · **Yeovil v Sutton** — Over/Under (total goals) → Under 4.5 (87%) → ✅ WON 3-0
 - ✅ 20:45 · **Standard v St. Gilloise** — Over/Under (total goals) → Under 4.5 (87%) → ✅ WON 0-3
-- ✅ 16:00 · **Bristol Rvs v Walsall** — Over/Under (total goals) → Under 4.5 (86%) → ✅ WON 1-2
-- ✅ 16:00 · **Livingston v Stenhousemuir** — Over/Under (total goals) → Under 4.5 (86%) → ❌ LOST 3-2
-- ✅ 16:00 · **West Ham v Norwich** — West Ham total goals → Over 0.5 (86%) → ✅ WON 1-1
-- ✅ 16:00 · **Ipswich v Brentford** — Brentford total goals → Over 0.5 (86%) → ❌ LOST 0-0
-- ✅ 16:00 · **Fulham v Brighton** — Over/Under (total goals) → Under 4.5 (86%) → ✅ WON 0-4
-- ✅ 16:00 · **Shrewsbury v Swindon** — Over/Under (total goals) → Under 4.5 (86%) → ✅ WON 0-1
-- ✅ 16:00 · **Dumbarton v Clyde** — Clyde total goals → Over 0.5 (86%) → ✅ WON 1-1
-- ✅ 16:00 · **Wolves v Swansea** — Wolves total goals → Over 0.5 (86%) → ✅ WON 2-2
-- ✅ 16:00 · **Cove Rangers v Peterhead** — Over/Under (total goals) → Under 4.5 (86%) → ✅ WON 1-2
 - ✅ 20:45 · **RAAL La Louviere v Beveren** — Over/Under (total goals) → Under 4.5 (86%) → ✅ WON 0-1
-- ✅ 16:00 · **Dundee v St Mirren** — Over/Under (total goals) → Under 4.5 (85%) → ❌ LOST 3-2
-- ✅ 16:00 · **Barrow v Fylde** — Barrow total goals → Over 0.5 (85%) → ⏳ playing / waiting for result
-- ✅ 16:00 · **Cheltenham v Port Vale** — Over/Under (total goals) → Under 4.5 (85%) → ✅ WON 1-1
-- ✅ 16:00 · **Barnet v Colchester** — Over/Under (total goals) → Under 4.5 (85%) → ✅ WON 2-0
-- ✅ 16:00 · **Hartlepool v Boston Utd** — Over/Under (total goals) → Under 4.5 (85%) → ✅ WON 3-1
-- ✅ 16:00 · **QPR v Bristol City** — Over/Under (total goals) → Under 4.5 (85%) → ✅ WON 1-1
-- ⚠️ 16:00 · **Burton v Sheffield Weds** — Over/Under (total goals) → Under 4.5 (85%) → ✅ WON 1-1
-- ⚠️ 16:00 · **Salford v Grimsby** — Over/Under (total goals) → Under 4.5 (85%) → ✅ WON 1-1
-- ⚠️ 16:00 · **Tottenham v Bournemouth** — Over/Under (total goals) → Under 4.5 (84%) → ✅ WON 1-0
-- ⚠️ 16:00 · **Charlton v Southampton** — Over/Under (total goals) → Under 4.5 (84%) → ✅ WON 2-1
-- ⚠️ 16:00 · **Spartans v Edinburgh City** — Spartans total goals → Over 0.5 (84%) → ✅ WON 2-1
-- ⚠️ 16:00 · **St Johnstone v Aberdeen** — Over/Under (total goals) → Under 4.5 (84%) → ❌ LOST 2-3
-- ⚠️ 16:00 · **Oldham v York** — Over/Under (total goals) → Under 4.5 (84%) → ❌ LOST 5-1
-- ⚠️ 16:00 · **Kelty Hearts v Stirling** — Over/Under (total goals) → Over 1.5 (84%) → ❌ LOST 1-0
-- ⚠️ 16:00 · **Cardiff v Millwall** — Over/Under (total goals) → Over 1.5 (84%) → ❌ LOST 0-1
-- ⚠️ 16:00 · **Solihull v Tamworth** — Solihull total goals → Over 0.5 (84%) → ✅ WON 3-1
-- ⚠️ 16:00 · **Oxford v Plymouth** — Oxford total goals → Over 0.5 (84%) → ❌ LOST 0-2
 - ⚠️ 18:30 · **Hull v Liverpool** — Over/Under (total goals) → Under 4.5 (84%) → ✅ WON 1-1
 - ⚠️ 21:00 · **Newcastle v Man City** — Man City total goals → Over 0.5 (84%) → ✅ WON 1-2
-- ⚠️ 16:00 · **Harrogate v Halifax** — Harrogate total goals → Over 0.5 (83%) → ✅ WON 1-3
-- ⚠️ 16:00 · **Kortrijk v Cercle Brugge** — Over/Under (total goals) → Under 4.5 (83%) → ✅ WON 0-1
-- ⚠️ 16:00 · **Milton Keynes Dons v Leyton Orient** — Milton Keynes Dons total goals → Over 0.5 (83%) → ✅ WON 3-1
-- ⚠️ 16:00 · **Rotherham v Rochdale** — Rotherham total goals → Over 0.5 (83%) → ✅ WON 2-3
-- ⚠️ 16:00 · **Mansfield v Barnsley** — Mansfield total goals → Over 0.5 (82%) → ✅ WON 1-3
-- ⚠️ 16:00 · **Falkirk v Dundee United** — Over/Under (total goals) → Under 4.5 (82%) → ✅ WON 0-1
-- ⚠️ 16:00 · **Peterboro v Wycombe** — Over/Under (total goals) → Over 1.5 (81%) → ✅ WON 2-1
-- ⚠️ 16:00 · **Stoke v Wrexham** — Over/Under (total goals) → Under 3.5 (81%) → ✅ WON 1-2
 - ⚠️ 18:15 · **Oud-Heverlee Leuven v Westerlo** — Over/Under (total goals) → Under 4.5 (81%) → ✅ WON 0-0
-- ⚠️ 16:00 · **Exeter v Newport County** — Over/Under (total goals) → Under 3.5 (81%) → ✅ WON 0-2
-- ⚠️ 16:00 · **Scunthorpe v Altrincham** — Over/Under (total goals) → Over 1.5 (81%) → ✅ WON 0-3
 
 ## 📈 Live track record of best picks
 
