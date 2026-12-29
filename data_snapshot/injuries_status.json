@@ -1,17 +1,17 @@
 {
- "time": "2026-12-28 23:12 UTC",
+ "time": "2026-12-29 00:55 UTC",
  "key_present": true,
  "errors": [
-  "fixtures 2026-12-28: {'access': 'Your account is suspended, check on https://dashboard.api-football.com.'}",
   "fixtures 2026-12-29: {'access': 'Your account is suspended, check on https://dashboard.api-football.com.'}",
-  "fixtures 2026-12-30: {'plan': 'Free plans do not have access to this date, try from 2026-12-27 to 2026-12-29.'}",
-  "fixtures 2026-12-31: {'plan': 'Free plans do not have access to this date, try from 2026-12-27 to 2026-12-29.'}"
+  "fixtures 2026-12-30: {'access': 'Your account is suspended, check on https://dashboard.api-football.com.'}",
+  "fixtures 2026-12-31: {'plan': 'Free plans do not have access to this date, try from 2026-12-28 to 2026-12-30.'}",
+  "fixtures 2027-01-01: {'plan': 'Free plans do not have access to this date, try from 2026-12-28 to 2026-12-30.'}"
  ],
  "leagues_found": {},
  "fixtures": 0,
  "result": "no upcoming fixtures found",
  "requests_used": 4,
- "odds_time": "2026-12-28 23:12 UTC",
+ "odds_time": "2026-12-29 00:55 UTC",
  "odds_calls": 0,
  "odds_rows": 0,
  "odds_fixtures": 0,
