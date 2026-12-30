@@ -1,28 +1,17 @@
 # Football predictions — day by day
-_Updated Wed 30 Dec 2026 17:42 (Africa/Douala time). Bankroll for stakes: 100.00_
+_Updated Wed 30 Dec 2026 21:04 (Africa/Douala time). Bankroll for stakes: 100.00_
 
 ## 🟢 Safe goals picks — Under 4.5 / 5.5 / 6.5 85%+, Over 0.5 / 1.5 98%+, BTTS 96%+
 
 _Safest first. 💚 = 1xBet pays at least the fair minimum._
 
-### Wednesday 30 December (14 matches)
+### Wednesday 30 December (3 matches)
 
-1. 20:45 · **Hibernian v St Mirren** (Scotland - Premiership) — Over/Under → Under 5.5 · 93%
-2. 20:30 · **Man United v Sunderland** (England - Premier League) — Over/Under → Under 5.5 · 92%
-3. 20:45 · **Kilmarnock v Falkirk** (Scotland - Premiership) — Over/Under → Under 5.5 · 92%
-4. 20:30 · **Crystal Palace v Bournemouth** (England - Premier League) — Over/Under → Under 5.5 · 92%
-5. 20:45 · **Rangers v Dundee** (Scotland - Premiership) — Over/Under → Under 6.5 · 92%
-6. 20:30 · **Coventry v Brentford** (England - Premier League) — Over/Under → Under 5.5 · 91%
-7. 21:15 · **Ipswich v Chelsea** (England - Premier League) — Over/Under → Under 5.5 · 90%
-8. 20:45 · **St Johnstone v Hearts** (Scotland - Premiership) — Over/Under → Under 5.5 · 89%
-9. 21:15 · **Aston Villa v Liverpool** (England - Premier League) — Over/Under → Under 5.5 · 89%
-10. 20:45 · **Dundee United v Celtic** (Scotland - Premiership) — Over/Under → Under 5.5 · 87%
-11. 20:30 · **Fulham v Arsenal** (England - Premier League) — Over/Under → Under 4.5 · 87%
-12. 20:45 · **Aberdeen v Motherwell** (Scotland - Premiership) — Over/Under → Under 4.5 · 86%
-13. 21:15 · **Estoril v Alverca** (Portugal - Primeira Liga) — Over/Under → Under 4.5 · 86%
-14. 20:30 · **Newcastle v Nott'm Forest** (England - Premier League) — Over/Under → Under 4.5 · 85%
+1. 21:15 · **Ipswich v Chelsea** (England - Premier League) — Over/Under → Under 5.5 · 90%
+2. 21:15 · **Aston Villa v Liverpool** (England - Premier League) — Over/Under → Under 5.5 · 89%
+3. 21:15 · **Estoril v Alverca** (Portugal - Primeira Liga) — Over/Under → Under 4.5 · 86%
 
-🎟️ One ticket with the top matches — top 2: 86% · top 3: 80% · top 5: 67% · top 8: 49% · top 10: 38%
+🎟️ One ticket with the top matches — top 2: 81% · top 3: 69%
 
 ### Friday 01 January (32 matches)
 
@@ -149,13 +138,18 @@ _Safest first. 💚 = 1xBet pays at least the fair minimum._
 
 🎟️ One ticket with the top matches — top 2: 86% · top 3: 75% · top 5: 57% · top 8: 37%
 
-### Wednesday 06 January (3 matches)
+### Wednesday 06 January (8 matches)
 
 1. 15:00 · **Lecce v Parma** (Italy - Serie A) — Over/Under → Under 4.5 · 94%
 2. 15:00 · **Frosinone v Bologna** (Italy - Serie A) — Over/Under → Under 6.5 · 91%
-3. 12:30 · **Juventus v Torino** (Italy - Serie A) — Over/Under → Under 4.5 · 87%
+3. 20:30 · **Ipswich v Coventry** (England - Premier League) — Over/Under → Under 5.5 · 91%
+4. 20:30 · **Crystal Palace v Chelsea** (England - Premier League) — Over/Under → Under 5.5 · 91%
+5. 20:30 · **Fulham v Tottenham** (England - Premier League) — Over/Under → Under 4.5 · 89%
+6. 20:45 · **Lazio v Inter** (Italy - Serie A) — Over/Under → Under 5.5 · 89%
+7. 12:30 · **Juventus v Torino** (Italy - Serie A) — Over/Under → Under 4.5 · 87%
+8. 18:00 · **Atalanta v Como** (Italy - Serie A) — Over/Under → Under 4.5 · 85%
 
-🎟️ One ticket with the top matches — top 2: 86% · top 3: 75%
+🎟️ One ticket with the top matches — top 2: 86% · top 3: 78% · top 5: 64% · top 8: 42%
 
 ## ✅ Your bets for each day (already checked - just place them)
 
@@ -163,18 +157,12 @@ _Only 85%+ picks, backed by bookmaker odds (or 88%+ without), with no key player
 
 ### Wednesday 30 December
 
-1. 20:45 · **Dundee United v Celtic** (Scotland - Premiership)  
-   ✅ **BET: Celtic total goals → Over 0.5** — only if odds are **1.15+** (89% chance)
-2. 20:45 · **Rangers v Dundee** (Scotland - Premiership)  
-   ✅ **BET: Over/Under (total goals) → Over 1.5** — only if odds are **1.17+** (88% chance)
-3. 20:45 · **St Johnstone v Hearts** (Scotland - Premiership)  
-   ✅ **BET: Hearts total goals → Over 0.5** — only if odds are **1.18+** (87% chance)
-4. 20:30 · **Fulham v Arsenal** (England - Premier League)  
-   ✅ **BET: Over/Under (total goals) → Under 4.5** — only if odds are **1.19+** (87% chance)
-5. 21:15 · **Ipswich v Chelsea** (England - Premier League)  
+1. 21:15 · **Ipswich v Chelsea** (England - Premier League)  
    ✅ **BET: Chelsea total goals → Over 0.5** — only if odds are **1.19+** (87% chance)
+2. 21:15 · **Estoril v Alverca** (Portugal - Primeira Liga)  
+   ✅ **BET: Over/Under (total goals) → Under 4.5** — only if odds are **1.20+** (86% chance)
 
-🎟️ All 5 on one ticket: all 5 win about **52%** of the time (lose about 48%). Take it only if the ticket's total odds are at least **2.23**. A 2-pick ticket (#1 + #2) wins about 79%. In testing on 472 past match days, the top-5 ticket won on 67% of days - it still lost about 1 day in 3.
+🎟️ All 2 on one ticket: all 2 win about **74%** of the time (lose about 26%). Take it only if the ticket's total odds are at least **1.43**. In testing on 472 past match days, the top-2 ticket won on 83% of days - it still lost about 1 day in 6.
 
 ### Friday 01 January
 
@@ -223,31 +211,22 @@ _Only 85%+ picks, backed by bookmaker odds (or 88%+ without), with no key player
 
 ### Wednesday 06 January
 
-1. 15:00 · **Frosinone v Bologna** (Italy - Serie A)  
+1. 20:30 · **Fulham v Tottenham** (England - Premier League)  
+   ✅ **BET: Over/Under (total goals) → Under 4.5** — only if odds are **1.15+** (89% chance)
+2. 15:00 · **Frosinone v Bologna** (Italy - Serie A)  
    ✅ **BET: Over/Under (total goals) → Over 1.5** — only if odds are **1.16+** (89% chance)
 
-🎟️ All 1 on one ticket: all 1 win about **89%** of the time (lose about 11%). Take it only if the ticket's total odds are at least **1.16**. In testing on 472 past match days, the top-1 ticket won on 89% of days - it still lost about 1 day in 9.
+🎟️ All 2 on one ticket: all 2 win about **79%** of the time (lose about 21%). Take it only if the ticket's total odds are at least **1.34**. In testing on 472 past match days, the top-2 ticket won on 83% of days - it still lost about 1 day in 6.
 
 ## 📋 Every match: what to bet (whatever the odds)
 
 _✅ = passes all checks (same as 'Your bets'); ⚠️ = riskier._
 
-### Wednesday 30 December (14 matches)
+### Wednesday 30 December (3 matches)
 
-- ✅ 20:45 · **Dundee United v Celtic** (Scotland - Premiership) — BET: Celtic total goals → Over 0.5 · 89%
-- ✅ 20:45 · **Rangers v Dundee** (Scotland - Premiership) — BET: Over/Under (total goals) → Over 1.5 · 88%
-- ✅ 20:45 · **St Johnstone v Hearts** (Scotland - Premiership) — BET: Hearts total goals → Over 0.5 · 87%
-- ✅ 20:30 · **Fulham v Arsenal** (England - Premier League) — BET: Over/Under (total goals) → Under 4.5 · 87%
 - ✅ 21:15 · **Ipswich v Chelsea** (England - Premier League) — BET: Chelsea total goals → Over 0.5 · 87%
-- ✅ 20:45 · **Aberdeen v Motherwell** (Scotland - Premiership) — BET: Over/Under (total goals) → Under 4.5 · 86%
 - ✅ 21:15 · **Estoril v Alverca** (Portugal - Primeira Liga) — BET: Over/Under (total goals) → Under 4.5 · 86%
-- ✅ 20:30 · **Newcastle v Nott'm Forest** (England - Premier League) — BET: Over/Under (total goals) → Under 4.5 · 85%
-- ⚠️ 20:30 · **Coventry v Brentford** (England - Premier League) — BET: Brentford total goals → Over 0.5 · 85%
-- ⚠️ 20:45 · **Hibernian v St Mirren** (Scotland - Premiership) — BET: Over/Under (total goals) → Under 4.5 · 85%
-- ⚠️ 20:30 · **Man United v Sunderland** (England - Premier League) — BET: Man United total goals → Over 0.5 · 84%
 - ⚠️ 21:15 · **Aston Villa v Liverpool** (England - Premier League) — BET: Over/Under (total goals) → Over 1.5 · 84%
-- ⚠️ 20:45 · **Kilmarnock v Falkirk** (Scotland - Premiership) — BET: Over/Under (total goals) → Under 4.5 · 82%
-- ⚠️ 20:30 · **Crystal Palace v Bournemouth** (England - Premier League) — BET: Over/Under (total goals) → Under 4.5 · 82%
 
 ### Friday 01 January (32 matches)
 
@@ -364,13 +343,34 @@ _✅ = passes all checks (same as 'Your bets'); ⚠️ = riskier._
 - ⚠️ 18:30 · **Venezia v Roma** (Italy - Serie A) — BET: Roma total goals → Over 0.5 · 85%
 - ⚠️ 20:30 · **Brighton v Bournemouth** (England - Premier League) — BET: Over/Under (total goals) → Under 4.5 · 83%
 
-### Wednesday 06 January (3 matches)
+### Wednesday 06 January (8 matches)
 
+- ✅ 20:30 · **Fulham v Tottenham** (England - Premier League) — BET: Over/Under (total goals) → Under 4.5 · 89%
 - ✅ 15:00 · **Frosinone v Bologna** (Italy - Serie A) — BET: Over/Under (total goals) → Over 1.5 · 89%
 - ⚠️ 12:30 · **Juventus v Torino** (Italy - Serie A) — BET: Over/Under (total goals) → Under 4.5 · 87%
+- ⚠️ 18:00 · **Atalanta v Como** (Italy - Serie A) — BET: Over/Under (total goals) → Under 4.5 · 85%
 - ⚠️ 15:00 · **Lecce v Parma** (Italy - Serie A) — BET: Over/Under (total goals) → Under 3.5 · 84%
+- ⚠️ 20:45 · **Lazio v Inter** (Italy - Serie A) — BET: Inter total goals → Over 0.5 · 84%
+- ⚠️ 20:30 · **Crystal Palace v Chelsea** (England - Premier League) — BET: Over/Under (total goals) → Over 1.5 · 82%
+- ⚠️ 20:30 · **Ipswich v Coventry** (England - Premier League) — BET: Over/Under (total goals) → Over 1.5 · 82%
 
 ## 🧾 Results of the last days (bets given before kick-off)
+
+### Wednesday 30 December
+
+⏳ No finished results for this day yet.
+
+- ✅ 20:45 · **Dundee United v Celtic** — Celtic total goals → Over 0.5 (90%) → ⏳ playing / waiting for result
+- ✅ 20:45 · **Rangers v Dundee** — Over/Under (total goals) → Over 1.5 (88%) → ⏳ playing / waiting for result
+- ✅ 20:45 · **St Johnstone v Hearts** — Hearts total goals → Over 0.5 (88%) → ⏳ playing / waiting for result
+- ✅ 20:30 · **Fulham v Arsenal** — Over/Under (total goals) → Under 4.5 (87%) → ⏳ playing / waiting for result
+- ✅ 20:45 · **Aberdeen v Motherwell** — Over/Under (total goals) → Under 4.5 (86%) → ⏳ playing / waiting for result
+- ✅ 20:30 · **Newcastle v Nott'm Forest** — Over/Under (total goals) → Under 4.5 (85%) → ⏳ playing / waiting for result
+- ⚠️ 20:30 · **Coventry v Brentford** — Brentford total goals → Over 0.5 (85%) → ⏳ playing / waiting for result
+- ⚠️ 20:45 · **Hibernian v St Mirren** — Over/Under (total goals) → Under 4.5 (85%) → ⏳ playing / waiting for result
+- ⚠️ 20:30 · **Man United v Sunderland** — Man United total goals → Over 0.5 (84%) → ⏳ playing / waiting for result
+- ⚠️ 20:45 · **Kilmarnock v Falkirk** — Over/Under (total goals) → Under 4.5 (82%) → ⏳ playing / waiting for result
+- ⚠️ 20:30 · **Crystal Palace v Bournemouth** — Over/Under (total goals) → Under 4.5 (82%) → ⏳ playing / waiting for result
 
 ### Tuesday 29 December
 
@@ -438,18 +438,9 @@ Results: **11 of 12 bets won** (92%) · ✅ checked bets: **8 of 9 won**
 - ⚠️ 16:00 · **Sutton v Southend** — Over/Under (total goals) → Under 4.5 (84%) → ✅ WON 0-3
 - ⚠️ 16:00 · **Woking v Yeovil** — Over/Under (total goals) → Under 4.5 (82%) → ✅ WON 2-1
 
-### Sunday 27 December
-
-Results: **3 of 4 bets won** (75%) · ✅ checked bets: **2 of 3 won**
-
-- ✅ 19:30 · **Sampdoria v Verona** — Over/Under (total goals) → Under 4.5 (89%) → ❌ LOST 2-3
-- ✅ 20:00 · **Crystal Palace v Arsenal** — Arsenal total goals → Over 0.5 (86%) → ✅ WON 1-1
-- ✅ 18:30 · **Gent v Antwerp** — Over/Under (total goals) → Under 4.5 (85%) → ✅ WON 3-0
-- ⚠️ 19:15 · **Mechelen v Waregem** — Over/Under (total goals) → Under 4.5 (84%) → ✅ WON 2-1
-
 ## 📈 Live track record of best picks
 
-**2148 of 2484 best picks won (86%)** · ✅ 'Your bets' (passed all checks): 757/859 (88%) · 🔒+⭐⭐⭐ picks: 678/756 (90%) · 148 waiting for results
+**2148 of 2484 best picks won (86%)** · ✅ 'Your bets' (passed all checks): 757/859 (88%) · 🔒+⭐⭐⭐ picks: 678/756 (90%) · 153 waiting for results
 Banker 292/324 (90%) · Strong 386/432 (89%) · Good 739/846 (87%) · Fair 731/882 (83%)
 
 **🛡️ Rules for low-odds betting (read every time)**
@@ -463,19 +454,10 @@ Banker 292/324 (90%) · Strong 386/432 (89%) · Good 739/846 (87%) · Fair 731/8
 ## 💰 Value bets (where the model beat the bookmaker in testing)
 
 **Wednesday 30 December**
-- 20:30 · Fulham v Arsenal (England - Premier League) — **Under 2.5 @ 2.10 (Bet365, edge +18.6%)** — stake 2.0% = 2.00
-- 20:30 · Crystal Palace v Bournemouth (England - Premier League) — **Home Win @ 3.60 (Bet365, edge +11.4%)** — stake 1.1% = 1.09
-- 20:30 · Man United v Sunderland (England - Premier League) — **Draw @ 4.33 (Bet365, edge +14.3%)** — stake 1.1% = 1.08
 - 21:15 · Aston Villa v Liverpool (England - Premier League) — **Under 2.5 @ 2.75 (Bet365, edge +12.5%)** — stake 1.8% = 1.79
 - 21:15 · Ipswich v Chelsea (England - Premier League) — **Home Win @ 5.25 (Bet365, edge +10.0%)** — stake 0.6% = 0.59
 
 ## 🎯 Strongest best picks (🔒 Banker + ⭐⭐⭐ Strong, same safety checks as 'Your bets'; won ~91% in testing)
-
-**Wednesday 30 December**
-- 20:45 · **Dundee United v Celtic** (Scotland - Premiership) — ⭐⭐⭐ Celtic to score · 89% · bet at 1.15+  
-  📝 Open the 'Celtic total goals' (team goals) market and choose 'Over 0.5' (some bookmakers call it 'Celtic to score: Yes'). You WIN if Celtic scores at least 1 goal - the final result does not matter. You LOSE only if Celtic scores 0. Only place it if your bookmaker's odds for this choice are 1.15 or higher.
-- 20:45 · **Rangers v Dundee** (Scotland - Premiership) — ⭐⭐⭐ Over 1.5 goals · 88% · bet at 1.17+  
-  📝 Open the 'Total goals' (Over/Under) market and choose 'Over 1.5'. You WIN if the match has 2 or more goals in total (both teams added together). You LOSE if it has 0 or 1 goal. Only place it if your bookmaker's odds for this choice are 1.17 or higher.
 
 **Friday 01 January**
 - 16:00 · **Derby v Blackburn** (England - Championship) — 🔒 Under 4.5 goals · 91% · bet at 1.13+  
@@ -528,26 +510,17 @@ Banker 292/324 (90%) · Strong 386/432 (89%) · Good 739/846 (87%) · Fair 731/8
   📝 Open the 'Total goals' (Over/Under) market and choose 'Under 4.5'. You WIN if the match has 0, 1, 2, 3 or 4 goals in total (both teams added together). You LOSE if it has 5 or more goals. Only place it if your bookmaker's odds for this choice are 1.17 or higher.
 
 **Wednesday 06 January**
+- 20:30 · **Fulham v Tottenham** (England - Premier League) — ⭐⭐⭐ Under 4.5 goals · 89% · bet at 1.15+  
+  📝 Open the 'Total goals' (Over/Under) market and choose 'Under 4.5'. You WIN if the match has 0, 1, 2, 3 or 4 goals in total (both teams added together). You LOSE if it has 5 or more goals. Only place it if your bookmaker's odds for this choice are 1.15 or higher.
 - 15:00 · **Frosinone v Bologna** (Italy - Serie A) — ⭐⭐⭐ Over 1.5 goals · 89% · bet at 1.16+  
   📝 Open the 'Total goals' (Over/Under) market and choose 'Over 1.5'. You WIN if the match has 2 or more goals in total (both teams added together). You LOSE if it has 0 or 1 goal. Only place it if your bookmaker's odds for this choice are 1.16 or higher.
 
 ## 📅 Every match, day by day
 
-### Wednesday 30 December (14 matches)
+### Wednesday 30 December (3 matches)
 
 | Time | Competition | Match | Advice | Stake | 🎯 Best pick | Predicted | H / D / A % | Over 0.5 / 1.5 / 2.5 / 3.5 / 4.5 / 5.5 / 6.5 % | Under 0.5 / 1.5 / 2.5 / 3.5 / 4.5 / 5.5 / 6.5 % |
 |---|---|---|---|---|---|---|---|---|---|
-| 20:30 | England - Premier League | Fulham v Arsenal | **BET Under 2.5 @ 2.10 (Bet365, edge +18.6%)** | 2.0% = 2.00 | ⭐⭐ Under 4.5 goals · 87% · bet at 1.19+ | 0-1 | 19 / 28 / 53 | 90 / 71 / 44 / 23 / 10 / 4 / 1 | 10 / 29 / 56 / 77 / 90 / 96 / 99 |
-| 20:30 | England - Premier League | Crystal Palace v Bournemouth | **BET Home Win @ 3.60 (Bet365, edge +11.4%)** | 1.1% = 1.09 | ⭐ Under 4.5 goals · 82% · bet at 1.25+ | 1-2 | 31 / 27 / 42 | 93 / 80 / 56 / 34 / 17 / 8 / 3 | 7 / 20 / 44 / 66 / 83 / 92 / 97 |
-| 20:30 | England - Premier League | Coventry v Brentford | NO BET (price is fair) | - | ⭐ Brentford to score · 85% · bet at 1.21+ | 1-2 | 24 / 25 / 52 | 94 / 83 / 60 / 38 / 21 / 10 / 4 | 6 / 17 / 40 / 62 / 79 / 90 / 96 |
-| 20:30 | England - Premier League | Newcastle v Nott'm Forest | NO BET (price is fair) | - | ⭐⭐ Under 4.5 goals · 85% · bet at 1.21+ | 2-1 | 42 / 28 / 30 | 92 / 78 / 52 / 30 / 15 / 6 / 2 | 8 / 22 / 48 / 70 / 85 / 94 / 98 |
-| 20:30 | England - Premier League | Man United v Sunderland | **BET Draw @ 4.33 (Bet365, edge +14.3%)** | 1.1% = 1.08 | ⭐ Man United to score · 84% · bet at 1.22+ | 2-1 | 50 / 26 / 24 | 93 / 79 / 54 / 32 / 16 / 7 / 3 | 7 / 21 / 46 / 68 / 84 / 93 / 97 |
-| 20:45 | Scotland - Premiership | Rangers v Dundee | NO BET (model not profitable in this league) | - | ⭐⭐⭐ Over 1.5 goals · 88% · bet at 1.17+ | 2-0 | 78 / 13 / 9 | 98 / 88 / 72 / 51 / 32 / 17 / 8 | 2 / 12 / 28 / 49 / 68 / 83 / 92 |
-| 20:45 | Scotland - Premiership | Dundee United v Celtic | NO BET (model not profitable in this league) | - | ⭐⭐⭐ Celtic to score · 89% · bet at 1.15+ | 1-2 | 18 / 19 / 63 | 96 / 82 / 62 / 39 / 22 / 10 / 4 | 4 / 18 / 38 / 61 / 78 / 90 / 96 |
-| 20:45 | Scotland - Premiership | Aberdeen v Motherwell | NO BET (model not profitable in this league) | - | ⭐⭐ Under 4.5 goals · 86% · bet at 1.20+ | 0-1 | 34 / 26 / 40 | 93 / 71 / 46 / 25 / 11 / 4 / 2 | 7 / 29 / 54 / 75 / 89 / 96 / 98 |
-| 20:45 | Scotland - Premiership | St Johnstone v Hearts | NO BET (model not profitable in this league) | - | ⭐⭐ Hearts to score · 87% · bet at 1.18+ | 1-2 | 21 / 20 / 59 | 96 / 82 / 61 / 39 / 21 / 10 / 4 | 4 / 18 / 39 / 61 / 79 / 90 / 96 |
-| 20:45 | Scotland - Premiership | Kilmarnock v Falkirk | NO BET (model not profitable in this league) | - | ⭐ Under 4.5 goals · 82% · bet at 1.25+ | 2-1 | 39 / 24 / 37 | 95 / 79 / 56 / 34 / 17 / 8 / 3 | 5 / 21 / 44 / 66 / 83 / 92 / 97 |
-| 20:45 | Scotland - Premiership | Hibernian v St Mirren | NO BET (model not profitable in this league) | - | ⭐ Under 4.5 goals · 85% · bet at 1.22+ | 1-0 | 53 / 24 / 23 | 93 / 73 / 49 / 27 / 13 / 5 / 2 | 7 / 27 / 51 / 73 / 87 / 95 / 98 |
 | 21:15 | England - Premier League | Aston Villa v Liverpool | **BET Under 2.5 @ 2.75 (Bet365, edge +12.5%)** | 1.8% = 1.79 | ⭐ Over 1.5 goals · 84% · bet at 1.22+ | 1-2 | 36 / 27 / 37 | 94 / 82 / 59 / 37 / 20 / 9 / 4 | 6 / 18 / 41 / 63 / 80 / 91 / 96 |
 | 21:15 | England - Premier League | Ipswich v Chelsea | **BET Home Win @ 5.25 (Bet365, edge +10.0%)** | 0.6% = 0.59 | ⭐⭐ Chelsea to score · 87% · bet at 1.19+ | 1-2 | 21 / 24 / 55 | 95 / 84 / 62 / 39 / 22 / 10 / 4 | 5 / 16 / 38 / 61 / 78 / 90 / 96 |
 | 21:15 | Portugal - Primeira Liga | Estoril v Alverca | NO BET (model not profitable in this league) | - | ⭐⭐ Under 4.5 goals · 86% · bet at 1.20+ | 1-0 | 40 / 25 / 35 | 94 / 76 / 52 / 30 / 14 / 6 / 2 | 6 / 24 / 48 / 70 / 86 / 94 / 98 |
@@ -677,13 +650,18 @@ Banker 292/324 (90%) · Strong 386/432 (89%) · Good 739/846 (87%) · Fair 731/8
 | 20:45 | Italy - Serie A | Milan v Fiorentina | NO BET (model not profitable in this league) | - | ⭐⭐ Under 4.5 goals · 86% · bet at 1.20+ | 1-0 | 54 / 23 / 23 | 94 / 76 / 52 / 30 / 14 / 6 / 2 | 6 / 24 / 48 / 70 / 86 / 94 / 98 |
 | 21:15 | England - Premier League | Sunderland v Liverpool | Odds not out yet: back Liverpool only at 2.24+ (re-check when odds appear) | - | ⭐⭐ Under 4.5 goals · 87% · bet at 1.19+ | 1-2 | 26 / 28 / 46 | 92 / 76 / 50 / 28 / 13 / 6 / 2 | 8 / 24 / 50 / 72 / 87 / 94 / 98 |
 
-### Wednesday 06 January (3 matches)
+### Wednesday 06 January (8 matches)
 
 | Time | Competition | Match | Advice | Stake | 🎯 Best pick | Predicted | H / D / A % | Over 0.5 / 1.5 / 2.5 / 3.5 / 4.5 / 5.5 / 6.5 % | Under 0.5 / 1.5 / 2.5 / 3.5 / 4.5 / 5.5 / 6.5 % |
 |---|---|---|---|---|---|---|---|---|---|
 | 12:30 | Italy - Serie A | Juventus v Torino | NO BET (model not profitable in this league) | - | ⭐⭐ Under 4.5 goals · 87% · bet at 1.19+ | 1-0 | 63 / 21 / 16 | 93 / 74 / 50 / 28 / 13 / 5 / 2 | 7 / 26 / 50 / 72 / 87 / 95 / 98 |
 | 15:00 | Italy - Serie A | Frosinone v Bologna | NO BET (model not profitable in this league) | - | ⭐⭐⭐ Over 1.5 goals · 89% · bet at 1.16+ | 2-1 | 40 / 21 / 39 | 98 / 89 / 72 / 52 / 32 / 18 / 9 | 2 / 11 / 28 / 48 / 68 / 82 / 91 |
 | 15:00 | Italy - Serie A | Lecce v Parma | NO BET (model not profitable in this league) | - | ⭐ Under 3.5 goals · 84% · bet at 1.22+ | 1-0 | 38 / 30 / 32 | 88 / 61 / 34 / 16 / 6 / 2 / 1 | 12 / 39 / 66 / 84 / 94 / 98 / 99 |
+| 18:00 | Italy - Serie A | Atalanta v Como | NO BET (model not profitable in this league) | - | ⭐⭐ Under 4.5 goals · 85% · bet at 1.21+ | 0-1 | 35 / 25 / 40 | 94 / 76 / 52 / 30 / 15 / 6 / 2 | 6 / 24 / 48 / 70 / 85 / 94 / 98 |
+| 20:30 | England - Premier League | Fulham v Tottenham | Odds not out yet: back Fulham only at 2.87+ (re-check when odds appear) | - | ⭐⭐⭐ Under 4.5 goals · 89% · bet at 1.15+ | 1-0 | 36 / 30 / 34 | 90 / 72 / 45 / 24 / 11 / 4 / 1 | 10 / 28 / 55 / 76 / 89 / 96 / 99 |
+| 20:30 | England - Premier League | Ipswich v Coventry | Odds not out yet: back Ipswich only at 2.61+ (re-check when odds appear) | - | ⭐ Over 1.5 goals · 82% · bet at 1.26+ | 2-1 | 39 / 27 / 34 | 94 / 82 / 58 / 36 / 19 / 9 / 4 | 6 / 18 / 42 / 64 / 81 / 91 / 96 |
+| 20:30 | England - Premier League | Crystal Palace v Chelsea | Odds not out yet: back Chelsea only at 2.46+ (re-check when odds appear) | - | ⭐ Over 1.5 goals · 82% · bet at 1.25+ | 1-2 | 32 / 26 / 42 | 94 / 82 / 59 / 37 / 20 / 9 / 4 | 6 / 18 / 41 / 63 / 80 / 91 / 96 |
+| 20:45 | Italy - Serie A | Lazio v Inter | NO BET (model not profitable in this league) | - | ⭐ Inter to score · 84% · bet at 1.23+ | 1-2 | 30 / 22 / 48 | 96 / 83 / 63 / 41 / 23 / 11 / 5 | 4 / 17 / 37 / 59 / 77 / 89 / 95 |
 
 ## ☑️ Before you place any bet
 1. Your bookmaker's odds must be **at least** the price shown (for 🏆 games: at least the 'back only at' price). Lower odds = skip the bet.
