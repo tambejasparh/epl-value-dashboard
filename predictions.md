@@ -1,5 +1,5 @@
 # Football predictions — day by day
-_Updated Tue 29 Dec 2026 23:39 (Africa/Douala time). Bankroll for stakes: 100.00_
+_Updated Wed 30 Dec 2026 13:41 (Africa/Douala time). Bankroll for stakes: 100.00_
 
 ## 🟢 Safe goals picks — Under 4.5 / 5.5 / 6.5 85%+, Over 0.5 / 1.5 98%+, BTTS 96%+
 
@@ -148,6 +148,12 @@ _Safest first. 💚 = 1xBet pays at least the fair minimum._
 8. 20:45 · **Milan v Fiorentina** (Italy - Serie A) — Over/Under → Under 4.5 · 86%
 
 🎟️ One ticket with the top matches — top 2: 86% · top 3: 77% · top 5: 59% · top 8: 37%
+
+### Wednesday 06 January (1 matches)
+
+1. 12:30 · **Juventus v Torino** (Italy - Serie A) — Over/Under → Under 4.5 · 87%
+
+🎟️ One ticket with the top matches — 
 
 ## ✅ Your bets for each day (already checked - just place them)
 
@@ -356,6 +362,10 @@ _✅ = passes all checks (same as 'Your bets'); ⚠️ = riskier._
 - ⚠️ 18:30 · **Venezia v Roma** (Italy - Serie A) — BET: Roma total goals → Over 0.5 · 85%
 - ⚠️ 20:30 · **Brighton v Bournemouth** (England - Premier League) — BET: Over/Under (total goals) → Under 4.5 · 83%
 
+### Wednesday 06 January (1 matches)
+
+- ⚠️ 12:30 · **Juventus v Torino** (Italy - Serie A) — BET: Over/Under (total goals) → Under 4.5 · 87%
+
 ## 🧾 Results of the last days (bets given before kick-off)
 
 ### Tuesday 29 December
@@ -426,7 +436,7 @@ Results: **11 of 12 bets won** (92%) · ✅ checked bets: **8 of 9 won**
 
 ### Sunday 27 December
 
-Results: **15 of 18 bets won** (83%) · ✅ checked bets: **11 of 13 won**
+Results: **12 of 15 bets won** (80%) · ✅ checked bets: **9 of 11 won**
 
 - ✅ 15:00 · **Sudtirol v Carrarese** — Over/Under (total goals) → Under 4.5 (92%) → ✅ WON 0-3
 - ✅ 16:30 · **Santa Clara v Estrela** — Over/Under (total goals) → Under 4.5 (91%) → ✅ WON 4-0
@@ -434,22 +444,19 @@ Results: **15 of 18 bets won** (83%) · ✅ checked bets: **11 of 13 won**
 - ✅ 19:30 · **Sampdoria v Verona** — Over/Under (total goals) → Under 4.5 (89%) → ❌ LOST 2-3
 - ✅ 16:00 · **Genk v Lommel SK** — Genk total goals → Over 0.5 (89%) → ❌ LOST 0-1
 - ✅ 15:00 · **Arezzo v Vicenza** — Over/Under (total goals) → Under 4.5 (88%) → ✅ WON 1-1
-- ✅ 12:30 · **Modena v Palermo** — Over/Under (total goals) → Under 4.5 (87%) → ✅ WON 1-1
 - ✅ 17:15 · **Cesena v Pisa** — Over/Under (total goals) → Under 4.5 (86%) → ✅ WON 2-0
 - ✅ 15:00 · **Coventry v Chelsea** — Chelsea total goals → Over 0.5 (86%) → ✅ WON 1-3
 - ✅ 20:00 · **Crystal Palace v Arsenal** — Arsenal total goals → Over 0.5 (86%) → ✅ WON 1-1
-- ✅ 13:00 · **Hearts v Hibernian** — Hearts total goals → Over 0.5 (85%) → ✅ WON 1-0
 - ✅ 15:00 · **Mantova v Padova** — Mantova total goals → Over 0.5 (85%) → ✅ WON 1-0
 - ✅ 18:30 · **Gent v Antwerp** — Over/Under (total goals) → Under 4.5 (85%) → ✅ WON 3-0
 - ⚠️ 15:00 · **Catanzaro v Empoli** — Catanzaro total goals → Over 0.5 (84%) → ❌ LOST 0-0
 - ⚠️ 19:15 · **Mechelen v Waregem** — Over/Under (total goals) → Under 4.5 (84%) → ✅ WON 2-1
-- ⚠️ 13:30 · **Anderlecht v St Truiden** — Anderlecht total goals → Over 0.5 (83%) → ✅ WON 2-2
 - ⚠️ 15:00 · **Cremonese v Ascoli** — Over/Under (total goals) → Under 4.5 (82%) → ✅ WON 1-1
 - ⚠️ 17:30 · **Man United v Nott'm Forest** — Man United total goals → Over 0.5 (82%) → ✅ WON 2-0
 
 ## 📈 Live track record of best picks
 
-**2113 of 2443 best picks won (86%)** · ✅ 'Your bets' (passed all checks): 735/833 (88%) · 🔒+⭐⭐⭐ picks: 667/743 (90%) · 186 waiting for results
+**2113 of 2443 best picks won (86%)** · ✅ 'Your bets' (passed all checks): 735/833 (88%) · 🔒+⭐⭐⭐ picks: 667/743 (90%) · 187 waiting for results
 Banker 289/320 (90%) · Strong 378/423 (89%) · Good 728/833 (87%) · Fair 718/867 (83%)
 
 **🛡️ Rules for low-odds betting (read every time)**
@@ -676,6 +683,12 @@ Banker 289/320 (90%) · Strong 378/423 (89%) · Good 728/833 (87%) · Fair 718/8
 | 20:30 | England - Premier League | Arsenal v Brentford | Odds not out yet: back Arsenal only at 1.79+ (re-check when odds appear) | - | ⭐⭐ Under 4.5 goals · 86% · bet at 1.20+ | 2-0 | 58 / 25 / 17 | 92 / 77 / 51 / 29 / 14 / 6 / 2 | 8 / 23 / 49 / 71 / 86 / 94 / 98 |
 | 20:45 | Italy - Serie A | Milan v Fiorentina | NO BET (model not profitable in this league) | - | ⭐⭐ Under 4.5 goals · 86% · bet at 1.20+ | 1-0 | 54 / 23 / 23 | 94 / 76 / 52 / 30 / 14 / 6 / 2 | 6 / 24 / 48 / 70 / 86 / 94 / 98 |
 | 21:15 | England - Premier League | Sunderland v Liverpool | Odds not out yet: back Liverpool only at 2.24+ (re-check when odds appear) | - | ⭐⭐ Under 4.5 goals · 87% · bet at 1.19+ | 0-1 | 26 / 28 / 46 | 92 / 76 / 50 / 28 / 13 / 5 / 2 | 8 / 24 / 50 / 72 / 87 / 95 / 98 |
+
+### Wednesday 06 January (1 matches)
+
+| Time | Competition | Match | Advice | Stake | 🎯 Best pick | Predicted | H / D / A % | Over 0.5 / 1.5 / 2.5 / 3.5 / 4.5 / 5.5 / 6.5 % | Under 0.5 / 1.5 / 2.5 / 3.5 / 4.5 / 5.5 / 6.5 % |
+|---|---|---|---|---|---|---|---|---|---|
+| 12:30 | Italy - Serie A | Juventus v Torino | NO BET (model not profitable in this league) | - | ⭐⭐ Under 4.5 goals · 87% · bet at 1.19+ | 1-0 | 63 / 21 / 16 | 93 / 74 / 50 / 28 / 13 / 5 / 2 | 7 / 26 / 50 / 72 / 87 / 95 / 98 |
 
 ## ☑️ Before you place any bet
 1. Your bookmaker's odds must be **at least** the price shown (for 🏆 games: at least the 'back only at' price). Lower odds = skip the bet.
