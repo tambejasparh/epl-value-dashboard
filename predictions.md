@@ -1,17 +1,9 @@
 # Football predictions — day by day
-_Updated Wed 30 Dec 2026 21:04 (Africa/Douala time). Bankroll for stakes: 100.00_
+_Updated Wed 30 Dec 2026 23:44 (Africa/Douala time). Bankroll for stakes: 100.00_
 
 ## 🟢 Safe goals picks — Under 4.5 / 5.5 / 6.5 85%+, Over 0.5 / 1.5 98%+, BTTS 96%+
 
 _Safest first. 💚 = 1xBet pays at least the fair minimum._
-
-### Wednesday 30 December (3 matches)
-
-1. 21:15 · **Ipswich v Chelsea** (England - Premier League) — Over/Under → Under 5.5 · 90%
-2. 21:15 · **Aston Villa v Liverpool** (England - Premier League) — Over/Under → Under 5.5 · 89%
-3. 21:15 · **Estoril v Alverca** (Portugal - Primeira Liga) — Over/Under → Under 4.5 · 86%
-
-🎟️ One ticket with the top matches — top 2: 81% · top 3: 69%
 
 ### Friday 01 January (32 matches)
 
@@ -138,7 +130,7 @@ _Safest first. 💚 = 1xBet pays at least the fair minimum._
 
 🎟️ One ticket with the top matches — top 2: 86% · top 3: 75% · top 5: 57% · top 8: 37%
 
-### Wednesday 06 January (8 matches)
+### Wednesday 06 January (9 matches)
 
 1. 15:00 · **Lecce v Parma** (Italy - Serie A) — Over/Under → Under 4.5 · 94%
 2. 15:00 · **Frosinone v Bologna** (Italy - Serie A) — Over/Under → Under 6.5 · 91%
@@ -146,23 +138,15 @@ _Safest first. 💚 = 1xBet pays at least the fair minimum._
 4. 20:30 · **Crystal Palace v Chelsea** (England - Premier League) — Over/Under → Under 5.5 · 91%
 5. 20:30 · **Fulham v Tottenham** (England - Premier League) — Over/Under → Under 4.5 · 89%
 6. 20:45 · **Lazio v Inter** (Italy - Serie A) — Over/Under → Under 5.5 · 89%
-7. 12:30 · **Juventus v Torino** (Italy - Serie A) — Over/Under → Under 4.5 · 87%
-8. 18:00 · **Atalanta v Como** (Italy - Serie A) — Over/Under → Under 4.5 · 85%
+7. 21:15 · **Leeds v Man City** (England - Premier League) — Over/Under → Under 4.5 · 87%
+8. 12:30 · **Juventus v Torino** (Italy - Serie A) — Over/Under → Under 4.5 · 87%
+9. 18:00 · **Atalanta v Como** (Italy - Serie A) — Over/Under → Under 4.5 · 85%
 
-🎟️ One ticket with the top matches — top 2: 86% · top 3: 78% · top 5: 64% · top 8: 42%
+🎟️ One ticket with the top matches — top 2: 86% · top 3: 78% · top 5: 64% · top 8: 43%
 
 ## ✅ Your bets for each day (already checked - just place them)
 
 _Only 85%+ picks, backed by bookmaker odds (or 88%+ without), with no key player missing for the team you back. Skip a bet if your odds are lower than the number shown._
-
-### Wednesday 30 December
-
-1. 21:15 · **Ipswich v Chelsea** (England - Premier League)  
-   ✅ **BET: Chelsea total goals → Over 0.5** — only if odds are **1.19+** (87% chance)
-2. 21:15 · **Estoril v Alverca** (Portugal - Primeira Liga)  
-   ✅ **BET: Over/Under (total goals) → Under 4.5** — only if odds are **1.20+** (86% chance)
-
-🎟️ All 2 on one ticket: all 2 win about **74%** of the time (lose about 26%). Take it only if the ticket's total odds are at least **1.43**. In testing on 472 past match days, the top-2 ticket won on 83% of days - it still lost about 1 day in 6.
 
 ### Friday 01 January
 
@@ -221,12 +205,6 @@ _Only 85%+ picks, backed by bookmaker odds (or 88%+ without), with no key player
 ## 📋 Every match: what to bet (whatever the odds)
 
 _✅ = passes all checks (same as 'Your bets'); ⚠️ = riskier._
-
-### Wednesday 30 December (3 matches)
-
-- ✅ 21:15 · **Ipswich v Chelsea** (England - Premier League) — BET: Chelsea total goals → Over 0.5 · 87%
-- ✅ 21:15 · **Estoril v Alverca** (Portugal - Primeira Liga) — BET: Over/Under (total goals) → Under 4.5 · 86%
-- ⚠️ 21:15 · **Aston Villa v Liverpool** (England - Premier League) — BET: Over/Under (total goals) → Over 1.5 · 84%
 
 ### Friday 01 January (32 matches)
 
@@ -343,10 +321,11 @@ _✅ = passes all checks (same as 'Your bets'); ⚠️ = riskier._
 - ⚠️ 18:30 · **Venezia v Roma** (Italy - Serie A) — BET: Roma total goals → Over 0.5 · 85%
 - ⚠️ 20:30 · **Brighton v Bournemouth** (England - Premier League) — BET: Over/Under (total goals) → Under 4.5 · 83%
 
-### Wednesday 06 January (8 matches)
+### Wednesday 06 January (9 matches)
 
 - ✅ 20:30 · **Fulham v Tottenham** (England - Premier League) — BET: Over/Under (total goals) → Under 4.5 · 89%
 - ✅ 15:00 · **Frosinone v Bologna** (Italy - Serie A) — BET: Over/Under (total goals) → Over 1.5 · 89%
+- ⚠️ 21:15 · **Leeds v Man City** (England - Premier League) — BET: Over/Under (total goals) → Under 4.5 · 87%
 - ⚠️ 12:30 · **Juventus v Torino** (Italy - Serie A) — BET: Over/Under (total goals) → Under 4.5 · 87%
 - ⚠️ 18:00 · **Atalanta v Como** (Italy - Serie A) — BET: Over/Under (total goals) → Under 4.5 · 85%
 - ⚠️ 15:00 · **Lecce v Parma** (Italy - Serie A) — BET: Over/Under (total goals) → Under 3.5 · 84%
@@ -364,11 +343,14 @@ _✅ = passes all checks (same as 'Your bets'); ⚠️ = riskier._
 - ✅ 20:45 · **Rangers v Dundee** — Over/Under (total goals) → Over 1.5 (88%) → ⏳ playing / waiting for result
 - ✅ 20:45 · **St Johnstone v Hearts** — Hearts total goals → Over 0.5 (88%) → ⏳ playing / waiting for result
 - ✅ 20:30 · **Fulham v Arsenal** — Over/Under (total goals) → Under 4.5 (87%) → ⏳ playing / waiting for result
+- ✅ 21:15 · **Ipswich v Chelsea** — Chelsea total goals → Over 0.5 (87%) → ⏳ playing / waiting for result
 - ✅ 20:45 · **Aberdeen v Motherwell** — Over/Under (total goals) → Under 4.5 (86%) → ⏳ playing / waiting for result
+- ✅ 21:15 · **Estoril v Alverca** — Over/Under (total goals) → Under 4.5 (86%) → ⏳ playing / waiting for result
 - ✅ 20:30 · **Newcastle v Nott'm Forest** — Over/Under (total goals) → Under 4.5 (85%) → ⏳ playing / waiting for result
 - ⚠️ 20:30 · **Coventry v Brentford** — Brentford total goals → Over 0.5 (85%) → ⏳ playing / waiting for result
 - ⚠️ 20:45 · **Hibernian v St Mirren** — Over/Under (total goals) → Under 4.5 (85%) → ⏳ playing / waiting for result
 - ⚠️ 20:30 · **Man United v Sunderland** — Man United total goals → Over 0.5 (84%) → ⏳ playing / waiting for result
+- ⚠️ 21:15 · **Aston Villa v Liverpool** — Over/Under (total goals) → Over 1.5 (84%) → ⏳ playing / waiting for result
 - ⚠️ 20:45 · **Kilmarnock v Falkirk** — Over/Under (total goals) → Under 4.5 (82%) → ⏳ playing / waiting for result
 - ⚠️ 20:30 · **Crystal Palace v Bournemouth** — Over/Under (total goals) → Under 4.5 (82%) → ⏳ playing / waiting for result
 
@@ -440,7 +422,7 @@ Results: **11 of 12 bets won** (92%) · ✅ checked bets: **8 of 9 won**
 
 ## 📈 Live track record of best picks
 
-**2148 of 2484 best picks won (86%)** · ✅ 'Your bets' (passed all checks): 757/859 (88%) · 🔒+⭐⭐⭐ picks: 678/756 (90%) · 153 waiting for results
+**2148 of 2484 best picks won (86%)** · ✅ 'Your bets' (passed all checks): 757/859 (88%) · 🔒+⭐⭐⭐ picks: 678/756 (90%) · 154 waiting for results
 Banker 292/324 (90%) · Strong 386/432 (89%) · Good 739/846 (87%) · Fair 731/882 (83%)
 
 **🛡️ Rules for low-odds betting (read every time)**
@@ -453,9 +435,7 @@ Banker 292/324 (90%) · Strong 386/432 (89%) · Good 739/846 (87%) · Fair 731/8
 
 ## 💰 Value bets (where the model beat the bookmaker in testing)
 
-**Wednesday 30 December**
-- 21:15 · Aston Villa v Liverpool (England - Premier League) — **Under 2.5 @ 2.75 (Bet365, edge +12.5%)** — stake 1.8% = 1.79
-- 21:15 · Ipswich v Chelsea (England - Premier League) — **Home Win @ 5.25 (Bet365, edge +10.0%)** — stake 0.6% = 0.59
+No bets this week - the prices are fair. That is normal.
 
 ## 🎯 Strongest best picks (🔒 Banker + ⭐⭐⭐ Strong, same safety checks as 'Your bets'; won ~91% in testing)
 
@@ -516,14 +496,6 @@ Banker 292/324 (90%) · Strong 386/432 (89%) · Good 739/846 (87%) · Fair 731/8
   📝 Open the 'Total goals' (Over/Under) market and choose 'Over 1.5'. You WIN if the match has 2 or more goals in total (both teams added together). You LOSE if it has 0 or 1 goal. Only place it if your bookmaker's odds for this choice are 1.16 or higher.
 
 ## 📅 Every match, day by day
-
-### Wednesday 30 December (3 matches)
-
-| Time | Competition | Match | Advice | Stake | 🎯 Best pick | Predicted | H / D / A % | Over 0.5 / 1.5 / 2.5 / 3.5 / 4.5 / 5.5 / 6.5 % | Under 0.5 / 1.5 / 2.5 / 3.5 / 4.5 / 5.5 / 6.5 % |
-|---|---|---|---|---|---|---|---|---|---|
-| 21:15 | England - Premier League | Aston Villa v Liverpool | **BET Under 2.5 @ 2.75 (Bet365, edge +12.5%)** | 1.8% = 1.79 | ⭐ Over 1.5 goals · 84% · bet at 1.22+ | 1-2 | 36 / 27 / 37 | 94 / 82 / 59 / 37 / 20 / 9 / 4 | 6 / 18 / 41 / 63 / 80 / 91 / 96 |
-| 21:15 | England - Premier League | Ipswich v Chelsea | **BET Home Win @ 5.25 (Bet365, edge +10.0%)** | 0.6% = 0.59 | ⭐⭐ Chelsea to score · 87% · bet at 1.19+ | 1-2 | 21 / 24 / 55 | 95 / 84 / 62 / 39 / 22 / 10 / 4 | 5 / 16 / 38 / 61 / 78 / 90 / 96 |
-| 21:15 | Portugal - Primeira Liga | Estoril v Alverca | NO BET (model not profitable in this league) | - | ⭐⭐ Under 4.5 goals · 86% · bet at 1.20+ | 1-0 | 40 / 25 / 35 | 94 / 76 / 52 / 30 / 14 / 6 / 2 | 6 / 24 / 48 / 70 / 86 / 94 / 98 |
 
 ### Friday 01 January (32 matches)
 
@@ -650,7 +622,7 @@ Banker 292/324 (90%) · Strong 386/432 (89%) · Good 739/846 (87%) · Fair 731/8
 | 20:45 | Italy - Serie A | Milan v Fiorentina | NO BET (model not profitable in this league) | - | ⭐⭐ Under 4.5 goals · 86% · bet at 1.20+ | 1-0 | 54 / 23 / 23 | 94 / 76 / 52 / 30 / 14 / 6 / 2 | 6 / 24 / 48 / 70 / 86 / 94 / 98 |
 | 21:15 | England - Premier League | Sunderland v Liverpool | Odds not out yet: back Liverpool only at 2.24+ (re-check when odds appear) | - | ⭐⭐ Under 4.5 goals · 87% · bet at 1.19+ | 1-2 | 26 / 28 / 46 | 92 / 76 / 50 / 28 / 13 / 6 / 2 | 8 / 24 / 50 / 72 / 87 / 94 / 98 |
 
-### Wednesday 06 January (8 matches)
+### Wednesday 06 January (9 matches)
 
 | Time | Competition | Match | Advice | Stake | 🎯 Best pick | Predicted | H / D / A % | Over 0.5 / 1.5 / 2.5 / 3.5 / 4.5 / 5.5 / 6.5 % | Under 0.5 / 1.5 / 2.5 / 3.5 / 4.5 / 5.5 / 6.5 % |
 |---|---|---|---|---|---|---|---|---|---|
@@ -662,6 +634,7 @@ Banker 292/324 (90%) · Strong 386/432 (89%) · Good 739/846 (87%) · Fair 731/8
 | 20:30 | England - Premier League | Ipswich v Coventry | Odds not out yet: back Ipswich only at 2.61+ (re-check when odds appear) | - | ⭐ Over 1.5 goals · 82% · bet at 1.26+ | 2-1 | 39 / 27 / 34 | 94 / 82 / 58 / 36 / 19 / 9 / 4 | 6 / 18 / 42 / 64 / 81 / 91 / 96 |
 | 20:30 | England - Premier League | Crystal Palace v Chelsea | Odds not out yet: back Chelsea only at 2.46+ (re-check when odds appear) | - | ⭐ Over 1.5 goals · 82% · bet at 1.25+ | 1-2 | 32 / 26 / 42 | 94 / 82 / 59 / 37 / 20 / 9 / 4 | 6 / 18 / 41 / 63 / 80 / 91 / 96 |
 | 20:45 | Italy - Serie A | Lazio v Inter | NO BET (model not profitable in this league) | - | ⭐ Inter to score · 84% · bet at 1.23+ | 1-2 | 30 / 22 / 48 | 96 / 83 / 63 / 41 / 23 / 11 / 5 | 4 / 17 / 37 / 59 / 77 / 89 / 95 |
+| 21:15 | England - Premier League | Leeds v Man City | Odds not out yet: back Man City only at 2.58+ (re-check when odds appear) | - | ⭐⭐ Under 4.5 goals · 87% · bet at 1.19+ | 1-2 | 31 / 29 / 40 | 92 / 76 / 50 / 28 / 13 / 5 / 2 | 8 / 24 / 50 / 72 / 87 / 95 / 98 |
 
 ## ☑️ Before you place any bet
 1. Your bookmaker's odds must be **at least** the price shown (for 🏆 games: at least the 'back only at' price). Lower odds = skip the bet.
