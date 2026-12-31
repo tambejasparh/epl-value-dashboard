@@ -2528,113 +2528,153 @@ Kickoff (UTC),Match day,League,Competition,HomeTeam,AwayTeam,Pick key,Best pick,
 2026-12-30 20:15,2026-12-30,E0,England - Premier League,Aston Villa,Liverpool,O15,⭐ Over 1.5 goals · 84% · bet at 1.22+,84.3,1.22,Fair,below 85%,1.51 - 1.55
 2026-12-30 20:15,2026-12-30,E0,England - Premier League,Ipswich,Chelsea,AS,⭐⭐ Chelsea to score · 87% · bet at 1.19+,86.6,1.19,Good,OK,1.18 - 2.00
 2026-12-30 20:15,2026-12-30,P1,Portugal - Primeira Liga,Estoril,Alverca,U45,⭐⭐ Under 4.5 goals · 86% · bet at 1.20+,85.8,1.2,Good,OK,1.43 - 1.32
-2027-01-01 12:30,2027-01-01,E1,England - Championship,Millwall,Wolves,U45,⭐⭐⭐ Under 4.5 goals · 89% · bet at 1.16+,88.7,1.16,Strong,OK,1.16 - 1.37
-2027-01-01 15:00,2027-01-01,E1,England - Championship,Wrexham,Bolton,HS,⭐ Wrexham to score · 84% · bet at 1.23+,83.5,1.23,Fair,below 85%,1.80 - 1.29
-2027-01-01 15:00,2027-01-01,E1,England - Championship,West Brom,Stoke,U45,🔒 Under 4.5 goals · 91% · bet at 1.13+,91.1,1.13,Banker,OK,1.42 - 0.92
-2027-01-01 15:00,2027-01-01,E1,England - Championship,Watford,QPR,U45,⭐⭐ Under 4.5 goals · 86% · bet at 1.20+,86.1,1.2,Good,no bookmaker odds and below 88%,1.36 - 1.35
-2027-01-01 15:00,2027-01-01,E1,England - Championship,Swansea,Charlton,U45,⭐⭐⭐ Under 4.5 goals · 89% · bet at 1.16+,89.1,1.16,Strong,OK,1.54 - 0.97
-2027-01-01 15:00,2027-01-01,E1,England - Championship,Southampton,Cardiff,HS,🔒 Southampton to score · 91% · bet at 1.14+,90.7,1.14,Banker,OK,2.37 - 1.46
-2027-01-01 15:00,2027-01-01,E1,England - Championship,Norwich,Lincoln,U45,⭐ Under 4.5 goals · 85% · bet at 1.22+,84.6,1.22,Fair,below 85%,1.83 - 0.97
-2027-01-01 15:00,2027-01-01,E1,England - Championship,Middlesbrough,Preston,HS,⭐⭐ Middlesbrough to score · 85% · bet at 1.20+,85.5,1.2,Good,no bookmaker odds and below 88%,1.93 - 0.88
-2027-01-01 15:00,2027-01-01,E1,England - Championship,Derby,Blackburn,U45,🔒 Under 4.5 goals · 91% · bet at 1.13+,91.0,1.13,Banker,OK,1.27 - 1.08
-2027-01-01 15:00,2027-01-01,E1,England - Championship,Bristol City,West Ham,AS,⭐ West Ham to score · 84% · bet at 1.22+,84.4,1.22,Fair,below 85%,1.15 - 1.86
-2027-01-01 15:00,2027-01-01,E1,England - Championship,Birmingham,Portsmouth,U45,⭐⭐ Under 4.5 goals · 87% · bet at 1.19+,86.6,1.19,Good,no bookmaker odds and below 88%,1.67 - 1.01
-2027-01-01 15:00,2027-01-01,E2,England - League One,Blackpool,Doncaster,U45,⭐⭐⭐ Under 4.5 goals · 88% · bet at 1.17+,88.2,1.17,Strong,OK,1.38 - 1.19
-2027-01-01 15:00,2027-01-01,E2,England - League One,Barnsley,Notts County,U45,🔒 Under 4.5 goals · 90% · bet at 1.14+,90.2,1.14,Banker,OK,1.12 - 1.29
-2027-01-01 15:00,2027-01-01,E2,England - League One,Bromley,Stevenage,U35,⭐ Under 3.5 goals · 82% · bet at 1.26+,81.7,1.26,Fair,below 85%,0.88 - 1.33
-2027-01-01 15:00,2027-01-01,E2,England - League One,Leyton Orient,Oxford,U45,⭐⭐ Under 4.5 goals · 85% · bet at 1.21+,85.1,1.21,Good,no bookmaker odds and below 88%,1.38 - 1.40
-2027-01-01 15:00,2027-01-01,E2,England - League One,AFC Wimbledon,Peterboro,U45,⭐⭐ Under 4.5 goals · 85% · bet at 1.20+,85.5,1.2,Good,no bookmaker odds and below 88%,1.31 - 1.44
-2027-01-01 15:00,2027-01-01,E2,England - League One,Sheffield Weds,Huddersfield,U45,⭐ Under 4.5 goals · 83% · bet at 1.24+,82.9,1.24,Fair,below 85%,1.49 - 1.43
-2027-01-01 15:00,2027-01-01,E2,England - League One,Reading,Milton Keynes Dons,O15,⭐ Over 1.5 goals · 81% · bet at 1.26+,81.4,1.26,Fair,below 85%,1.60 - 1.47
-2027-01-01 15:00,2027-01-01,E2,England - League One,Wigan,Bradford,U35,⭐⭐ Under 3.5 goals · 86% · bet at 1.20+,85.7,1.2,Good,no bookmaker odds and below 88%,0.90 - 1.10
-2027-01-01 15:00,2027-01-01,E2,England - League One,Wycombe,Leicester,U45,⭐ Under 4.5 goals · 82% · bet at 1.26+,81.7,1.26,Fair,below 85%,1.57 - 1.42
-2027-01-01 15:00,2027-01-01,E3,England - League Two,York,Salford,U45,⭐ Under 4.5 goals · 83% · bet at 1.24+,83.3,1.24,Fair,below 85%,1.57 - 1.32
-2027-01-01 15:00,2027-01-01,E3,England - League Two,Walsall,Cheltenham,HS,⭐⭐ Walsall to score · 86% · bet at 1.20+,85.8,1.2,Good,no bookmaker odds and below 88%,1.95 - 1.00
-2027-01-01 15:00,2027-01-01,E3,England - League Two,Rochdale,Chesterfield,U45,⭐ Under 4.5 goals · 83% · bet at 1.24+,82.9,1.24,Fair,below 85%,1.15 - 1.77
-2027-01-01 15:00,2027-01-01,E3,England - League Two,Port Vale,Fleetwood Town,U45,🔒 Under 4.5 goals · 90% · bet at 1.14+,90.2,1.14,Banker,OK,1.46 - 0.96
-2027-01-01 15:00,2027-01-01,E3,England - League Two,Newport County,Barnet,U45,⭐ Under 4.5 goals · 85% · bet at 1.21+,85.0,1.21,Fair,below 85%,1.18 - 1.61
-2027-01-01 15:00,2027-01-01,E3,England - League Two,Grimsby,Tranmere,HS,⭐⭐ Grimsby to score · 85% · bet at 1.21+,85.1,1.21,Good,no bookmaker odds and below 88%,1.90 - 1.01
-2027-01-01 15:00,2027-01-01,E3,England - League Two,Swindon,Crawley Town,U45,⭐ Under 4.5 goals · 85% · bet at 1.21+,84.8,1.21,Fair,below 85%,1.73 - 1.07
-2027-01-01 15:00,2027-01-01,E3,England - League Two,Crewe,Oldham,U45,⭐⭐⭐ Under 4.5 goals · 89% · bet at 1.15+,89.5,1.15,Strong,OK,1.28 - 1.19
-2027-01-01 15:00,2027-01-01,E3,England - League Two,Colchester,Rotherham,U45,⭐ Under 4.5 goals · 85% · bet at 1.22+,84.5,1.22,Fair,below 85%,1.69 - 1.12
-2027-01-01 15:00,2027-01-01,E3,England - League Two,Accrington,Shrewsbury,U45,⭐⭐⭐ Under 4.5 goals · 89% · bet at 1.16+,88.7,1.16,Strong,OK,1.51 - 1.02
-2027-01-01 17:30,2027-01-01,E1,England - Championship,Burnley,Sheffield United,U45,⭐⭐ Under 4.5 goals · 87% · bet at 1.18+,87.0,1.18,Good,no bookmaker odds and below 88%,1.37 - 1.29
-2027-01-01 20:00,2027-01-01,E0,England - Premier League,Leeds,Everton,U45,🔒 Under 4.5 goals · 90% · bet at 1.14+,90.3,1.14,Banker,OK,1.47 - 0.94
-2027-01-02 11:30,2027-01-02,I1,Italy - Serie A,Cagliari,Genoa,U35,⭐ Under 3.5 goals · 83% · bet at 1.24+,82.8,1.24,Fair,below 85%,1.12 - 1.04
-2027-01-02 12:30,2027-01-02,E0,England - Premier League,Brighton,Man United,HS,⭐ Brighton to score · 85% · bet at 1.22+,84.7,1.22,Fair,below 85%,1.88 - 1.28
-2027-01-02 12:30,2027-01-02,SC0,Scotland - Premiership,Dundee,Dundee United,U45,⭐ Under 4.5 goals · 83% · bet at 1.24+,82.9,1.24,Fair,below 85%,1.43 - 1.48
-2027-01-02 13:00,2027-01-02,SP1,Spain - La Liga,Vallecano,Ath Madrid,U45,⭐⭐ Under 4.5 goals · 86% · bet at 1.20+,86.0,1.2,Good,no bookmaker odds and below 88%,1.19 - 1.53
-2027-01-02 14:00,2027-01-02,I1,Italy - Serie A,Fiorentina,Lazio,U45,⭐⭐ Under 4.5 goals · 85% · bet at 1.21+,85.2,1.21,Good,no bookmaker odds and below 88%,1.25 - 1.52
-2027-01-02 14:00,2027-01-02,I1,Italy - Serie A,Torino,Venezia,U45,⭐⭐⭐ Under 4.5 goals · 88% · bet at 1.16+,88.5,1.16,Strong,OK,1.46 - 1.09
-2027-01-02 15:00,2027-01-02,E0,England - Premier League,Sunderland,Hull,U45,🔒 Under 4.5 goals · 92% · bet at 1.13+,91.5,1.13,Banker,OK,1.22 - 1.09
-2027-01-02 15:00,2027-01-02,E0,England - Premier League,Nott'm Forest,Fulham,U45,⭐⭐ Under 4.5 goals · 88% · bet at 1.17+,88.0,1.17,Good,no bookmaker odds and below 88%,1.51 - 1.07
-2027-01-02 15:00,2027-01-02,E0,England - Premier League,Liverpool,Coventry,1X,⭐⭐⭐ Liverpool or draw · 90% · bet at 1.15+,89.5,1.15,Strong,OK,2.63 - 0.95
-2027-01-02 15:00,2027-01-02,E0,England - Premier League,Brentford,Crystal Palace,HS,⭐ Brentford to score · 85% · bet at 1.21+,84.9,1.21,Fair,below 85%,1.89 - 1.17
-2027-01-02 15:00,2027-01-02,E0,England - Premier League,Arsenal,Ipswich,12,⭐ Arsenal or Ipswich (no draw) · 84% · bet at 1.22+,84.3,1.22,Fair,below 85%,2.54 - 0.63
-2027-01-02 15:00,2027-01-02,E2,England - League One,Stockport,Burton,HS,⭐⭐ Stockport to score · 86% · bet at 1.20+,86.0,1.2,Good,no bookmaker odds and below 88%,1.96 - 0.84
-2027-01-02 15:00,2027-01-02,E2,England - League One,Plymouth,Luton,U45,⭐ Under 4.5 goals · 81% · bet at 1.27+,80.9,1.27,Fair,below 85%,1.47 - 1.57
-2027-01-02 15:00,2027-01-02,E2,England - League One,Cambridge,Mansfield,U45,⭐⭐ Under 4.5 goals · 88% · bet at 1.18+,87.6,1.18,Good,no bookmaker odds and below 88%,1.31 - 1.30
-2027-01-02 15:00,2027-01-02,E3,England - League Two,Gillingham,Exeter,U35,⭐⭐ Under 3.5 goals · 86% · bet at 1.19+,86.4,1.19,Good,no bookmaker odds and below 88%,1.05 - 0.91
-2027-01-02 15:00,2027-01-02,E3,England - League Two,Northampton,Bristol Rvs,U35,⭐⭐ Under 3.5 goals · 86% · bet at 1.20+,86.1,1.2,Good,no bookmaker odds and below 88%,0.99 - 0.99
-2027-01-02 15:00,2027-01-02,SC0,Scotland - Premiership,Falkirk,Hibernian,U45,⭐⭐ Under 4.5 goals · 88% · bet at 1.17+,87.7,1.17,Good,no bookmaker odds and below 88%,1.30 - 1.30
-2027-01-02 15:00,2027-01-02,SC0,Scotland - Premiership,Hearts,Kilmarnock,HS,🔒 Hearts to score · 90% · bet at 1.14+,90.5,1.14,Banker,OK,2.35 - 0.97
-2027-01-02 15:00,2027-01-02,SC0,Scotland - Premiership,Motherwell,St Johnstone,U45,⭐ Under 4.5 goals · 84% · bet at 1.23+,83.8,1.23,Fair,below 85%,1.78 - 1.08
+2027-01-01 12:30,2027-01-01,E1,England - Championship,Millwall,Wolves,U45,⭐⭐ Under 4.5 goals · 88% · bet at 1.17+,87.7,1.17,Good,OK,1.16 - 1.37
+2027-01-01 15:00,2027-01-01,E1,England - Championship,Watford,QPR,U45,⭐⭐ Under 4.5 goals · 86% · bet at 1.20+,85.6,1.2,Good,OK,1.36 - 1.35
+2027-01-01 15:00,2027-01-01,E1,England - Championship,Swansea,Charlton,U45,⭐⭐ Under 4.5 goals · 86% · bet at 1.20+,85.7,1.2,Good,OK,1.54 - 0.97
+2027-01-01 15:00,2027-01-01,E1,England - Championship,Southampton,Cardiff,HS,⭐⭐⭐ Southampton to score · 89% · bet at 1.15+,89.4,1.15,Strong,OK,2.37 - 1.46
+2027-01-01 15:00,2027-01-01,E1,England - Championship,Norwich,Lincoln,HS,⭐ Norwich to score · 84% · bet at 1.22+,84.5,1.22,Fair,below 85%,1.83 - 0.97
+2027-01-01 15:00,2027-01-01,E1,England - Championship,Derby,Blackburn,U45,⭐⭐⭐ Under 4.5 goals · 89% · bet at 1.16+,88.9,1.16,Strong,OK,1.27 - 1.08
+2027-01-01 15:00,2027-01-01,E1,England - Championship,Bristol City,West Ham,AS,⭐ West Ham to score · 84% · bet at 1.22+,84.2,1.22,Fair,below 85%,1.15 - 1.86
+2027-01-01 15:00,2027-01-01,E1,England - Championship,Birmingham,Portsmouth,U45,⭐⭐ Under 4.5 goals · 87% · bet at 1.18+,87.4,1.18,Good,OK,1.67 - 1.01
+2027-01-01 15:00,2027-01-01,E1,England - Championship,West Brom,Stoke,U45,🔒 Under 4.5 goals · 90% · bet at 1.14+,90.2,1.14,Banker,OK,1.42 - 0.92
+2027-01-01 15:00,2027-01-01,E1,England - Championship,Middlesbrough,Preston,HS,⭐⭐⭐ Middlesbrough to score · 88% · bet at 1.16+,88.5,1.16,Strong,OK,1.93 - 0.88
+2027-01-01 15:00,2027-01-01,E1,England - Championship,Wrexham,Bolton,U45,⭐ Under 4.5 goals · 84% · bet at 1.22+,84.1,1.22,Fair,below 85%,1.80 - 1.29
+2027-01-01 15:00,2027-01-01,E2,England - League One,Blackpool,Doncaster,U45,⭐⭐ Under 4.5 goals · 86% · bet at 1.20+,85.8,1.2,Good,OK,1.38 - 1.19
+2027-01-01 15:00,2027-01-01,E2,England - League One,Barnsley,Notts County,U45,⭐⭐ Under 4.5 goals · 87% · bet at 1.19+,86.8,1.19,Good,OK,1.12 - 1.29
+2027-01-01 15:00,2027-01-01,E2,England - League One,Reading,Milton Keynes Dons,HS,⭐ Reading to score · 82% · bet at 1.26+,81.6,1.26,Fair,below 85%,1.60 - 1.47
+2027-01-01 15:00,2027-01-01,E2,England - League One,Sheffield Weds,Huddersfield,U45,⭐ Under 4.5 goals · 83% · bet at 1.24+,83.1,1.24,Fair,below 85%,1.49 - 1.43
+2027-01-01 15:00,2027-01-01,E2,England - League One,Wigan,Bradford,U35,⭐ Under 3.5 goals · 81% · bet at 1.26+,81.5,1.26,Fair,below 85%,0.90 - 1.10
+2027-01-01 15:00,2027-01-01,E2,England - League One,Wycombe,Leicester,U45,⭐ Under 4.5 goals · 81% · bet at 1.27+,81.2,1.27,Fair,below 85%,1.57 - 1.42
+2027-01-01 15:00,2027-01-01,E2,England - League One,AFC Wimbledon,Peterboro,U45,⭐ Under 4.5 goals · 84% · bet at 1.22+,84.5,1.22,Fair,below 85%,1.31 - 1.44
+2027-01-01 15:00,2027-01-01,E2,England - League One,Bromley,Stevenage,U45,🔒 Under 4.5 goals · 91% · bet at 1.13+,91.0,1.13,Banker,OK,0.88 - 1.33
+2027-01-01 15:00,2027-01-01,E2,England - League One,Leyton Orient,Oxford,U45,⭐ Under 4.5 goals · 84% · bet at 1.22+,84.5,1.22,Fair,below 85%,1.38 - 1.40
+2027-01-01 15:00,2027-01-01,E3,England - League Two,Port Vale,Fleetwood Town,U45,⭐⭐⭐ Under 4.5 goals · 90% · bet at 1.15+,89.8,1.15,Strong,OK,1.46 - 0.96
+2027-01-01 15:00,2027-01-01,E3,England - League Two,Rochdale,Chesterfield,AS,⭐ Chesterfield to score · 85% · bet at 1.22+,84.8,1.22,Fair,below 85%,1.15 - 1.77
+2027-01-01 15:00,2027-01-01,E3,England - League Two,York,Salford,U45,⭐ Under 4.5 goals · 82% · bet at 1.26+,81.6,1.26,Fair,below 85%,1.57 - 1.32
+2027-01-01 15:00,2027-01-01,E3,England - League Two,Grimsby,Tranmere,HS,⭐⭐ Grimsby to score · 85% · bet at 1.21+,85.4,1.21,Good,OK,1.90 - 1.01
+2027-01-01 15:00,2027-01-01,E3,England - League Two,Walsall,Cheltenham,HS,⭐⭐ Walsall to score · 87% · bet at 1.19+,86.5,1.19,Good,OK,1.95 - 1.00
+2027-01-01 15:00,2027-01-01,E3,England - League Two,Colchester,Rotherham,U45,⭐⭐ Under 4.5 goals · 86% · bet at 1.19+,86.4,1.19,Good,OK,1.69 - 1.12
+2027-01-01 15:00,2027-01-01,E3,England - League Two,Accrington,Shrewsbury,U45,⭐⭐⭐ Under 4.5 goals · 88% · bet at 1.16+,88.5,1.16,Strong,OK,1.51 - 1.02
+2027-01-01 15:00,2027-01-01,E3,England - League Two,Crewe,Oldham,U45,⭐⭐ Under 4.5 goals · 87% · bet at 1.18+,87.3,1.18,Good,OK,1.28 - 1.19
+2027-01-01 15:00,2027-01-01,E3,England - League Two,Newport County,Barnet,U45,⭐⭐ Under 4.5 goals · 85% · bet at 1.21+,85.5,1.21,Good,OK,1.18 - 1.61
+2027-01-01 15:00,2027-01-01,E3,England - League Two,Swindon,Crawley Town,U45,⭐ Under 4.5 goals · 85% · bet at 1.22+,84.5,1.22,Fair,below 85%,1.73 - 1.07
+2027-01-01 17:30,2027-01-01,E1,England - Championship,Burnley,Sheffield United,U45,⭐⭐ Under 4.5 goals · 87% · bet at 1.19+,86.9,1.19,Good,OK,1.37 - 1.29
+2027-01-01 20:00,2027-01-01,E0,England - Premier League,Leeds,Everton,U45,⭐⭐⭐ Under 4.5 goals · 89% · bet at 1.15+,89.2,1.15,Strong,OK,1.47 - 0.94
+2027-01-02 11:30,2027-01-02,I1,Italy - Serie A,Cagliari,Genoa,U35,⭐ Under 3.5 goals · 82% · bet at 1.25+,82.5,1.25,Fair,below 85%,1.12 - 1.04
+2027-01-02 12:30,2027-01-02,E0,England - Premier League,Brighton,Man United,HS,⭐⭐ Brighton to score · 85% · bet at 1.21+,85.1,1.21,Good,OK,1.88 - 1.28
+2027-01-02 12:30,2027-01-02,SC0,Scotland - Premiership,Dundee,Dundee United,U45,⭐ Under 4.5 goals · 83% · bet at 1.25+,82.6,1.25,Fair,below 85%,1.43 - 1.48
+2027-01-02 13:00,2027-01-02,EC,England - National League,Wealdstone,Aldershot,HS,⭐ Wealdstone to score · 84% · bet at 1.22+,84.3,1.22,Fair,below 85%,1.82 - 1.45
+2027-01-02 13:00,2027-01-02,SP1,Spain - La Liga,Vallecano,Ath Madrid,U45,⭐ Under 4.5 goals · 85% · bet at 1.21+,84.8,1.21,Fair,below 85%,1.19 - 1.53
+2027-01-02 13:00,2027-01-02,SP2,Spain - Segunda Division,Eibar,Sociedad B,U45,⭐⭐ Under 4.5 goals · 86% · bet at 1.20+,86.2,1.2,Good,OK,1.66 - 0.88
+2027-01-02 14:00,2027-01-02,I1,Italy - Serie A,Fiorentina,Lazio,U45,⭐ Under 4.5 goals · 83% · bet at 1.24+,83.1,1.24,Fair,below 85%,1.25 - 1.52
+2027-01-02 14:00,2027-01-02,I1,Italy - Serie A,Torino,Venezia,U45,⭐⭐⭐ Under 4.5 goals · 88% · bet at 1.16+,88.4,1.16,Strong,OK,1.46 - 1.09
+2027-01-02 15:00,2027-01-02,E0,England - Premier League,Arsenal,Ipswich,12,⭐⭐ Arsenal or Ipswich (no draw) · 85% · bet at 1.21+,85.3,1.21,Good,OK,2.54 - 0.63
+2027-01-02 15:00,2027-01-02,E0,England - Premier League,Nott'm Forest,Fulham,U45,⭐⭐⭐ Under 4.5 goals · 88% · bet at 1.17+,88.0,1.17,Strong,OK,1.51 - 1.07
+2027-01-02 15:00,2027-01-02,E0,England - Premier League,Liverpool,Coventry,1X,🔒 Liverpool or draw · 91% · bet at 1.14+,90.7,1.14,Banker,OK,2.63 - 0.95
+2027-01-02 15:00,2027-01-02,E0,England - Premier League,Brentford,Crystal Palace,HS,⭐⭐ Brentford to score · 86% · bet at 1.19+,86.2,1.19,Good,OK,1.89 - 1.17
+2027-01-02 15:00,2027-01-02,E0,England - Premier League,Sunderland,Hull,U45,🔒 Under 4.5 goals · 91% · bet at 1.13+,90.9,1.13,Banker,OK,1.22 - 1.09
+2027-01-02 15:00,2027-01-02,E2,England - League One,Cambridge,Mansfield,U45,⭐⭐ Under 4.5 goals · 87% · bet at 1.19+,86.8,1.19,Good,OK,1.31 - 1.30
+2027-01-02 15:00,2027-01-02,E2,England - League One,Stockport,Burton,HS,⭐⭐⭐ Stockport to score · 89% · bet at 1.16+,88.8,1.16,Strong,OK,1.96 - 0.84
+2027-01-02 15:00,2027-01-02,E2,England - League One,Plymouth,Luton,AS,⭐ Luton to score · 81% · bet at 1.27+,81.3,1.27,Fair,below 85%,1.47 - 1.57
+2027-01-02 15:00,2027-01-02,E3,England - League Two,Gillingham,Exeter,U35,⭐ Under 3.5 goals · 81% · bet at 1.27+,81.0,1.27,Fair,below 85%,1.05 - 0.91
+2027-01-02 15:00,2027-01-02,E3,England - League Two,Northampton,Bristol Rvs,U35,⭐ Under 3.5 goals · 82% · bet at 1.26+,82.1,1.26,Fair,below 85%,0.99 - 0.99
+2027-01-02 15:00,2027-01-02,EC,England - National League,Sutton,Harrogate,U45,⭐ Under 4.5 goals · 84% · bet at 1.23+,83.5,1.23,Fair,below 85%,1.12 - 1.91
+2027-01-02 15:00,2027-01-02,EC,England - National League,Woking,Scunthorpe,HS,⭐ Woking to score · 84% · bet at 1.23+,83.6,1.23,Fair,below 85%,1.74 - 1.32
+2027-01-02 15:00,2027-01-02,EC,England - National League,Altrincham,Yeovil,U45,⭐ Under 4.5 goals · 85% · bet at 1.22+,84.6,1.22,Fair,below 85%,1.45 - 1.20
+2027-01-02 15:00,2027-01-02,EC,England - National League,Fylde,Boreham Wood,AS,⭐⭐⭐ Boreham Wood to score · 89% · bet at 1.16+,88.8,1.16,Strong,OK,1.36 - 2.18
+2027-01-02 15:00,2027-01-02,EC,England - National League,Carlisle,Solihull,HS,🔒 Carlisle to score · 91% · bet at 1.14+,90.6,1.14,Banker,OK,2.46 - 1.10
+2027-01-02 15:00,2027-01-02,EC,England - National League,Tamworth,Gateshead,HS,⭐⭐ Tamworth to score · 86% · bet at 1.20+,85.8,1.2,Good,OK,1.95 - 1.26
+2027-01-02 15:00,2027-01-02,EC,England - National League,Hornchurch,Hartlepool,U45,⭐⭐ Under 4.5 goals · 88% · bet at 1.17+,87.9,1.17,Good,OK,1.13 - 1.32
+2027-01-02 15:00,2027-01-02,EC,England - National League,Worthing,Kidderminster,HS,⭐ Worthing to score · 82% · bet at 1.25+,82.2,1.25,Fair,below 85%,1.75 - 1.28
+2027-01-02 15:00,2027-01-02,EC,England - National League,Forest Green,Barrow,U45,⭐ Under 4.5 goals · 83% · bet at 1.25+,82.6,1.25,Fair,below 85%,1.63 - 1.23
+2027-01-02 15:00,2027-01-02,EC,England - National League,Halifax,Southend,U45,⭐ Under 4.5 goals · 81% · bet at 1.27+,80.9,1.27,Fair,below 85%,1.41 - 1.51
+2027-01-02 15:00,2027-01-02,EC,England - National League,Boston Utd,Eastleigh,U45,⭐ Under 4.5 goals · 84% · bet at 1.23+,83.5,1.23,Fair,below 85%,1.59 - 1.24
+2027-01-02 15:00,2027-01-02,SC1,Scotland - Championship,Inverness C,Dunfermline,U45,🔒 Under 4.5 goals · 91% · bet at 1.13+,90.8,1.13,Banker,OK,1.20 - 0.99
+2027-01-02 15:00,2027-01-02,SC1,Scotland - Championship,Morton,Livingston,U45,⭐⭐ Under 4.5 goals · 86% · bet at 1.19+,86.3,1.19,Good,OK,1.05 - 1.50
+2027-01-02 15:00,2027-01-02,SC1,Scotland - Championship,Queens Park,Ayr,U45,⭐⭐⭐ Under 4.5 goals · 89% · bet at 1.16+,88.6,1.16,Strong,OK,1.02 - 1.37
+2027-01-02 15:00,2027-01-02,SC1,Scotland - Championship,Raith Rvs,Arbroath,U45,🔒 Under 4.5 goals · 90% · bet at 1.14+,90.2,1.14,Banker,OK,1.43 - 0.88
+2027-01-02 15:00,2027-01-02,SC1,Scotland - Championship,Stenhousemuir,Partick,U45,⭐⭐ Under 4.5 goals · 86% · bet at 1.19+,86.5,1.19,Good,OK,1.06 - 1.46
+2027-01-02 15:00,2027-01-02,SC2,Scotland - League One,Queen of Sth,Alloa,O15,⭐ Over 1.5 goals · 83% · bet at 1.24+,82.9,1.24,Fair,below 85%,1.48 - 1.55
+2027-01-02 15:00,2027-01-02,SC2,Scotland - League One,Airdrie Utd,East Kilbride,U45,⭐ Under 4.5 goals · 82% · bet at 1.25+,82.4,1.25,Fair,below 85%,1.11 - 1.53
+2027-01-02 15:00,2027-01-02,SC2,Scotland - League One,Montrose,Cove Rangers,U45,⭐ Under 4.5 goals · 82% · bet at 1.26+,82.0,1.26,Fair,below 85%,1.32 - 1.55
+2027-01-02 15:00,2027-01-02,SC2,Scotland - League One,East Fife,Hamilton,U45,⭐⭐⭐ Under 4.5 goals · 89% · bet at 1.16+,88.6,1.16,Strong,OK,0.91 - 1.53
+2027-01-02 15:00,2027-01-02,SC2,Scotland - League One,Peterhead,Ross County,AS,🔒 Ross County to score · 91% · bet at 1.13+,90.8,1.13,Banker,OK,0.71 - 2.45
+2027-01-02 15:00,2027-01-02,SC3,Scotland - League Two,Stirling,Dumbarton,O15,⭐ Over 1.5 goals · 83% · bet at 1.25+,82.6,1.25,Fair,below 85%,1.73 - 1.46
+2027-01-02 15:00,2027-01-02,SC3,Scotland - League Two,Clyde,Stranraer,U45,⭐ Under 4.5 goals · 81% · bet at 1.27+,81.3,1.27,Fair,below 85%,1.61 - 1.32
+2027-01-02 15:00,2027-01-02,SC3,Scotland - League Two,Forfar,Kelty Hearts,U45,⭐ Under 4.5 goals · 85% · bet at 1.22+,84.7,1.22,Fair,below 85%,1.54 - 1.20
+2027-01-02 15:00,2027-01-02,SC3,Scotland - League Two,Edinburgh City,Elgin,O15,⭐ Over 1.5 goals · 82% · bet at 1.25+,82.4,1.25,Fair,below 85%,1.62 - 1.61
+2027-01-02 15:00,2027-01-02,SC3,Scotland - League Two,Annan Athletic,Spartans,U45,⭐ Under 4.5 goals · 83% · bet at 1.25+,82.5,1.25,Fair,below 85%,1.30 - 1.64
+2027-01-02 15:00,2027-01-02,SC0,Scotland - Premiership,Falkirk,Hibernian,U45,⭐⭐ Under 4.5 goals · 86% · bet at 1.19+,86.5,1.19,Good,OK,1.30 - 1.30
+2027-01-02 15:00,2027-01-02,SC0,Scotland - Premiership,Hearts,Kilmarnock,HS,🔒 Hearts to score · 91% · bet at 1.13+,91.3,1.13,Banker,OK,2.35 - 0.97
+2027-01-02 15:00,2027-01-02,SC0,Scotland - Premiership,Motherwell,St Johnstone,U45,⭐ Under 4.5 goals · 85% · bet at 1.22+,84.5,1.22,Fair,below 85%,1.78 - 1.08
 2027-01-02 15:15,2027-01-02,SP1,Spain - La Liga,Levante,Valencia,U45,⭐⭐⭐ Under 4.5 goals · 88% · bet at 1.17+,88.3,1.17,Strong,OK,1.37 - 1.19
-2027-01-02 16:00,2027-01-02,F1,France - Ligue 1,Brest,Marseille,O15,⭐ Over 1.5 goals · 84% · bet at 1.23+,84.0,1.23,Fair,below 85%,1.56 - 1.72
-2027-01-02 17:00,2027-01-02,I1,Italy - Serie A,Roma,Frosinone,12,⭐ Roma or Frosinone (no draw) · 83% · bet at 1.24+,83.1,1.24,Fair,below 85%,2.75 - 1.57
-2027-01-02 17:30,2027-01-02,E0,England - Premier League,Bournemouth,Aston Villa,O15,⭐ Over 1.5 goals · 82% · bet at 1.25+,82.4,1.25,Fair,below 85%,1.69 - 1.38
-2027-01-02 17:30,2027-01-02,SP1,Spain - La Liga,Sociedad,Osasuna,U45,⭐ Under 4.5 goals · 83% · bet at 1.24+,82.8,1.24,Fair,below 85%,1.72 - 1.20
-2027-01-02 18:00,2027-01-02,F2,France - Ligue 2,Clermont,Pau FC,U45,⭐⭐ Under 4.5 goals · 87% · bet at 1.18+,87.0,1.18,Good,no bookmaker odds and below 88%,1.29 - 1.37
-2027-01-02 18:00,2027-01-02,F2,France - Ligue 2,Dijon,Nantes,U45,⭐⭐⭐ Under 4.5 goals · 88% · bet at 1.17+,88.4,1.17,Strong,OK,1.36 - 1.19
-2027-01-02 18:00,2027-01-02,F2,France - Ligue 2,Dunkerque,Boulogne,U45,⭐⭐⭐ Under 4.5 goals · 88% · bet at 1.16+,88.4,1.16,Strong,OK,1.48 - 1.07
-2027-01-02 18:00,2027-01-02,F2,France - Ligue 2,Grenoble,Sochaux,U35,⭐ Under 3.5 goals · 84% · bet at 1.23+,84.1,1.23,Fair,below 85%,1.14 - 0.95
-2027-01-02 18:00,2027-01-02,F2,France - Ligue 2,Rodez,Red Star,U45,⭐ Under 4.5 goals · 84% · bet at 1.22+,84.4,1.22,Fair,below 85%,1.48 - 1.35
-2027-01-02 19:45,2027-01-02,I1,Italy - Serie A,Monza,Milan,U45,⭐ Under 4.5 goals · 84% · bet at 1.23+,83.5,1.23,Fair,below 85%,1.12 - 1.76
-2027-01-02 20:00,2027-01-02,F1,France - Ligue 1,Monaco,Nice,HS,⭐ Monaco to score · 85% · bet at 1.22+,84.6,1.22,Fair,below 85%,1.87 - 1.24
-2027-01-02 20:00,2027-01-02,F1,France - Ligue 1,Toulouse,Angers,U45,⭐⭐ Under 4.5 goals · 87% · bet at 1.18+,87.1,1.18,Good,no bookmaker odds and below 88%,1.84 - 0.80
-2027-01-02 20:00,2027-01-02,F1,France - Ligue 1,Lorient,Auxerre,U45,⭐⭐⭐ Under 4.5 goals · 89% · bet at 1.16+,88.9,1.16,Strong,OK,1.61 - 0.91
-2027-01-02 20:00,2027-01-02,SP1,Spain - La Liga,Espanol,Barcelona,AS,🔒 Barcelona to score · 90% · bet at 1.14+,90.5,1.14,Banker,OK,0.98 - 2.35
-2027-01-02 20:30,2027-01-02,P1,Portugal - Primeira Liga,Sp Lisbon,Santa Clara,U45,⭐⭐ Under 4.5 goals · 86% · bet at 1.19+,86.3,1.19,Good,no bookmaker odds and below 88%,1.90 - 0.80
-2027-01-03 11:30,2027-01-03,I1,Italy - Serie A,Inter,Sassuolo,O15,⭐⭐⭐ Over 1.5 goals · 90% · bet at 1.15+,89.8,1.15,Strong,OK,2.86 - 1.02
-2027-01-03 12:00,2027-01-03,SC0,Scotland - Premiership,Rangers,Celtic,O15,⭐ Over 1.5 goals · 83% · bet at 1.24+,82.8,1.24,Fair,below 85%,1.67 - 1.54
-2027-01-03 13:00,2027-01-03,SP1,Spain - La Liga,Villarreal,Sevilla,HS,⭐ Villarreal to score · 84% · bet at 1.23+,84.0,1.23,Fair,below 85%,1.83 - 1.06
-2027-01-03 14:00,2027-01-03,E0,England - Premier League,Chelsea,Newcastle,O15,⭐ Over 1.5 goals · 83% · bet at 1.24+,82.8,1.24,Fair,below 85%,1.74 - 1.37
-2027-01-03 14:00,2027-01-03,F1,France - Ligue 1,Le Mans,Lyon,U45,⭐ Under 4.5 goals · 84% · bet at 1.23+,83.6,1.23,Fair,below 85%,1.34 - 1.53
-2027-01-03 14:00,2027-01-03,I1,Italy - Serie A,Udinese,Atalanta,U45,⭐ Under 4.5 goals · 83% · bet at 1.24+,83.0,1.24,Fair,below 85%,1.25 - 1.66
-2027-01-03 14:00,2027-01-03,I1,Italy - Serie A,Como,Lecce,U45,⭐⭐⭐ Under 4.5 goals · 89% · bet at 1.16+,88.6,1.16,Strong,OK,1.86 - 0.68
-2027-01-03 14:30,2027-01-03,SC0,Scotland - Premiership,St Mirren,Aberdeen,U45,⭐⭐⭐ Under 4.5 goals · 89% · bet at 1.16+,88.6,1.16,Strong,OK,1.38 - 1.17
-2027-01-03 15:15,2027-01-03,SP1,Spain - La Liga,Real Madrid,Getafe,HS,⭐⭐⭐ Real Madrid to score · 89% · bet at 1.16+,88.5,1.16,Strong,OK,2.17 - 0.53
-2027-01-03 15:30,2027-01-03,P1,Portugal - Primeira Liga,Moreirense,Academico Viseu,U45,⭐⭐ Under 4.5 goals · 86% · bet at 1.20+,86.1,1.2,Good,no bookmaker odds and below 88%,1.34 - 1.37
-2027-01-03 16:15,2027-01-03,F1,France - Ligue 1,Lille,Strasbourg,U45,⭐⭐ Under 4.5 goals · 86% · bet at 1.20+,86.0,1.2,Good,no bookmaker odds and below 88%,1.62 - 1.09
-2027-01-03 16:15,2027-01-03,F1,France - Ligue 1,Paris FC,Le Havre,U45,⭐⭐ Under 4.5 goals · 87% · bet at 1.19+,86.7,1.19,Good,no bookmaker odds and below 88%,1.81 - 0.86
-2027-01-03 16:30,2027-01-03,E0,England - Premier League,Man City,Tottenham,HS,⭐ Man City to score · 85% · bet at 1.21+,84.9,1.21,Fair,below 85%,1.89 - 0.97
-2027-01-03 17:00,2027-01-03,I1,Italy - Serie A,Parma,Napoli,X2,⭐ Napoli or draw · 82% · bet at 1.26+,82.0,1.26,Fair,below 85%,0.72 - 1.52
-2027-01-03 17:30,2027-01-03,SP1,Spain - La Liga,Santander,Ath Bilbao,AS,⭐⭐ Ath Bilbao to score · 87% · bet at 1.19+,86.6,1.19,Good,no bookmaker odds and below 88%,1.41 - 2.01
-2027-01-03 17:30,2027-01-03,SP1,Spain - La Liga,Malaga,Elche,U45,⭐ Under 4.5 goals · 84% · bet at 1.23+,84.0,1.23,Fair,below 85%,1.29 - 1.56
-2027-01-03 19:45,2027-01-03,F1,France - Ligue 1,Lens,Paris SG,AS,⭐ Paris SG to score · 83% · bet at 1.24+,83.3,1.24,Fair,below 85%,1.33 - 1.79
-2027-01-03 19:45,2027-01-03,I1,Italy - Serie A,Bologna,Juventus,U45,🔒 Under 4.5 goals · 91% · bet at 1.14+,90.6,1.14,Banker,OK,1.05 - 1.34
-2027-01-03 20:00,2027-01-03,SP1,Spain - La Liga,Celta,La Coruna,U45,⭐⭐⭐ Under 4.5 goals · 89% · bet at 1.16+,88.9,1.16,Strong,OK,1.57 - 0.94
-2027-01-03 20:30,2027-01-03,P1,Portugal - Primeira Liga,Guimaraes,Rio Ave,U45,⭐⭐ Under 4.5 goals · 87% · bet at 1.19+,86.7,1.19,Good,no bookmaker odds and below 88%,1.72 - 0.95
-2027-01-04 19:45,2027-01-04,F2,France - Ligue 2,Reims,Laval,U45,⭐⭐ Under 4.5 goals · 85% · bet at 1.21+,85.1,1.21,Good,no bookmaker odds and below 88%,1.81 - 0.97
-2027-01-04 19:45,2027-01-04,F2,France - Ligue 2,Metz,Nancy,U45,⭐⭐ Under 4.5 goals · 86% · bet at 1.19+,86.2,1.19,Good,no bookmaker odds and below 88%,1.54 - 1.17
-2027-01-04 19:45,2027-01-04,F2,France - Ligue 2,Annecy,St Etienne,U45,⭐⭐ Under 4.5 goals · 87% · bet at 1.18+,87.3,1.18,Good,no bookmaker odds and below 88%,1.12 - 1.51
-2027-01-04 20:00,2027-01-04,SP1,Spain - La Liga,Betis,Alaves,U45,⭐ Under 4.5 goals · 83% · bet at 1.23+,83.4,1.23,Fair,below 85%,1.70 - 1.19
-2027-01-04 20:15,2027-01-04,P1,Portugal - Primeira Liga,Estoril,Maritimo,U45,⭐ Under 4.5 goals · 85% · bet at 1.21+,84.9,1.21,Fair,below 85%,1.63 - 1.16
-2027-01-05 17:30,2027-01-05,I1,Italy - Serie A,Venezia,Roma,AS,⭐⭐ Roma to score · 85% · bet at 1.21+,85.3,1.21,Good,no bookmaker odds and below 88%,0.95 - 1.92
+2027-01-02 15:15,2027-01-02,SP2,Spain - Segunda Division,Girona,Sabadell,U45,🔒 Under 4.5 goals · 91% · bet at 1.13+,91.4,1.13,Banker,OK,1.32 - 0.89
+2027-01-02 16:00,2027-01-02,F1,France - Ligue 1,Brest,Marseille,O15,⭐ Over 1.5 goals · 82% · bet at 1.26+,81.8,1.26,Fair,below 85%,1.56 - 1.72
+2027-01-02 17:00,2027-01-02,I1,Italy - Serie A,Roma,Frosinone,12,⭐ Roma or Frosinone (no draw) · 83% · bet at 1.24+,83.3,1.24,Fair,below 85%,2.75 - 1.57
+2027-01-02 17:30,2027-01-02,E0,England - Premier League,Bournemouth,Aston Villa,O15,⭐ Over 1.5 goals · 82% · bet at 1.25+,82.2,1.25,Fair,below 85%,1.69 - 1.38
+2027-01-02 17:30,2027-01-02,SP1,Spain - La Liga,Sociedad,Osasuna,HS,⭐ Sociedad to score · 84% · bet at 1.22+,84.3,1.22,Fair,below 85%,1.72 - 1.20
+2027-01-02 17:30,2027-01-02,SP2,Spain - Segunda Division,Valladolid,Burgos,U45,🔒 Under 4.5 goals · 91% · bet at 1.14+,90.6,1.14,Banker,OK,1.22 - 1.02
+2027-01-02 18:00,2027-01-02,F2,France - Ligue 2,Dijon,Nantes,U45,⭐⭐⭐ Under 4.5 goals · 88% · bet at 1.17+,88.0,1.17,Strong,OK,1.36 - 1.19
+2027-01-02 18:00,2027-01-02,F2,France - Ligue 2,Grenoble,Sochaux,U35,⭐ Under 3.5 goals · 83% · bet at 1.25+,82.7,1.25,Fair,below 85%,1.14 - 0.95
+2027-01-02 18:00,2027-01-02,F2,France - Ligue 2,Dunkerque,Boulogne,U45,⭐⭐ Under 4.5 goals · 88% · bet at 1.17+,87.7,1.17,Good,OK,1.48 - 1.07
+2027-01-02 18:00,2027-01-02,F2,France - Ligue 2,Montpellier,Guingamp,U45,⭐⭐ Under 4.5 goals · 88% · bet at 1.17+,87.8,1.17,Good,OK,1.43 - 1.05
+2027-01-02 18:00,2027-01-02,F2,France - Ligue 2,Clermont,Pau FC,U45,⭐⭐ Under 4.5 goals · 88% · bet at 1.17+,87.7,1.17,Good,OK,1.29 - 1.37
+2027-01-02 18:00,2027-01-02,F2,France - Ligue 2,Rodez,Red Star,U45,⭐ Under 4.5 goals · 83% · bet at 1.24+,82.9,1.24,Fair,below 85%,1.48 - 1.35
+2027-01-02 19:45,2027-01-02,I1,Italy - Serie A,Monza,Milan,U45,⭐ Under 4.5 goals · 84% · bet at 1.23+,83.6,1.23,Fair,below 85%,1.12 - 1.76
+2027-01-02 20:00,2027-01-02,F1,France - Ligue 1,Toulouse,Angers,HS,⭐⭐ Toulouse to score · 86% · bet at 1.20+,85.9,1.2,Good,OK,1.84 - 0.80
+2027-01-02 20:00,2027-01-02,F1,France - Ligue 1,Lorient,Auxerre,U45,⭐⭐⭐ Under 4.5 goals · 89% · bet at 1.16+,89.1,1.16,Strong,OK,1.61 - 0.91
+2027-01-02 20:00,2027-01-02,F1,France - Ligue 1,Monaco,Nice,HS,⭐ Monaco to score · 84% · bet at 1.23+,83.8,1.23,Fair,below 85%,1.87 - 1.24
+2027-01-02 20:00,2027-01-02,F1,France - Ligue 1,Troyes,Rennes,AS,⭐ Rennes to score · 83% · bet at 1.24+,82.8,1.24,Fair,below 85%,1.50 - 1.74
+2027-01-02 20:00,2027-01-02,SP1,Spain - La Liga,Espanol,Barcelona,X2,⭐⭐⭐ Barcelona or draw · 90% · bet at 1.15+,89.7,1.15,Strong,OK,0.98 - 2.35
+2027-01-02 20:00,2027-01-02,SP2,Spain - Segunda Division,Granada,Almeria,U45,⭐⭐ Under 4.5 goals · 86% · bet at 1.20+,85.9,1.2,Good,OK,1.57 - 1.40
+2027-01-02 20:30,2027-01-02,P1,Portugal - Primeira Liga,Sp Lisbon,Santa Clara,HS,⭐⭐ Sp Lisbon to score · 87% · bet at 1.18+,87.1,1.18,Good,OK,1.90 - 0.80
+2027-01-03 11:30,2027-01-03,I1,Italy - Serie A,Inter,Sassuolo,1X,🔒 Inter or draw · 90% · bet at 1.14+,90.2,1.14,Banker,OK,2.86 - 1.02
+2027-01-03 12:00,2027-01-03,SC0,Scotland - Premiership,Rangers,Celtic,HS,⭐ Rangers to score · 83% · bet at 1.24+,83.2,1.24,Fair,below 85%,1.67 - 1.54
+2027-01-03 13:00,2027-01-03,SP1,Spain - La Liga,Villarreal,Sevilla,HS,⭐ Villarreal to score · 84% · bet at 1.23+,83.8,1.23,Fair,below 85%,1.83 - 1.06
+2027-01-03 13:00,2027-01-03,SP2,Spain - Segunda Division,Cordoba,Andorra,HS,⭐⭐ Cordoba to score · 85% · bet at 1.21+,85.1,1.21,Good,OK,1.91 - 1.42
+2027-01-03 14:00,2027-01-03,E0,England - Premier League,Chelsea,Newcastle,HS,⭐ Chelsea to score · 84% · bet at 1.23+,84.0,1.23,Fair,below 85%,1.74 - 1.37
+2027-01-03 14:00,2027-01-03,F1,France - Ligue 1,Le Mans,Lyon,U45,⭐⭐ Under 4.5 goals · 85% · bet at 1.21+,85.2,1.21,Good,OK,1.34 - 1.53
+2027-01-03 14:00,2027-01-03,I1,Italy - Serie A,Udinese,Atalanta,U45,⭐ Under 4.5 goals · 83% · bet at 1.25+,82.7,1.25,Fair,below 85%,1.25 - 1.66
+2027-01-03 14:00,2027-01-03,I1,Italy - Serie A,Como,Lecce,1X,⭐⭐⭐ Como or draw · 89% · bet at 1.16+,88.8,1.16,Strong,OK,1.86 - 0.68
+2027-01-03 14:30,2027-01-03,SC0,Scotland - Premiership,St Mirren,Aberdeen,U45,⭐⭐ Under 4.5 goals · 86% · bet at 1.20+,86.2,1.2,Good,OK,1.38 - 1.17
+2027-01-03 15:15,2027-01-03,SP1,Spain - La Liga,Real Madrid,Getafe,12,⭐⭐ Real Madrid or Getafe (no draw) · 86% · bet at 1.19+,86.4,1.19,Good,OK,2.17 - 0.53
+2027-01-03 15:15,2027-01-03,SP2,Spain - Segunda Division,Cadiz,Albacete,U45,⭐⭐ Under 4.5 goals · 87% · bet at 1.18+,87.2,1.18,Good,OK,1.35 - 1.21
+2027-01-03 15:30,2027-01-03,P1,Portugal - Primeira Liga,Moreirense,Academico Viseu,U45,⭐⭐ Under 4.5 goals · 88% · bet at 1.18+,87.6,1.18,Good,OK,1.34 - 1.37
+2027-01-03 16:15,2027-01-03,F1,France - Ligue 1,Paris FC,Le Havre,HS,⭐⭐ Paris FC to score · 87% · bet at 1.18+,87.2,1.18,Good,OK,1.81 - 0.86
+2027-01-03 16:15,2027-01-03,F1,France - Ligue 1,Lille,Strasbourg,U45,⭐⭐ Under 4.5 goals · 86% · bet at 1.19+,86.5,1.19,Good,OK,1.62 - 1.09
+2027-01-03 16:30,2027-01-03,E0,England - Premier League,Man City,Tottenham,HS,⭐⭐ Man City to score · 86% · bet at 1.20+,85.9,1.2,Good,OK,1.89 - 0.97
+2027-01-03 17:00,2027-01-03,I1,Italy - Serie A,Parma,Napoli,U45,⭐⭐ Under 4.5 goals · 87% · bet at 1.18+,87.2,1.18,Good,OK,0.72 - 1.52
+2027-01-03 17:30,2027-01-03,SP1,Spain - La Liga,Santander,Ath Bilbao,AS,⭐⭐ Ath Bilbao to score · 87% · bet at 1.18+,87.3,1.18,Good,OK,1.41 - 2.01
+2027-01-03 17:30,2027-01-03,SP1,Spain - La Liga,Malaga,Elche,U45,⭐ Under 4.5 goals · 84% · bet at 1.23+,83.8,1.23,Fair,below 85%,1.29 - 1.56
+2027-01-03 17:30,2027-01-03,SP2,Spain - Segunda Division,Las Palmas,Tenerife,U45,🔒 Under 4.5 goals · 91% · bet at 1.13+,91.4,1.13,Banker,OK,1.33 - 0.80
+2027-01-03 17:30,2027-01-03,SP2,Spain - Segunda Division,Oviedo,Castellon,U45,⭐⭐ Under 4.5 goals · 88% · bet at 1.17+,87.8,1.17,Good,OK,1.19 - 1.39
+2027-01-03 19:45,2027-01-03,F1,France - Ligue 1,Lens,Paris SG,AS,⭐⭐ Paris SG to score · 86% · bet at 1.20+,86.1,1.2,Good,OK,1.33 - 1.79
+2027-01-03 19:45,2027-01-03,I1,Italy - Serie A,Bologna,Juventus,U45,🔒 Under 4.5 goals · 90% · bet at 1.14+,90.1,1.14,Banker,OK,1.05 - 1.34
+2027-01-03 20:00,2027-01-03,SP1,Spain - La Liga,Celta,La Coruna,U45,⭐⭐⭐ Under 4.5 goals · 89% · bet at 1.16+,88.6,1.16,Strong,OK,1.57 - 0.94
+2027-01-03 20:00,2027-01-03,SP2,Spain - Segunda Division,Mallorca,Sp Gijon,U45,🔒 Under 4.5 goals · 92% · bet at 1.12+,92.0,1.12,Banker,OK,1.26 - 0.84
+2027-01-03 20:30,2027-01-03,P1,Portugal - Primeira Liga,Guimaraes,Rio Ave,U45,⭐⭐ Under 4.5 goals · 85% · bet at 1.21+,85.0,1.21,Good,OK,1.72 - 0.95
+2027-01-04 18:00,2027-01-04,SP2,Spain - Segunda Division,Leganes,Celta B,U45,⭐ Under 4.5 goals · 84% · bet at 1.23+,84.0,1.23,Fair,below 85%,1.66 - 1.21
+2027-01-04 19:45,2027-01-04,F2,France - Ligue 2,Metz,Nancy,U45,⭐⭐ Under 4.5 goals · 87% · bet at 1.19+,86.9,1.19,Good,OK,1.54 - 1.17
+2027-01-04 19:45,2027-01-04,F2,France - Ligue 2,Annecy,St Etienne,U45,⭐⭐ Under 4.5 goals · 85% · bet at 1.21+,85.4,1.21,Good,OK,1.12 - 1.51
+2027-01-04 19:45,2027-01-04,F2,France - Ligue 2,Reims,Laval,U45,⭐ Under 4.5 goals · 85% · bet at 1.22+,84.5,1.22,Fair,below 85%,1.81 - 0.97
+2027-01-04 20:00,2027-01-04,SP1,Spain - La Liga,Betis,Alaves,HS,⭐ Betis to score · 84% · bet at 1.23+,83.6,1.23,Fair,below 85%,1.70 - 1.19
+2027-01-04 20:00,2027-01-04,SP2,Spain - Segunda Division,Eldense,Ceuta,U45,⭐⭐ Under 4.5 goals · 85% · bet at 1.20+,85.5,1.2,Good,OK,1.82 - 1.02
+2027-01-04 20:15,2027-01-04,P1,Portugal - Primeira Liga,Estoril,Maritimo,U45,⭐⭐ Under 4.5 goals · 85% · bet at 1.20+,85.5,1.2,Good,OK,1.63 - 1.16
 2027-01-05 17:30,2027-01-05,I1,Italy - Serie A,Genoa,Monza,U45,⭐⭐ Under 4.5 goals · 88% · bet at 1.17+,87.8,1.17,Good,no bookmaker odds and below 88%,1.40 - 1.20
-2027-01-05 19:30,2027-01-05,E0,England - Premier League,Arsenal,Brentford,U45,⭐⭐ Under 4.5 goals · 86% · bet at 1.20+,85.8,1.2,Good,no bookmaker odds and below 88%,1.81 - 0.92
+2027-01-05 17:30,2027-01-05,I1,Italy - Serie A,Venezia,Roma,AS,⭐⭐ Roma to score · 85% · bet at 1.21+,85.3,1.21,Good,no bookmaker odds and below 88%,0.95 - 1.92
 2027-01-05 19:30,2027-01-05,E0,England - Premier League,Nott'm Forest,Hull,U45,⭐⭐⭐ Under 4.5 goals · 89% · bet at 1.16+,88.6,1.16,Strong,OK,1.49 - 1.05
-2027-01-05 19:30,2027-01-05,E0,England - Premier League,Everton,Aston Villa,U45,⭐⭐ Under 4.5 goals · 86% · bet at 1.20+,85.9,1.2,Good,no bookmaker odds and below 88%,1.32 - 1.41
 2027-01-05 19:30,2027-01-05,E0,England - Premier League,Brighton,Bournemouth,U45,⭐ Under 4.5 goals · 83% · bet at 1.24+,82.9,1.24,Fair,below 85%,1.70 - 1.22
+2027-01-05 19:30,2027-01-05,E0,England - Premier League,Arsenal,Brentford,U45,⭐⭐ Under 4.5 goals · 86% · bet at 1.20+,85.8,1.2,Good,no bookmaker odds and below 88%,1.81 - 0.92
+2027-01-05 19:30,2027-01-05,E0,England - Premier League,Everton,Aston Villa,U45,⭐⭐ Under 4.5 goals · 86% · bet at 1.20+,85.9,1.2,Good,no bookmaker odds and below 88%,1.32 - 1.41
 2027-01-05 19:45,2027-01-05,I1,Italy - Serie A,Milan,Fiorentina,U45,⭐⭐ Under 4.5 goals · 86% · bet at 1.20+,85.7,1.2,Good,no bookmaker odds and below 88%,1.72 - 1.02
 2027-01-05 20:15,2027-01-05,E0,England - Premier League,Sunderland,Liverpool,U45,⭐⭐ Under 4.5 goals · 86% · bet at 1.20+,86.1,1.2,Good,no bookmaker odds and below 88%,1.10 - 1.61
 2027-01-06 11:30,2027-01-06,I1,Italy - Serie A,Juventus,Torino,U45,⭐⭐ Under 4.5 goals · 87% · bet at 1.19+,86.8,1.19,Good,no bookmaker odds and below 88%,1.87 - 0.80
-2027-01-06 14:00,2027-01-06,I1,Italy - Serie A,Frosinone,Bologna,O15,⭐⭐⭐ Over 1.5 goals · 89% · bet at 1.16+,88.6,1.16,Strong,OK,1.90 - 1.85
 2027-01-06 14:00,2027-01-06,I1,Italy - Serie A,Lecce,Parma,U35,⭐ Under 3.5 goals · 84% · bet at 1.22+,84.5,1.22,Fair,below 85%,1.09 - 0.97
+2027-01-06 14:00,2027-01-06,I1,Italy - Serie A,Frosinone,Bologna,O15,⭐⭐⭐ Over 1.5 goals · 89% · bet at 1.16+,88.6,1.16,Strong,OK,1.90 - 1.85
 2027-01-06 17:00,2027-01-06,I1,Italy - Serie A,Atalanta,Como,U45,⭐⭐ Under 4.5 goals · 85% · bet at 1.21+,85.2,1.21,Good,no bookmaker odds and below 88%,1.34 - 1.43
+2027-01-06 19:30,2027-01-06,E0,England - Premier League,Crystal Palace,Chelsea,O15,⭐ Over 1.5 goals · 82% · bet at 1.26+,82.1,1.26,Fair,below 85%,1.36 - 1.68
 2027-01-06 19:30,2027-01-06,E0,England - Premier League,Fulham,Tottenham,U45,⭐⭐⭐ Under 4.5 goals · 89% · bet at 1.16+,89.1,1.16,Strong,OK,1.26 - 1.24
 2027-01-06 19:30,2027-01-06,E0,England - Premier League,Ipswich,Coventry,O15,⭐ Over 1.5 goals · 82% · bet at 1.26+,81.7,1.26,Fair,below 85%,1.56 - 1.46
-2027-01-06 19:30,2027-01-06,E0,England - Premier League,Crystal Palace,Chelsea,O15,⭐ Over 1.5 goals · 82% · bet at 1.26+,82.1,1.26,Fair,below 85%,1.36 - 1.68
 2027-01-06 19:45,2027-01-06,I1,Italy - Serie A,Lazio,Inter,AS,⭐ Inter to score · 84% · bet at 1.23+,84.0,1.23,Fair,below 85%,1.41 - 1.83
 2027-01-06 20:15,2027-01-06,E0,England - Premier League,Leeds,Man City,U45,⭐⭐ Under 4.5 goals · 87% · bet at 1.18+,87.2,1.18,Good,no bookmaker odds and below 88%,1.21 - 1.43
 2027-01-07 17:30,2027-01-07,I1,Italy - Serie A,Sassuolo,Udinese,U45,⭐ Under 4.5 goals · 84% · bet at 1.23+,83.7,1.23,Fair,below 85%,1.51 - 1.36
