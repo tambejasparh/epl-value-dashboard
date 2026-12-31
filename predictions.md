@@ -1,5 +1,5 @@
 # Football predictions — day by day
-_Updated Thu 31 Dec 2026 17:54 (Africa/Douala time). Bankroll for stakes: 100.00_
+_Updated Thu 31 Dec 2026 21:25 (Africa/Douala time). Bankroll for stakes: 100.00_
 
 ## 🟢 Safe goals picks — Under 4.5 / 5.5 / 6.5 85%+, Over 0.5 / 1.5 98%+, BTTS 96%+
 
@@ -144,6 +144,14 @@ _Safest first. 💚 = 1xBet pays at least the fair minimum._
 
 🎟️ One ticket with the top matches — top 2: 86% · top 3: 79% · top 5: 64% · top 8: 43%
 
+### Thursday 07 January (3 matches)
+
+1. 18:30 · **Sassuolo v Udinese** (Italy - Serie A) — Over/Under → Under 5.5 · 93%
+2. 20:45 · **Napoli v Cagliari** (Italy - Serie A) — Over/Under → Under 4.5 · 91%
+3. 21:00 · **Man United v Newcastle** (England - Premier League) — Over/Under → Under 5.5 · 89%
+
+🎟️ One ticket with the top matches — top 2: 85% · top 3: 76%
+
 ## ✅ Your bets for each day (already checked - just place them)
 
 _Only 85%+ picks, backed by bookmaker odds (or 88%+ without), with no key player missing for the team you back. Skip a bet if your odds are lower than the number shown._
@@ -208,6 +216,13 @@ _Only 85%+ picks, backed by bookmaker odds (or 88%+ without), with no key player
    ✅ **BET: Over/Under (total goals) → Over 1.5** — only if odds are **1.16+** (89% chance)
 
 🎟️ All 2 on one ticket: all 2 win about **79%** of the time (lose about 21%). Take it only if the ticket's total odds are at least **1.34**. In testing on 472 past match days, the top-2 ticket won on 83% of days - it still lost about 1 day in 6.
+
+### Thursday 07 January
+
+1. 20:45 · **Napoli v Cagliari** (Italy - Serie A)  
+   ✅ **BET: Over/Under (total goals) → Under 4.5** — only if odds are **1.13+** (91% chance)
+
+🎟️ All 1 on one ticket: all 1 win about **91%** of the time (lose about 9%). Take it only if the ticket's total odds are at least **1.13**. In testing on 472 past match days, the top-1 ticket won on 89% of days - it still lost about 1 day in 9.
 
 ## 📋 Every match: what to bet (whatever the odds)
 
@@ -340,6 +355,12 @@ _✅ = passes all checks (same as 'Your bets'); ⚠️ = riskier._
 - ⚠️ 20:30 · **Crystal Palace v Chelsea** (England - Premier League) — BET: Over/Under (total goals) → Over 1.5 · 82%
 - ⚠️ 20:30 · **Ipswich v Coventry** (England - Premier League) — BET: Over/Under (total goals) → Over 1.5 · 82%
 
+### Thursday 07 January (3 matches)
+
+- ✅ 20:45 · **Napoli v Cagliari** (Italy - Serie A) — BET: Over/Under (total goals) → Under 4.5 · 91%
+- ⚠️ 21:00 · **Man United v Newcastle** (England - Premier League) — BET: Over/Under (total goals) → Over 1.5 · 84%
+- ⚠️ 18:30 · **Sassuolo v Udinese** (Italy - Serie A) — BET: Over/Under (total goals) → Under 4.5 · 84%
+
 ## 🧾 Results of the last days (bets given before kick-off)
 
 ### Wednesday 30 December
@@ -412,15 +433,13 @@ Results: **38 of 44 bets won** (86%) · ✅ checked bets: **23 of 27 won**
 
 ### Monday 28 December
 
-Results: **3 of 3 bets won** (100%) · ✅ checked bets: **3 of 3 won**
+Results: **1 of 1 bets won** (100%) · ✅ checked bets: **1 of 1 won**
 
-- ✅ 19:45 · **Gil Vicente v Arouca** — Over/Under (total goals) → Under 4.5 (90%) → ✅ WON 1-1
 - ✅ 21:45 · **Porto v Nacional** — Double Chance → 12 (no draw) (87%) → ✅ WON 3-1
-- ✅ 19:00 · **Maritimo v Sp Braga** — Over/Under (total goals) → Under 4.5 (87%) → ✅ WON 0-2
 
 ## 📈 Live track record of best picks
 
-**2164 of 2501 best picks won (87%)** · ✅ 'Your bets' (passed all checks): 765/868 (88%) · 🔒+⭐⭐⭐ picks: 680/758 (90%) · 137 waiting for results
+**2164 of 2501 best picks won (87%)** · ✅ 'Your bets' (passed all checks): 765/868 (88%) · 🔒+⭐⭐⭐ picks: 680/758 (90%) · 140 waiting for results
 Banker 292/324 (90%) · Strong 388/434 (89%) · Good 745/853 (87%) · Fair 739/890 (83%)
 
 **🛡️ Rules for low-odds betting (read every time)**
@@ -496,6 +515,10 @@ No bets this week - the prices are fair. That is normal.
   📝 Open the 'Total goals' (Over/Under) market and choose 'Under 4.5'. You WIN if the match has 0, 1, 2, 3 or 4 goals in total (both teams added together). You LOSE if it has 5 or more goals. Only place it if your bookmaker's odds for this choice are 1.16 or higher.
 - 15:00 · **Frosinone v Bologna** (Italy - Serie A) — ⭐⭐⭐ Over 1.5 goals · 89% · bet at 1.16+  
   📝 Open the 'Total goals' (Over/Under) market and choose 'Over 1.5'. You WIN if the match has 2 or more goals in total (both teams added together). You LOSE if it has 0 or 1 goal. Only place it if your bookmaker's odds for this choice are 1.16 or higher.
+
+**Thursday 07 January**
+- 20:45 · **Napoli v Cagliari** (Italy - Serie A) — 🔒 Under 4.5 goals · 91% · bet at 1.13+  
+  📝 Open the 'Total goals' (Over/Under) market and choose 'Under 4.5'. You WIN if the match has 0, 1, 2, 3 or 4 goals in total (both teams added together). You LOSE if it has 5 or more goals. Only place it if your bookmaker's odds for this choice are 1.13 or higher.
 
 ## 📅 Every match, day by day
 
@@ -637,6 +660,14 @@ No bets this week - the prices are fair. That is normal.
 | 20:30 | England - Premier League | Crystal Palace v Chelsea | Odds not out yet: back Chelsea only at 2.35+ (re-check when odds appear) | - | ⭐ Over 1.5 goals · 82% · bet at 1.26+ | 1-2 | 30 / 26 / 44 | 94 / 82 / 59 / 36 / 19 / 9 / 4 | 6 / 18 / 41 / 64 / 81 / 91 / 96 |
 | 20:45 | Italy - Serie A | Lazio v Inter | NO BET (model not profitable in this league) | - | ⭐ Inter to score · 84% · bet at 1.23+ | 1-2 | 30 / 22 / 48 | 96 / 83 / 63 / 41 / 23 / 11 / 5 | 4 / 17 / 37 / 59 / 77 / 89 / 95 |
 | 21:15 | England - Premier League | Leeds v Man City | Odds not out yet: back Man City only at 2.52+ (re-check when odds appear) | - | ⭐⭐ Under 4.5 goals · 87% · bet at 1.18+ | 1-2 | 30 / 29 / 41 | 91 / 75 / 49 / 27 / 13 / 5 / 2 | 9 / 25 / 51 / 73 / 87 / 95 / 98 |
+
+### Thursday 07 January (3 matches)
+
+| Time | Competition | Match | Advice | Stake | 🎯 Best pick | Predicted | H / D / A % | Over 0.5 / 1.5 / 2.5 / 3.5 / 4.5 / 5.5 / 6.5 % | Under 0.5 / 1.5 / 2.5 / 3.5 / 4.5 / 5.5 / 6.5 % |
+|---|---|---|---|---|---|---|---|---|---|
+| 18:30 | Italy - Serie A | Sassuolo v Udinese | NO BET (model not profitable in this league) | - | ⭐ Under 4.5 goals · 84% · bet at 1.23+ | 1-0 | 41 / 24 / 34 | 95 / 78 / 55 / 32 / 16 / 7 / 3 | 5 / 22 / 45 / 68 / 84 / 93 / 97 |
+| 20:45 | Italy - Serie A | Napoli v Cagliari | NO BET (model not profitable in this league) | - | 🔒 Under 4.5 goals · 91% · bet at 1.13+ | 1-0 | 61 / 24 / 16 | 91 / 68 / 42 / 21 / 9 / 3 / 1 | 9 / 32 / 58 / 79 / 91 / 97 / 99 |
+| 21:00 | England - Premier League | Man United v Newcastle | Odds not out yet: back Man United only at 2.33+ (re-check when odds appear) | - | ⭐ Over 1.5 goals · 84% · bet at 1.22+ | 2-1 | 44 / 26 / 30 | 95 / 84 / 62 / 40 / 22 / 11 / 4 | 5 / 16 / 38 / 60 / 78 / 89 / 96 |
 
 ## ☑️ Before you place any bet
 1. Your bookmaker's odds must be **at least** the price shown (for 🏆 games: at least the 'back only at' price). Lower odds = skip the bet.
