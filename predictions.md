@@ -1,5 +1,5 @@
 # Football predictions — day by day
-_Updated Thu 31 Dec 2026 13:57 (Africa/Douala time). Bankroll for stakes: 100.00_
+_Updated Thu 31 Dec 2026 17:54 (Africa/Douala time). Bankroll for stakes: 100.00_
 
 ## 🟢 Safe goals picks — Under 4.5 / 5.5 / 6.5 85%+, Over 0.5 / 1.5 98%+, BTTS 96%+
 
@@ -412,20 +412,11 @@ Results: **38 of 44 bets won** (86%) · ✅ checked bets: **23 of 27 won**
 
 ### Monday 28 December
 
-Results: **11 of 12 bets won** (92%) · ✅ checked bets: **8 of 9 won**
+Results: **3 of 3 bets won** (100%) · ✅ checked bets: **3 of 3 won**
 
 - ✅ 19:45 · **Gil Vicente v Arouca** — Over/Under (total goals) → Under 4.5 (90%) → ✅ WON 1-1
-- ✅ 16:00 · **Fylde v Gateshead** — Fylde total goals → Over 0.5 (89%) → ✅ WON 2-1
-- ✅ 16:00 · **Worthing v Aldershot** — Worthing total goals → Over 0.5 (89%) → ✅ WON 3-1
-- ✅ 16:00 · **Carlisle v Hartlepool** — Carlisle total goals → Over 0.5 (88%) → ✅ WON 1-2
-- ✅ 16:00 · **Hornchurch v Boreham Wood** — Boreham Wood total goals → Over 0.5 (87%) → ✅ WON 0-3
 - ✅ 21:45 · **Porto v Nacional** — Double Chance → 12 (no draw) (87%) → ✅ WON 3-1
 - ✅ 19:00 · **Maritimo v Sp Braga** — Over/Under (total goals) → Under 4.5 (87%) → ✅ WON 0-2
-- ✅ 16:00 · **Tamworth v Kidderminster** — Over/Under (total goals) → Under 4.5 (86%) → ❌ LOST 2-6
-- ✅ 16:00 · **Halifax v Scunthorpe** — Halifax total goals → Over 0.5 (86%) → ✅ WON 1-2
-- ⚠️ 16:00 · **Altrincham v Barrow** — Over/Under (total goals) → Under 4.5 (85%) → ✅ WON 1-1
-- ⚠️ 16:00 · **Sutton v Southend** — Over/Under (total goals) → Under 4.5 (84%) → ✅ WON 0-3
-- ⚠️ 16:00 · **Woking v Yeovil** — Over/Under (total goals) → Under 4.5 (82%) → ✅ WON 2-1
 
 ## 📈 Live track record of best picks
 
