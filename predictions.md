@@ -1,5 +1,5 @@
 # Football predictions — day by day
-_Updated Fri 01 Jan 2027 21:41 (Africa/Douala time). Bankroll for stakes: 100.00_
+_Updated Fri 01 Jan 2027 23:39 (Africa/Douala time). Bankroll for stakes: 100.00_
 
 ## 🟢 Safe goals picks — Under 4.5 / 5.5 / 6.5 85%+, Over 0.5 / 1.5 98%+, BTTS 96%+
 
@@ -445,12 +445,6 @@ Results: **13 of 14 bets won** (93%) · ✅ checked bets: **7 of 8 won**
 - ⚠️ 21:15 · **Aston Villa v Liverpool** — Over/Under (total goals) → Over 1.5 (84%) → ✅ WON 2-5
 - ⚠️ 20:45 · **Kilmarnock v Falkirk** — Over/Under (total goals) → Under 4.5 (82%) → ✅ WON 2-1
 - ⚠️ 20:30 · **Crystal Palace v Bournemouth** — Over/Under (total goals) → Under 4.5 (82%) → ✅ WON 0-2
-
-### Tuesday 29 December
-
-Results: **1 of 1 bets won** (100%)
-
-- ⚠️ 21:45 · **Benfica v Sp Lisbon** — Benfica total goals → Over 0.5 (84%) → ✅ WON 3-1
 
 ## 📈 Live track record of best picks
 
