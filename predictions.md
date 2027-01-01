@@ -1,16 +1,9 @@
 # Football predictions — day by day
-_Updated Fri 01 Jan 2027 18:00 (Africa/Douala time). Bankroll for stakes: 100.00_
+_Updated Fri 01 Jan 2027 21:41 (Africa/Douala time). Bankroll for stakes: 100.00_
 
 ## 🟢 Safe goals picks — Under 4.5 / 5.5 / 6.5 85%+, Over 0.5 / 1.5 98%+, BTTS 96%+
 
 _Safest first. 💚 = 1xBet pays at least the fair minimum._
-
-### Friday 01 January (2 matches)
-
-1. 21:00 · **Leeds v Everton** (England - Premier League) — Over/Under → Under 4.5 · 89%
-2. 18:30 · **Burnley v Sheffield United** (England - Championship) — Over/Under → Under 4.5 · 87%
-
-🎟️ One ticket with the top matches — top 2: 78%
 
 ### Saturday 02 January (68 matches)
 
@@ -162,18 +155,17 @@ _Safest first. 💚 = 1xBet pays at least the fair minimum._
 
 🎟️ One ticket with the top matches — top 2: 85% · top 3: 76%
 
+### Friday 08 January (3 matches)
+
+1. 21:00 · **Elche v Getafe** (Spain - La Liga) — Over/Under → Under 4.5 · 95%
+2. 20:30 · **Dortmund v Mainz** (Germany - Bundesliga) — Over/Under → Under 5.5 · 92%
+3. 20:00 · **Twente v For Sittard** (Netherlands - Eredivisie) — Over/Under → Under 5.5 · 91%
+
+🎟️ One ticket with the top matches — top 2: 87% · top 3: 79%
+
 ## ✅ Your bets for each day (already checked - just place them)
 
 _Only 85%+ picks, backed by bookmaker odds (or 88%+ without), with no key player missing for the team you back. Skip a bet if your odds are lower than the number shown._
-
-### Friday 01 January
-
-1. 21:00 · **Leeds v Everton** (England - Premier League)  
-   ✅ **BET: Over/Under (total goals) → Under 4.5** — only if odds are **1.15+** (89% chance)
-2. 18:30 · **Burnley v Sheffield United** (England - Championship)  
-   ✅ **BET: Over/Under (total goals) → Under 4.5** — only if odds are **1.19+** (87% chance)
-
-🎟️ All 2 on one ticket: all 2 win about **78%** of the time (lose about 22%). Take it only if the ticket's total odds are at least **1.37**. In testing on 472 past match days, the top-2 ticket won on 83% of days - it still lost about 1 day in 6.
 
 ### Saturday 02 January
 
@@ -241,14 +233,16 @@ _Only 85%+ picks, backed by bookmaker odds (or 88%+ without), with no key player
 
 🎟️ All 1 on one ticket: all 1 win about **91%** of the time (lose about 9%). Take it only if the ticket's total odds are at least **1.13**. In testing on 472 past match days, the top-1 ticket won on 89% of days - it still lost about 1 day in 9.
 
+### Friday 08 January
+
+1. 20:00 · **Twente v For Sittard** (Netherlands - Eredivisie)  
+   ✅ **BET: Twente total goals → Over 0.5** — only if odds are **1.15+** (89% chance)
+
+🎟️ All 1 on one ticket: all 1 win about **89%** of the time (lose about 11%). Take it only if the ticket's total odds are at least **1.15**. In testing on 472 past match days, the top-1 ticket won on 89% of days - it still lost about 1 day in 9.
+
 ## 📋 Every match: what to bet (whatever the odds)
 
 _✅ = passes all checks (same as 'Your bets'); ⚠️ = riskier._
-
-### Friday 01 January (2 matches)
-
-- ✅ 21:00 · **Leeds v Everton** (England - Premier League) — BET: Over/Under (total goals) → Under 4.5 · 89%
-- ✅ 18:30 · **Burnley v Sheffield United** (England - Championship) — BET: Over/Under (total goals) → Under 4.5 · 87%
 
 ### Saturday 02 January (68 matches)
 
@@ -388,6 +382,12 @@ _✅ = passes all checks (same as 'Your bets'); ⚠️ = riskier._
 - ⚠️ 21:00 · **Man United v Newcastle** (England - Premier League) — BET: Over/Under (total goals) → Over 1.5 · 84%
 - ⚠️ 18:30 · **Sassuolo v Udinese** (Italy - Serie A) — BET: Over/Under (total goals) → Under 4.5 · 84%
 
+### Friday 08 January (3 matches)
+
+- ✅ 20:00 · **Twente v For Sittard** (Netherlands - Eredivisie) — BET: Twente total goals → Over 0.5 · 89%
+- ⚠️ 20:30 · **Dortmund v Mainz** (Germany - Bundesliga) — BET: Dortmund total goals → Over 0.5 · 86%
+- ⚠️ 21:00 · **Elche v Getafe** (Spain - La Liga) — BET: Over/Under (total goals) → Under 3.5 · 85%
+
 ## 🧾 Results of the last days (bets given before kick-off)
 
 ### Friday 01 January
@@ -398,12 +398,14 @@ _✅ = passes all checks (same as 'Your bets'); ⚠️ = riskier._
 - ✅ 16:00 · **West Brom v Stoke** — Over/Under (total goals) → Under 4.5 (90%) → ⏳ playing / waiting for result
 - ✅ 16:00 · **Port Vale v Fleetwood Town** — Over/Under (total goals) → Under 4.5 (90%) → ⏳ playing / waiting for result
 - ✅ 16:00 · **Southampton v Cardiff** — Southampton total goals → Over 0.5 (89%) → ⏳ playing / waiting for result
+- ✅ 21:00 · **Leeds v Everton** — Over/Under (total goals) → Under 4.5 (89%) → ⏳ playing / waiting for result
 - ✅ 16:00 · **Derby v Blackburn** — Over/Under (total goals) → Under 4.5 (89%) → ⏳ playing / waiting for result
 - ✅ 16:00 · **Middlesbrough v Preston** — Middlesbrough total goals → Over 0.5 (88%) → ⏳ playing / waiting for result
 - ✅ 16:00 · **Accrington v Shrewsbury** — Over/Under (total goals) → Under 4.5 (88%) → ⏳ playing / waiting for result
 - ✅ 13:30 · **Millwall v Wolves** — Over/Under (total goals) → Under 4.5 (88%) → ⏳ playing / waiting for result
 - ✅ 16:00 · **Birmingham v Portsmouth** — Over/Under (total goals) → Under 4.5 (87%) → ⏳ playing / waiting for result
 - ✅ 16:00 · **Crewe v Oldham** — Over/Under (total goals) → Under 4.5 (87%) → ⏳ playing / waiting for result
+- ✅ 18:30 · **Burnley v Sheffield United** — Over/Under (total goals) → Under 4.5 (87%) → ⏳ playing / waiting for result
 - ✅ 16:00 · **Barnsley v Notts County** — Over/Under (total goals) → Under 4.5 (87%) → ⏳ playing / waiting for result
 - ✅ 16:00 · **Walsall v Cheltenham** — Walsall total goals → Over 0.5 (86%) → ⏳ playing / waiting for result
 - ✅ 16:00 · **Colchester v Rotherham** — Over/Under (total goals) → Under 4.5 (86%) → ⏳ playing / waiting for result
@@ -446,56 +448,13 @@ Results: **13 of 14 bets won** (93%) · ✅ checked bets: **7 of 8 won**
 
 ### Tuesday 29 December
 
-Results: **38 of 44 bets won** (86%) · ✅ checked bets: **23 of 27 won**
+Results: **1 of 1 bets won** (100%)
 
-- ✅ 20:45 · **Swindon v Exeter** — Over/Under (total goals) → Under 4.5 (92%) → ✅ WON 0-1
-- ✅ 19:45 · **Casa Pia v Famalicao** — Over/Under (total goals) → Under 4.5 (90%) → ✅ WON 2-2
-- ✅ 20:30 · **Hull v Leeds** — Over/Under (total goals) → Under 4.5 (90%) → ❌ LOST 0-5
-- ✅ 19:00 · **Wrexham v Blackburn** — Over/Under (total goals) → Under 4.5 (90%) → ✅ WON 0-1
-- ✅ 20:45 · **Middlesbrough v Bolton** — Middlesbrough total goals → Over 0.5 (90%) → ✅ WON 3-2
-- ✅ 20:45 · **Wycombe v Stevenage** — Over/Under (total goals) → Under 4.5 (90%) → ✅ WON 4-0
-- ✅ 20:45 · **Northampton v Cheltenham** — Over/Under (total goals) → Under 4.5 (90%) → ✅ WON 1-0
-- ✅ 20:45 · **Millwall v Portsmouth** — Over/Under (total goals) → Under 4.5 (90%) → ❌ LOST 4-2
-- ✅ 20:45 · **Bristol City v Stoke** — Over/Under (total goals) → Under 4.5 (89%) → ✅ WON 0-3
-- ✅ 20:45 · **Blackpool v Bradford** — Over/Under (total goals) → Under 4.5 (89%) → ✅ WON 0-3
-- ✅ 20:45 · **Derby v Sheffield United** — Over/Under (total goals) → Under 4.5 (89%) → ✅ WON 2-2
-- ✅ 20:45 · **Port Vale v Bristol Rvs** — Over/Under (total goals) → Under 4.5 (88%) → ✅ WON 1-0
-- ✅ 20:45 · **Newport County v Shrewsbury** — Over/Under (total goals) → Under 4.5 (88%) → ✅ WON 0-0
-- ✅ 20:45 · **Cambridge v Doncaster** — Over/Under (total goals) → Under 4.5 (88%) → ✅ WON 1-0
-- ✅ 20:45 · **Colchester v Crawley Town** — Over/Under (total goals) → Under 4.5 (88%) → ✅ WON 3-0
-- ✅ 21:00 · **Birmingham v Cardiff** — Birmingham total goals → Over 0.5 (87%) → ✅ WON 3-4
-- ✅ 20:00 · **Forest Green v Solihull** — Forest Green total goals → Over 0.5 (87%) → ✅ WON 6-0
-- ✅ 21:00 · **Reading v Peterboro** — Reading total goals → Over 0.5 (87%) → ✅ WON 1-2
-- ✅ 20:45 · **West Brom v Preston** — Over/Under (total goals) → Under 4.5 (87%) → ❌ LOST 0-6
-- ✅ 20:45 · **Burnley v Lincoln** — Over/Under (total goals) → Under 4.5 (86%) → ✅ WON 1-0
-- ✅ 20:30 · **Tottenham v Brighton** — Over/Under (total goals) → Under 4.5 (86%) → ✅ WON 1-1
-- ✅ 20:45 · **Accrington v Rotherham** — Over/Under (total goals) → Under 4.5 (86%) → ❌ LOST 3-3
-- ✅ 20:45 · **Bromley v Oxford** — Oxford total goals → Over 0.5 (86%) → ✅ WON 2-1
-- ✅ 20:45 · **AFC Wimbledon v Luton** — Luton total goals → Over 0.5 (85%) → ✅ WON 1-3
-- ✅ 20:45 · **Gillingham v Barnet** — Over/Under (total goals) → Under 4.5 (85%) → ✅ WON 3-1
-- ✅ 20:45 · **Stockport v Huddersfield** — Over/Under (total goals) → Under 4.5 (85%) → ✅ WON 1-1
-- ✅ 20:45 · **Crewe v Tranmere** — Over/Under (total goals) → Under 4.5 (85%) → ✅ WON 1-0
-- ⚠️ 21:15 · **Everton v Man City** — Man City total goals → Over 0.5 (84%) → ❌ LOST 0-0
 - ⚠️ 21:45 · **Benfica v Sp Lisbon** — Benfica total goals → Over 0.5 (84%) → ✅ WON 3-1
-- ⚠️ 20:45 · **Norwich v Charlton** — Over/Under (total goals) → Under 4.5 (84%) → ✅ WON 1-0
-- ⚠️ 20:45 · **Swansea v QPR** — Over/Under (total goals) → Under 4.5 (84%) → ✅ WON 2-2
-- ⚠️ 20:45 · **Boston Utd v Harrogate** — Harrogate total goals → Over 0.5 (84%) → ✅ WON 0-3
-- ⚠️ 21:15 · **Southampton v West Ham** — Over/Under (total goals) → Over 1.5 (84%) → ✅ WON 0-3
-- ⚠️ 20:45 · **Watford v Wolves** — Over/Under (total goals) → Under 4.5 (84%) → ✅ WON 0-0
-- ⚠️ 20:45 · **Barnsley v Burton** — Barnsley total goals → Over 0.5 (83%) → ✅ WON 4-1
-- ⚠️ 20:45 · **Grimsby v Oldham** — Over/Under (total goals) → Under 4.5 (83%) → ✅ WON 2-1
-- ⚠️ 20:45 · **Wealdstone v Eastleigh** — Wealdstone total goals → Over 0.5 (83%) → ✅ WON 1-1
-- ⚠️ 20:45 · **Sheffield Weds v Mansfield** — Over/Under (total goals) → Under 4.5 (83%) → ❌ LOST 5-0
-- ⚠️ 20:45 · **Leyton Orient v Leicester** — Leicester total goals → Over 0.5 (83%) → ✅ WON 1-1
-- ⚠️ 20:45 · **Walsall v Chesterfield** — Over/Under (total goals) → Under 4.5 (83%) → ✅ WON 2-1
-- ⚠️ 20:45 · **Rochdale v Salford** — Over/Under (total goals) → Under 4.5 (82%) → ✅ WON 0-0
-- ⚠️ 20:45 · **York v Fleetwood Town** — Over/Under (total goals) → Under 4.5 (82%) → ✅ WON 2-2
-- ⚠️ 20:45 · **Wigan v Notts County** — Over/Under (total goals) → Under 3.5 (81%) → ✅ WON 1-1
-- ⚠️ 20:45 · **Plymouth v Milton Keynes Dons** — Over/Under (total goals) → Under 4.5 (81%) → ✅ WON 1-2
 
 ## 📈 Live track record of best picks
 
-**2164 of 2501 best picks won (87%)** · ✅ 'Your bets' (passed all checks): 765/868 (88%) · 🔒+⭐⭐⭐ picks: 680/758 (90%) · 180 waiting for results
+**2164 of 2501 best picks won (87%)** · ✅ 'Your bets' (passed all checks): 765/868 (88%) · 🔒+⭐⭐⭐ picks: 680/758 (90%) · 183 waiting for results
 Banker 292/324 (90%) · Strong 388/434 (89%) · Good 745/853 (87%) · Fair 739/890 (83%)
 
 **🛡️ Rules for low-odds betting (read every time)**
@@ -507,9 +466,6 @@ Banker 292/324 (90%) · Strong 388/434 (89%) · Good 745/853 (87%) · Fair 739/8
 6. **Check team news** before kick-off; skip a pick if a key player is missing.
 
 ## 💰 Value bets (where the model beat the bookmaker in testing)
-
-**Friday 01 January**
-- 21:00 · Leeds v Everton (England - Premier League) — **Away Win @ 4.75 (Bet365, edge +7.2%)** — stake 0.5% = 0.48
 
 **Saturday 02 January**
 - 16:00 · Arsenal v Ipswich (England - Premier League) — **Under 2.5 @ 2.75 (Bet365, edge +6.4%)** — stake 0.9% = 0.91
@@ -523,10 +479,6 @@ Banker 292/324 (90%) · Strong 388/434 (89%) · Good 745/853 (87%) · Fair 739/8
 - 17:30 · Man City v Tottenham (England - Premier League) — **Under 2.5 @ 2.38 (Bet365, edge +8.6%)** — stake 1.6% = 1.55
 
 ## 🎯 Strongest best picks (🔒 Banker + ⭐⭐⭐ Strong, same safety checks as 'Your bets'; won ~91% in testing)
-
-**Friday 01 January**
-- 21:00 · **Leeds v Everton** (England - Premier League) — ⭐⭐⭐ Under 4.5 goals · 89% · bet at 1.15+  
-  📝 Open the 'Total goals' (Over/Under) market and choose 'Under 4.5'. You WIN if the match has 0, 1, 2, 3 or 4 goals in total (both teams added together). You LOSE if it has 5 or more goals. Only place it if your bookmaker's odds for this choice are 1.15 or higher.
 
 **Saturday 02 January**
 - 16:15 · **Girona v Sabadell** (Spain - Segunda Division) — 🔒 Under 4.5 goals · 91% · bet at 1.13+  
@@ -574,14 +526,11 @@ Banker 292/324 (90%) · Strong 388/434 (89%) · Good 745/853 (87%) · Fair 739/8
 - 20:45 · **Napoli v Cagliari** (Italy - Serie A) — 🔒 Under 4.5 goals · 91% · bet at 1.13+  
   📝 Open the 'Total goals' (Over/Under) market and choose 'Under 4.5'. You WIN if the match has 0, 1, 2, 3 or 4 goals in total (both teams added together). You LOSE if it has 5 or more goals. Only place it if your bookmaker's odds for this choice are 1.13 or higher.
 
+**Friday 08 January**
+- 20:00 · **Twente v For Sittard** (Netherlands - Eredivisie) — ⭐⭐⭐ Twente to score · 89% · bet at 1.15+  
+  📝 Open the 'Twente total goals' (team goals) market and choose 'Over 0.5' (some bookmakers call it 'Twente to score: Yes'). You WIN if Twente scores at least 1 goal - the final result does not matter. You LOSE only if Twente scores 0. Only place it if your bookmaker's odds for this choice are 1.15 or higher.
+
 ## 📅 Every match, day by day
-
-### Friday 01 January (2 matches)
-
-| Time | Competition | Match | Advice | Stake | 🎯 Best pick | Predicted | H / D / A % | Over 0.5 / 1.5 / 2.5 / 3.5 / 4.5 / 5.5 / 6.5 % | Under 0.5 / 1.5 / 2.5 / 3.5 / 4.5 / 5.5 / 6.5 % |
-|---|---|---|---|---|---|---|---|---|---|
-| 18:30 | England - Championship | Burnley v Sheffield United | NO BET (price is fair) | - | ⭐⭐ Under 4.5 goals · 87% · bet at 1.19+ | 1-0 | 39 / 27 / 35 | 93 / 75 / 50 / 28 / 13 / 5 / 2 | 7 / 25 / 50 / 72 / 87 / 95 / 98 |
-| 21:00 | England - Premier League | Leeds v Everton | **BET Away Win @ 4.75 (Bet365, edge +7.2%)** | 0.5% = 0.48 | ⭐⭐⭐ Under 4.5 goals · 89% · bet at 1.15+ | 1-0 | 48 / 29 / 23 | 90 / 71 / 43 / 22 / 10 / 4 / 1 | 10 / 29 / 57 / 78 / 90 / 96 / 99 |
 
 ### Saturday 02 January (68 matches)
 
@@ -732,6 +681,14 @@ Banker 292/324 (90%) · Strong 388/434 (89%) · Good 745/853 (87%) · Fair 739/8
 | 18:30 | Italy - Serie A | Sassuolo v Udinese | NO BET (model not profitable in this league) | - | ⭐ Under 4.5 goals · 84% · bet at 1.23+ | 1-0 | 41 / 24 / 34 | 95 / 78 / 55 / 32 / 16 / 7 / 3 | 5 / 22 / 45 / 68 / 84 / 93 / 97 |
 | 20:45 | Italy - Serie A | Napoli v Cagliari | NO BET (model not profitable in this league) | - | 🔒 Under 4.5 goals · 91% · bet at 1.13+ | 1-0 | 61 / 24 / 16 | 91 / 68 / 42 / 21 / 9 / 3 / 1 | 9 / 32 / 58 / 79 / 91 / 97 / 99 |
 | 21:00 | England - Premier League | Man United v Newcastle | Odds not out yet: back Man United only at 2.33+ (re-check when odds appear) | - | ⭐ Over 1.5 goals · 84% · bet at 1.22+ | 2-1 | 44 / 26 / 30 | 95 / 84 / 62 / 40 / 22 / 11 / 4 | 5 / 16 / 38 / 60 / 78 / 89 / 96 |
+
+### Friday 08 January (3 matches)
+
+| Time | Competition | Match | Advice | Stake | 🎯 Best pick | Predicted | H / D / A % | Over 0.5 / 1.5 / 2.5 / 3.5 / 4.5 / 5.5 / 6.5 % | Under 0.5 / 1.5 / 2.5 / 3.5 / 4.5 / 5.5 / 6.5 % |
+|---|---|---|---|---|---|---|---|---|---|
+| 20:00 | Netherlands - Eredivisie | Twente v For Sittard | NO BET (model not profitable in this league) | - | ⭐⭐⭐ Twente to score · 89% · bet at 1.15+ | 2-0 | 69 / 19 / 12 | 95 / 82 / 60 / 37 / 20 / 9 / 4 | 5 / 18 / 40 / 63 / 80 / 91 / 96 |
+| 20:30 | Germany - Bundesliga | Dortmund v Mainz | NO BET (model not profitable in this league) | - | ⭐⭐ Dortmund to score · 86% · bet at 1.20+ | 2-1 | 57 / 23 / 20 | 94 / 81 / 58 / 35 / 19 / 8 / 3 | 6 / 19 / 42 / 65 / 81 / 92 / 97 |
+| 21:00 | Spain - La Liga | Elche v Getafe | NO BET (model not profitable in this league) | - | ⭐⭐ Under 3.5 goals · 85% · bet at 1.21+ | 1-0 | 44 / 31 / 25 | 86 / 60 / 33 / 15 / 5 / 2 / 0 | 14 / 40 / 67 / 85 / 95 / 98 / 100 |
 
 ## ☑️ Before you place any bet
 1. Your bookmaker's odds must be **at least** the price shown (for 🏆 games: at least the 'back only at' price). Lower odds = skip the bet.
